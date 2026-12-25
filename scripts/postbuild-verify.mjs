@@ -67,7 +67,7 @@ for (const f of htmlFiles) {
 
   const titleLen = titleMatch ? titleMatch[1].length : 0;
   const descLen = descMatch ? descMatch[1].length : 0;
-  const hasCanonical = Boolean(canonicalMatch && canonicalMatch[1].startsWith('https://jichangking.com'));
+  const hasCanonical = Boolean(canonicalMatch && canonicalMatch[1].startsWith('https://jingangking.com'));
   const ok = titleLen > 0 && descLen > 0 && h1Matches.length === 1 && hasCanonical && brokenOnPage === 0;
 
   if (!ok) {

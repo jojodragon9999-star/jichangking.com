@@ -1709,6 +1709,32 @@
         "reason": "5 套透明公式计算工具"
       }
     ],
+    "/sitemap/": [
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "S+ 推荐支柱",
+        "reason": "2027 机场选购全框架"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "旗舰深评",
+        "reason": "可信云万字评测与冲突披露"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌数据库",
+        "reason": "34 家品牌档案筛选"
+      },
+      {
+        "targetUrl": "/tools/",
+        "anchorText": "5 大消费决策工具箱",
+        "relation": "决策工具箱",
+        "reason": "5 套透明公式计算工具"
+      }
+    ],
     "/brands/firefly/": [
       {
         "targetUrl": "/reviews/kexinyun/",

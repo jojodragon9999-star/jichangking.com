@@ -52,6 +52,7 @@ const nodes = [
   { url: '/software/', title: '10 大领域 50 项软件实用教程', group: 'software', layer: 'hub', keywords: ['软件教程', 'Windows', 'macOS', '开发者工具'] },
   { url: '/about/', title: '关于机场king与研究方法论', group: 'core', layer: 'hub', keywords: ['机场king', '研究方法', '纠错机制'] },
   { url: '/privacy/', title: '隐私政策与商业推广披露', group: 'core', layer: 'hub', keywords: ['隐私政策', '商业披露', '免责声明'] },
+  { url: '/sitemap/', title: '机场king HTML 网站地图', group: 'core', layer: 'hub', keywords: ['网站地图', '全站导航'] },
 ];
 
 for (const b of brands.filter((x) => x.slug !== 'kexinyun')) {
@@ -233,6 +234,7 @@ for (const slug of new Set(softwareTasks.map((t) => t.categorySlug))) inDegree.s
 inDegree.set('/', (inDegree.get('/') || 0) + nodes.length); // header logo links to /
 inDegree.set('/about/', (inDegree.get('/about/') || 0) + nodes.length); // footer links to /about/
 inDegree.set('/privacy/', (inDegree.get('/privacy/') || 0) + nodes.length); // footer links to /privacy/
+inDegree.set('/sitemap/', (inDegree.get('/sitemap/') || 0) + nodes.length); // footer links to /sitemap/
 
 const orphans = nodes.filter((n) => (inDegree.get(n.url) || 0) === 0).map((n) => n.url);
 const brokenTargets = edges.filter((e) => !nodeByUrl.has(e.target));

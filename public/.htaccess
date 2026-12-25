@@ -20,6 +20,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^kexinyun/?$ /reviews/kexinyun/ [R=301,L]
   RewriteRule ^brand/([^/]+)/?$ /brands/$1/ [R=301,L]
   RewriteRule ^tool/?$ /tools/ [R=301,L]
+  RewriteRule ^sitemap\.xml$ /sitemap-index.xml [R=301,L]
 
   # Enforce trailing slash on directory routes (ignore files with extensions)
   RewriteCond %{REQUEST_FILENAME} !-f

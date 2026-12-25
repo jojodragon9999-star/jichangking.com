@@ -52,8 +52,9 @@ const pages = [
   { pageId: 'hub-short-drama', canonicalUrl: '/ai/short-drama/', primaryKeyword: 'AI短剧与AI漫剧制作工具', intent: 'vertical_guide', parentPillar: '/ai/', tier: 'A', entities: ['可灵AI', '即梦AI', 'Seedance', 'Vidu'], priority: 'P2' },
   { pageId: 'hub-resources', canonicalUrl: '/resources/', primaryKeyword: '免费资源分享大全', intent: 'directory', parentPillar: '/resources/', tier: 'Hub', entities: ['Cloudflare Speed Test', 'Astro', 'Pagefind'], priority: 'P2' },
   { pageId: 'hub-software', canonicalUrl: '/software/', primaryKeyword: '软件工具与实用教程', intent: 'how_to_hub', parentPillar: '/software/', tier: 'Hub', entities: ['Windows 11', 'macOS', 'Git', 'VS Code'], priority: 'P2' },
-  { pageId: 'trust-about', canonicalUrl: '/about/', primaryKeyword: '关于机场king研究门户', intent: 'trust_about', parentPillar: '/', tier: 'Hub', entities: ['机场king', 'jichangking.com', '评测方法论'], priority: 'P2' },
+  { pageId: 'trust-about', canonicalUrl: '/about/', primaryKeyword: '关于机场king研究门户', intent: 'trust_about', parentPillar: '/', tier: 'Hub', entities: ['机场king', 'jingangking.com', '评测方法论'], priority: 'P2' },
   { pageId: 'trust-privacy', canonicalUrl: '/privacy/', primaryKeyword: '机场king隐私与商业披露', intent: 'trust_legal', parentPillar: '/', tier: 'Hub', entities: ['隐私政策', '商业披露', '免责声明'], priority: 'P2' },
+  { pageId: 'nav-sitemap', canonicalUrl: '/sitemap/', primaryKeyword: '机场king网站地图', intent: 'navigation_sitemap', parentPillar: '/', tier: 'Hub', entities: ['HTML网站地图', 'XML站点地图'], priority: 'P2' },
 ];
 
 // Add 33 brand profile pages

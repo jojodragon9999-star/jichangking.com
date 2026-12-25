@@ -1,0 +1,7 @@
+# Cloudflare Pages 301 Alias Redirects for jingangking.com
+/kexinyun /reviews/kexinyun/ 301
+/kexinyun/ /reviews/kexinyun/ 301
+/brand/* /brands/:splat/ 301
+/tool /tools/ 301
+/tool/ /tools/ 301
+/sitemap.xml /sitemap-index.xml 301
