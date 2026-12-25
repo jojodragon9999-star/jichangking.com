@@ -16,7 +16,7 @@ function csvEscape(v) {
 
 // Build complete canonical page registry
 const pages = [
-  { pageId: 'home', canonicalUrl: '/', primaryKeyword: '可信云机场研究门户', intent: 'brand_hub', parentPillar: '/', tier: 'Hub', entities: ['可信云', 'jichangking.com', '34家品牌库'], priority: 'P0' },
+  { pageId: 'home', canonicalUrl: '/', primaryKeyword: '可信云机场研究门户', intent: 'brand_hub', parentPillar: '/', tier: 'Hub', entities: ['可信云', 'jingangking.com', '34家品牌库'], priority: 'P0' },
   { pageId: 'pillar-recommend', canonicalUrl: '/recommend/', primaryKeyword: '机场推荐', intent: 'commercial_investigation', parentPillar: '/recommend/', tier: 'S+', entities: ['可信云', '暮光加速', '微风网络', '飞猫云', '大佬云'], priority: 'P0' },
   { pageId: 'pillar-ranking', canonicalUrl: '/ranking/', primaryKeyword: '机场排行榜', intent: 'commercial_comparison', parentPillar: '/recommend/', tier: 'S+', entities: ['34家品牌', '商业顺序分离', '客观排行'], priority: 'P0' },
   { pageId: 'pillar-pricing', canonicalUrl: '/pricing/', primaryKeyword: '机场套餐价格', intent: 'pricing_decision', parentPillar: '/recommend/', tier: 'S+', entities: ['月付', '年付小包', '一次性不限时', '246档套餐'], priority: 'P0' },
@@ -449,7 +449,7 @@ fs.writeFileSync(
   JSON.stringify(
     {
       generatedAt: '2026-12-25',
-      domain: 'jichangking.com',
+      domain: 'jingangking.com',
       totalCandidateKeywords: masterRows.length,
       totalOwnedPages: pages.length,
       note: '候选关键词资产统计，不含虚构搜索量或排名承诺。',
@@ -471,7 +471,7 @@ const clusters = [
   { clusterId: 'ai-ecosystem', name: 'AI 机场、45款AI工具与AI短剧专题', pillarUrls: ['/ai/', '/ai/tools/', '/ai/short-drama/'], childCount: 3 },
   { clusterId: 'resources-software', name: '48份合法免费资源与50项软件实用教程', pillarUrls: ['/resources/', '/software/'], childCount: 20 },
 ];
-fs.writeFileSync(path.resolve('TOPIC-CLUSTERS.json'), JSON.stringify({ generatedAt: '2026-12-25', domain: 'jichangking.com', clusters }, null, 2), 'utf8');
+fs.writeFileSync(path.resolve('TOPIC-CLUSTERS.json'), JSON.stringify({ generatedAt: '2026-12-25', domain: 'jingangking.com', clusters }, null, 2), 'utf8');
 fs.writeFileSync(path.resolve('src/data/topic-clusters.json'), JSON.stringify({ generatedAt: '2026-12-25', clusters }, null, 2), 'utf8');
 
 // Write CONTENT-PLAN.csv

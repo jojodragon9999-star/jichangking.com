@@ -112,7 +112,7 @@ fs.writeFileSync(path.resolve('CONTENT-QUALITY-REPORT.csv'), '\uFEFF' + qualityR
 const seoAuditMd = `# SEO-AUDIT.md — 静态构建、技术SEO与隐私安全自动审计报告
 
 审计时间：\`2026-12-25\`  
-目标域名：\`https://jichangking.com\`  
+目标域名：\`https://jingangking.com\`  
 扫描静态 HTML 总页数：**${htmlFiles.length} 页**
 
 ## 1. 核心验收汇总

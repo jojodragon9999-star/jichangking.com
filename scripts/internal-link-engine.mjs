@@ -241,7 +241,7 @@ const brokenTargets = edges.filter((e) => !nodeByUrl.has(e.target));
 
 const graphPayload = {
   generatedAt: '2026-12-25',
-  domain: 'jichangking.com',
+  domain: 'jingangking.com',
   summary: {
     totalNodes: nodes.length,
     totalSemanticEdges: edges.length,

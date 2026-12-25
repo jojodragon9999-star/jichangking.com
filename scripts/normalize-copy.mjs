@@ -60,8 +60,8 @@ const replacements = [
   [/`?DATA-CONFLICTS\.md`?/g, '官方下单页'],
 
   // 6. PRE-SEO-003: Unify portal self-references to 机场king (keep 可信云 airport brand intact)
-  [/可信云（jichangking\.com）/g, '机场king（jichangking.com）'],
-  [/可信云\s*\(jichangking\.com\)/g, '机场king（jichangking.com）'],
+  [/可信云（jichangking\.com）/g, '机场king（jingangking.com）'],
+  [/可信云\s*\(jichangking\.com\)/g, '机场king（jingangking.com）'],
   [/可信云研究门户/g, '机场king研究门户'],
   [/可信云研究编辑部/g, '机场king研究编辑部'],
   [/可信云免费资源库/g, '机场king免费资源库'],

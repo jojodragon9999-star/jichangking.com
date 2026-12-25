@@ -1,6 +1,6 @@
 export const SITE_CONFIG = {
-  domain: 'jichangking.com',
-  siteUrl: 'https://jichangking.com',
+  domain: 'jingangking.com',
+  siteUrl: 'https://jingangking.com',
   brandName: '机场king',
   brandTagline: '机场推荐与网络性能研究门户',
   siteDna: 'Glacier Network Observatory',
@@ -10,7 +10,7 @@ export const SITE_CONFIG = {
   indexable: Boolean(import.meta.env.SITE_INDEXABLE),
   updatedAt: '2026-12-25',
   disclaimerShort:
-    '机场king（jichangking.com）是独立中文网络服务与机场研究门户，本站首推可信云并收录34家机场品牌档案。部分品牌入口包含推广参数（商业合作披露），但不冒充任何服务商官网、官方认证或官方客服；客观价格核算与工具计算严格不受推广权重影响。',
+    '机场king（jingangking.com）是独立中文网络服务与机场研究门户，本站首推可信云并收录34家机场品牌档案。部分品牌入口包含推广参数（商业合作披露），但不冒充任何服务商官网、官方认证或官方客服；客观价格核算与工具计算严格不受推广权重影响。',
 };
 
 export interface NavItem {

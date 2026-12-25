@@ -2,7 +2,7 @@
 
 <img src="public/images/og-jichangking.jpg" alt="机场king — Glacier Network Observatory" width="100%" />
 
-# 👑 机场king｜jichangking.com
+# 👑 机场king｜jingangking.com
 
 **独立中文机场推荐、34 家品牌资料数据库、网络线路百科与消费决策研究门户**
 
@@ -12,9 +12,9 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8)](https://www.typescriptlang.org/)
 [![Pagefind](https://img.shields.io/badge/Search-Pagefind%20ZH-0F172A?style=flat-square&logo=searchengin&logoColor=7DD3FC)](https://pagefind.app/)
 [![Apache Static](https://img.shields.io/badge/Deploy-Apache%20Static%20HTML-0F172A?style=flat-square&logo=apache&logoColor=34D399)](public/.htaccess)
-[![Indexing](https://img.shields.io/badge/SEO%2FGEO%2FAEO-Production%20Indexable-0284C7?style=flat-square)](https://jichangking.com/sitemap-index.xml)
+[![Indexing](https://img.shields.io/badge/SEO%2FGEO%2FAEO-Production%20Indexable-0284C7?style=flat-square)](https://jingangking.com/sitemap-index.xml)
 
-[访问正式站](https://jichangking.com) · [2027 机场推荐指南](https://jichangking.com/recommend/) · [可信云旗舰评测](https://jichangking.com/reviews/kexinyun/) · [34 家品牌库](https://jichangking.com/brands/) · [5 大消费工具](https://jichangking.com/tools/)
+[访问正式站](https://jingangking.com) · [2027 机场推荐指南](https://jingangking.com/recommend/) · [可信云旗舰评测](https://jingangking.com/reviews/kexinyun/) · [34 家品牌库](https://jingangking.com/brands/) · [5 大消费工具](https://jingangking.com/tools/)
 
 </div>
 
@@ -22,7 +22,7 @@
 
 ## ✨ 项目简介
 
-**机场king（[`jichangking.com`](https://jichangking.com)）** 不是简单的机场链接导航页，而是一个基于 **Astro 5 静态架构** 与 **单一事实源数据底座** 打造的中文跨境网络基础设施研究门户。
+**机场king（[`jingangking.com`](https://jingangking.com)）** 不是简单的机场链接导航页，而是一个基于 **Astro 5 静态架构** 与 **单一事实源数据底座** 打造的中文跨境网络基础设施研究门户。
 
 我们在用户购买网络服务之前，通过结构化的品牌与套餐数据、可复算的价格公式、五层解耦的线路与客户端技术百科、以及零后端上传的浏览器本地决策工具，建立清晰、透明、可核验的选择依据。
 
@@ -30,7 +30,7 @@
 
 | 维度 | 规模与特性 | 核心路径 |
 |---|---|---|
-| **静态页面矩阵** | **125 页** 静态 HTML（全站零断链、零孤立页、全量 `https://jichangking.com` 规范化） | `/` · `/sitemap-index.xml` |
+| **静态页面矩阵** | **125 页** 静态 HTML（全站零断链、零孤立页、全量 `https://jingangking.com` 规范化） | `/` · `/sitemap-index.xml` |
 | **万字级 S+ SEO 支柱** | **10 篇** 深度研究支柱（单篇 10,498–13,483 有效汉字，累计逾 **11.7 万字**） | `/recommend/` · `/reviews/kexinyun/` · `/ranking/` · `/pricing/` 等 |
 | **品牌与套餐数据库** | **34 家** 机场品牌档案 / **246 档** 套餐快照（首推全 IEPL 专线 **可信云**） | `/brands/` · `/brands/[slug]/` |
 | **透明消费决策工具** | **5 套** 纯本地实算引擎：价格比较、预算筛选、流量估算、客户端兼容、4 品牌横向对比 | `/tools/` |
@@ -55,7 +55,7 @@
 ## 🗂️ 目录结构
 
 ```text
-jichangking.com/
+jingangking.com/
 ├── astro.config.mjs              # Astro 5 静态站配置、公网索引开关与 Sitemap 过滤/lastmod
 ├── public/
 │   ├── .htaccess                 # Apache HTTPS/non-www 301、目录尾斜杠、404、Gzip 与缓存头
@@ -107,11 +107,11 @@ npm run preview
 1. 执行 `npm run build:prod`，确认自动验证输出 `0` 死链、`0` 隐私泄露、`10/10` 支柱达标。
 2. 仅将 **`dist/` 目录内全部文件**（务必包含隐藏文件 `dist/.htaccess`）上传至 Apache 站点根目录。
 3. 确认 Apache 虚拟主机已启用 `mod_rewrite`、`mod_headers`、`mod_deflate`、`mod_mime` 且开启 `AllowOverride All`。
-4. 上线后在 Google Search Console 与 Bing Webmaster Tools 提交站点地图：`https://jichangking.com/sitemap-index.xml`。
+4. 上线后在 Google Search Console 与 Bing Webmaster Tools 提交站点地图：`https://jingangking.com/sitemap-index.xml`。
 
 ---
 
 ## 📜 声明与许可
 
-- **独立第三方定位**：`机场king（jichangking.com）` 为独立网络服务研究门户，不冒充任何机场服务商官方网站、官方认证或官方客服。
+- **独立第三方定位**：`机场king（jingangking.com）` 为独立网络服务研究门户，不冒充任何机场服务商官方网站、官方认证或官方客服。
 - **变更记录**：详见 [CHANGELOG.md](./CHANGELOG.md)。

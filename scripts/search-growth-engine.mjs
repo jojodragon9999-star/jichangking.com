@@ -91,7 +91,7 @@ const pillarStats = pillarFiles.map((f) => {
 const report = `# SEARCH-GROWTH-REPORT.md — 主动搜索增长引擎周报
 
 生成日期：\`2026-12-25\`  
-目标域名：\`https://jichangking.com\`  
+目标域名：\`https://jingangking.com\`  
 执行引擎：\`scripts/search-growth-engine.mjs\`
 
 ## 1. 全站内容与关键词资产盘点
