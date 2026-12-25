@@ -1,0 +1,554 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GlacierHeroVisual from '../components/GlacierHeroVisual.astro';
+import BrandMonogram from '../components/BrandMonogram.astro';
+import AffiliateButton from '../components/AffiliateButton.astro';
+import ObservatoryCharts from '../components/ObservatoryCharts.astro';
+import {
+  brands,
+  plans,
+  clients,
+  aiTools,
+  shortDramaItems,
+  freeResources,
+  softwareTasks,
+  getCommercialOrderedBrands,
+  getBrandBySlug,
+  formatClientModeLabel,
+} from '../lib/data';
+import { SITE_CONFIG } from '../data/site-config';
+
+const orderedBrands = getCommercialOrderedBrands();
+const topCommercialFive = orderedBrands.slice(0, 5);
+const kexinyun = getBrandBySlug('kexinyun')!;
+
+const homeFaqs = [
+  {
+    q: '机场king（jichangking.com）是机场服务商官网吗？',
+    a: '不是。机场king（jichangking.com）是独立的中文机场推荐、品牌档案与网络性能研究门户。本站首推可信云并收录34家品牌资料，但不冒充任何服务商官方网站、官方认证或官方客服，所有推广链接均明确披露合作关系。',
+  },
+  {
+    q: '商业展示顺序会影响套餐价格计算器或客观排行吗？',
+    a: '不会。本站首推可信云并精选重点关注品牌，同时所有计算器、预算筛选器、每 GB 名义成本图表与客观排行均基于统一结构化数据与公开数学公式运行，即使关闭全部商业链接，工具与研究结论也不会发生任何变化。',
+  },
+  {
+    q: '本站对 34 家品牌的资料与套餐数据来源于哪里？',
+    a: '全站 34 家品牌的线路、套餐、流量与 AI/流媒体参数均依据官方公开资料与品牌原始清单核查整理，绝不伪造测速截图、0% 丢包率或虚构评分，具体实时表现以官网下单页与实际网络环境为准。',
+  },
+  {
+    q: '本站首推的可信云套餐体系适合哪些用户？',
+    a: '可信云主打全 IEPL 专线与全节点 x1 倍率、不限设备同时在线：轻量用户可选 ¥96/年（60GB/月）年费小礼包，日常主流用户可选 ¥25/月（150GB/月）基础版或 ¥50/月（300GB/月）标准版，大流量用户覆盖至 ¥200/月（1.2TB/月），另有 ¥50/50GB 一次性不限时流量包供备用。',
+  },
+  {
+    q: '使用 Clash、Shadowrocket 或 OpenWrt 软路由选机场最容易踩什么坑？',
+    a: '最大的隐性门槛是客户端适配差异。在我们审计的 34 家品牌资料中，有不少品牌主打专属客户端（下载登录即用）。如果你习惯使用 Clash Verge Rev、Mihomo、Shadowrocket 或 OpenClash，下单前建议先向官网核实目标套餐的第三方客户端支持方式。',
+  },
+];
+
+const homeFaqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: homeFaqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<BaseLayout
+  title="机场king｜机场推荐与网络服务研究指南"
+  description="机场king（jichangking.com）独立机场推荐与网络性能研究门户：首推全IEPL专线可信云，收录34家机场品牌档案、246档套餐价格研究、IEPL/IPLC线路百科、28款代理客户端、5大透明决策工具及AI/免费资源知识库。"
+  canonicalPath="/"
+  jsonLd={homeFaqSchema}
+>
+  <!-- 01 品牌主视觉 HERO -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge badge-cyan">GLACIER NETWORK OBSERVATORY · 独立网络服务研究门户</span>
+        <h1 class="hero-title">
+          机场king｜<span class="hero-title-accent">机场推荐与网络服务研究指南</span>
+        </h1>
+        <p class="hero-subtitle">
+          从机场品牌、套餐价格到线路技术与客户端，建立清晰、可比较、可核验的网络服务选择依据。商业推广与客观数据严格分离，零虚构测速，冲突透明留档。
+        </p>
+
+        <div class="hero-actions">
+          <a href="/recommend/" class="btn btn-primary">阅读 2027 机场推荐指南（S+）</a>
+          <a href="/reviews/kexinyun/" class="btn btn-secondary">可信云万字旗舰评测</a>
+          <a href="/tools/" class="btn btn-ghost">打开 5 大决策工具</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-chip">
+            <span class="metric-chip-val">{brands.length} 家</span>
+            <span class="metric-chip-lbl">已建档机场品牌</span>
+          </div>
+          <div class="metric-chip">
+            <span class="metric-chip-val">{plans.length} 档</span>
+            <span class="metric-chip-lbl">结构化套餐快照</span>
+          </div>
+          <div class="metric-chip">
+            <span class="metric-chip-val">{clients.length} 款</span>
+            <span class="metric-chip-lbl">六大平台客户端</span>
+          </div>
+          <div class="metric-chip">
+            <span class="metric-chip-val">10 篇</span>
+            <span class="metric-chip-lbl">万字级 S+ 支柱</span>
+          </div>
+        </div>
+      </div>
+
+      <GlacierHeroVisual brandCount={brands.length} planCount={plans.length} clientCount={clients.length} />
+    </div>
+  </section>
+
+  <!-- 02 核心机场推荐入口 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">02 · CORE RECOMMENDATION PILLARS</div>
+          <h2 class="section-title">核心机场推荐与决策支柱入口</h2>
+          <p class="section-desc">
+            每个核心搜索意图对应独立 S+ 万字级深度专题，先看方法论与价格边界，再做消费决策。
+          </p>
+        </div>
+        <a href="/recommend/" class="btn btn-ghost btn-sm">查看全部推荐专题 →</a>
+      </div>
+
+      <div class="grid-3">
+        <a href="/recommend/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:10px;">S+ 万字支柱</span>
+          <h3 style="margin:0 0 8px;color:var(--silver-ink);font-size:1.12rem;">2027 机场推荐与选购指南</h3>
+          <p style="margin:0;font-size:0.9rem;color:var(--silver-muted);">
+            按预算、流量、客户端与场景拆解 34 家品牌，提供 12 项购买前防坑核查表。
+          </p>
+        </a>
+
+        <a href="/ranking/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:10px;">S+ 万字支柱</span>
+          <h3 style="margin:0 0 8px;color:var(--silver-ink);font-size:1.12rem;">机场排行榜与品牌横向比较</h3>
+          <p style="margin:0;font-size:0.9rem;color:var(--silver-muted);">
+            拆解商业推荐序与客观数据排行的边界，按月付、年付与不限时维度客观对比。
+          </p>
+        </a>
+
+        <a href="/pricing/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:10px;">S+ 万字支柱</span>
+          <h3 style="margin:0 0 8px;color:var(--silver-ink);font-size:1.12rem;">机场套餐价格与性价比研究</h3>
+          <p style="margin:0;font-size:0.9rem;color:var(--silver-muted);">
+            基于 246 档真实套餐计算月均折算价与名义每 GB 成本，识破高倍率与年付陷阱。
+          </p>
+        </a>
+
+        <a href="/coupons/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:10px;">S+ 万字支柱</span>
+          <h3 style="margin:0 0 8px;color:var(--silver-ink);font-size:1.12rem;">机场优惠码与消费核验指南</h3>
+          <p style="margin:0;font-size:0.9rem;color:var(--silver-muted);">
+            汇总 34 家资料记载的优惠码、首单/续费差异与年付不适用边界，拒绝虚假限时诱导。
+          </p>
+        </a>
+
+        <a href="/research/stability/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:10px;">S+ 万字支柱</span>
+          <h3 style="margin:0 0 8px;color:var(--silver-ink);font-size:1.12rem;">稳定机场的判断与避坑模型</h3>
+          <p style="margin:0;font-size:0.9rem;color:var(--silver-muted);">
+            从专线架构、晚高峰拥塞、客户端锁定到无退款风险，建立稳健的主备组合方案。
+          </p>
+        </a>
+
+        <a href="/ai/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:10px;">S+ 万字支柱</span>
+          <h3 style="margin:0 0 8px;color:var(--silver-ink);font-size:1.12rem;">AI 机场与 45 款 AI 工具指南</h3>
+          <p style="margin:0;font-size:0.9rem;color:var(--silver-muted);">
+            分析 ChatGPT/Claude/Gemini 网络接入条件、IP 声誉与合规边界，联动 AI 工具实体库。
+          </p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 商业优先五强与 34 家品牌数据库 -->
+  <section class="section" style="background:rgba(11,23,42,0.45);border-top:1px solid var(--border-glass);border-bottom:1px solid var(--border-glass);">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">03 · BRAND DATABASE (34 AUDITED PROFILES)</div>
+          <h2 class="section-title">本站首推与 34 家品牌资料数据库</h2>
+          <p class="section-desc">
+            本站首推可信云，并精选暮光加速、微风网络、飞猫云、大佬云作为重点关注品牌；完整 34 家品牌库支持在独立数据库页按价格、线路、客户端与周期自由检索。
+          </p>
+        </div>
+        <a href="/brands/" class="btn btn-secondary btn-sm">进入完整 34 家品牌库 →</a>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:20px;">
+        {topCommercialFive.map((b) => (
+          <div class:list={['glass-card', b.isPrimaryFeatured ? 'glass-card-featured' : '']} style="display:flex;flex-direction:column;gap:14px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <BrandMonogram name={b.brandName} accentColor={b.accentColor} size={44} />
+                <div>
+                  <h3 style="margin:0;font-size:1.08rem;color:var(--silver-ink);">{b.brandName}</h3>
+                  <div style="font-size:0.78rem;color:var(--glacier-ice);">
+                    {b.isPrimaryFeatured ? '本站首推品牌 · 全 IEPL 专线' : '重点推荐品牌'}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="font-size:0.86rem;color:var(--silver-body);display:grid;gap:6px;">
+              <div><strong>线路资料：</strong>{b.routeType}</div>
+              <div><strong>起步参考：</strong>
+                {b.lowestYearlyPrice ? `年付 ¥${b.lowestYearlyPrice}/年` : ''}
+                {b.lowestYearlyPrice && b.lowestMonthlyPrice ? ' · ' : ''}
+                {b.lowestMonthlyPrice ? `月付 ¥${b.lowestMonthlyPrice}/月起` : '见详情'}
+              </div>
+              <div><strong>客户端条件：</strong>{formatClientModeLabel(b.clientMode)}</div>
+              <div><strong>优惠码资料：</strong>{b.coupon?.code ? `${b.coupon.code}（待核验）` : '暂无公开资料'}</div>
+            </div>
+
+            <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;">
+              <a href={b.canonicalUrl} class="btn btn-secondary btn-sm" style="flex:1;">查看完整档案</a>
+              <AffiliateButton url={b.registrationUrl} brandName={b.brandName} label="推广入口" variant={b.isPrimaryFeatured ? 'primary' : 'ghost'} size="sm" />
+            </div>
+          </div>
+        ))}
+
+        <div class="glass-card" style="display:flex;flex-direction:column;justify-content:space-between;background:rgba(15,28,49,0.55);">
+          <div>
+            <span class="badge badge-cyan" style="margin-bottom:10px;">完整数据库</span>
+            <h3 style="margin:0 0 10px;font-size:1.12rem;color:var(--silver-ink);">检索其余 29 家机场品牌档案</h3>
+            <p style="margin:0 0 12px;font-size:0.88rem;color:var(--silver-muted);">
+              包含 Firefly、无忧链接、闪跃、灵猫网络、跨界云、唯兔云、U1S1、光速云、Sogo云、星岛梦、二猫云、一翻云、全球云、隐形人、快狸、榴莲云、闪电鼠、环球梯、神行、云界线、宇宙云、飞V、梯子云、灵动云、速界、光年梯、浪网、边缘节点、极连云。
+            </p>
+          </div>
+          <a href="/brands/" class="btn btn-primary btn-sm">浏览全部 34 家品牌档案 →</a>
+        </div>
+      </div>
+
+      <div class="disclosure-box">
+        <strong>透明披露声明：</strong>本站首推可信云及重点推荐品牌的推广入口包含合作参数，不代表独立性能测试名次。所有数据均标注原始来源，价格与优惠以下单页实时展示为准。
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 可信云重点商业展示 -->
+  <section class="section">
+    <div class="container">
+      <div class="glass-card glass-card-featured" style="padding:28px;">
+        <div class="section-header" style="margin-bottom:20px;">
+          <div>
+            <div class="section-kicker">04 · PRIMARY FEATURED SPOTLIGHT</div>
+            <h2 class="section-title">本站首推品牌：可信云（全 IEPL 专线 · 全节点 x1）</h2>
+            <p class="section-desc">
+              覆盖 ¥96/年小礼包、¥25/月（150GB）基础版至 ¥200/月（1.2TB）旗舰版与 ¥50/50GB 一次性不限时流量包，支持多设备同时在线与自研/第三方客户端。
+            </p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a href="/reviews/kexinyun/" class="btn btn-secondary">阅读万字旗舰深评</a>
+            <AffiliateButton url={kexinyun.registrationUrl} brandName="可信云" label="访问可信云推广注册页" variant="primary" />
+          </div>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom:16px;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>套餐名称</th>
+                <th>套餐价格</th>
+                <th>流量规格</th>
+                <th>计费周期</th>
+                <th>名义每 GB</th>
+                <th>套餐特点</th>
+              </tr>
+            </thead>
+            <tbody>
+              {kexinyun.plans.map((p) => (
+                <tr class="tabular">
+                  <td style="font-weight:600;color:var(--silver-ink);">{p.name}</td>
+                  <td style="color:var(--glacier-ice);font-weight:700;">¥{p.price}</td>
+                  <td>{p.rawTraffic}</td>
+                  <td>{p.rawCycle}</td>
+                  <td>{p.nominalPerGB ? `¥${p.nominalPerGB.toFixed(3)}/GB` : '待核实'}</td>
+                  <td style="font-size:0.82rem;color:var(--silver-muted);">
+                    {p.billingCycle === 'one_time' ? '一次性购买、永久有效' : '全 IEPL · 全节点 x1 · 不限设备'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:0.84rem;color:var(--silver-muted);">
+          <span>新人优惠码：<code style="color:var(--glacier-ice);">xinyun888</code>（具体折扣及适用范围以下单页为准）</span>
+          <span>非服务商官方网站/官方客服 · 含推广合作参数</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 机场价格研究 & 06 网络性能研究 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">05 & 06 · PRICING & NETWORK OBSERVATORY RESEARCH</div>
+          <h2 class="section-title">机场价格研究与原创网络性能研究中心</h2>
+          <p class="section-desc">
+            拒绝无来源的假测速曲线。本站全部图表均直接基于已审计的 34 家品牌、246 档套餐与证据字段生成。
+          </p>
+        </div>
+        <a href="/research/" class="btn btn-secondary btn-sm">进入原创研究中心 →</a>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:20px;">
+        <ObservatoryCharts chart="pricing-bar" />
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <ObservatoryCharts chart="route-distribution" />
+          <ObservatoryCharts chart="evidence-coverage" />
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <a href="/research/performance/" class="glass-card" style="padding:18px;display:block;">
+          <strong style="color:var(--silver-ink);display:block;margin-bottom:6px;">网络性能评估体系</strong>
+          <span style="font-size:0.84rem;color:var(--silver-muted);">延迟、抖动、丢包与吞吐量 15 项必录实测规范。</span>
+        </a>
+        <a href="/research/traffic-cost/" class="glass-card" style="padding:18px;display:block;">
+          <strong style="color:var(--silver-ink);display:block;margin-bottom:6px;">套餐流量成本研究</strong>
+          <span style="font-size:0.84rem;color:var(--silver-muted);">月付、年付、一次性包真实单位成本拆解。</span>
+        </a>
+        <a href="/research/stability/" class="glass-card" style="padding:18px;display:block;">
+          <strong style="color:var(--silver-ink);display:block;margin-bottom:6px;">稳定机场判断模型</strong>
+          <span style="font-size:0.84rem;color:var(--silver-muted);">晚高峰拥塞、架构冗余与退款风控清单。</span>
+        </a>
+        <a href="/research/route-analysis/" class="glass-card" style="padding:18px;display:block;">
+          <strong style="color:var(--silver-ink);display:block;margin-bottom:6px;">线路与客户端分布</strong>
+          <span style="font-size:0.84rem;color:var(--silver-muted);">34 家品牌专线声明与专属客户端锁定分析。</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 机场线路百科 & 08 客户端与教程 -->
+  <section class="section" style="background:rgba(11,23,42,0.42);border-top:1px solid var(--border-glass);border-bottom:1px solid var(--border-glass);">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <div class="section-kicker">07 · NETWORK ENCYCLOPEDIA</div>
+          <h2 class="section-title" style="margin-bottom:12px;">机场线路与协议百科</h2>
+          <p class="section-desc" style="margin-bottom:18px;">
+            严格区分物理线路、路由调度、加密协议、代理内核与出口 IP 五层概念，不再被营销名词误导。
+          </p>
+          <div class="grid-2" style="gap:12px;">
+            <a href="/network/iepl/" class="glass-card" style="padding:16px;display:block;">
+              <strong style="color:var(--silver-ink);display:block;">IEPL / IPLC 专线全解</strong>
+              <span style="font-size:0.82rem;color:var(--silver-muted);">专线原理、三段瓶颈与公网中转差异（S+）</span>
+            </a>
+            <a href="/network/protocols/" class="glass-card" style="padding:16px;display:block;">
+              <strong style="color:var(--silver-ink);display:block;">主流代理协议百科</strong>
+              <span style="font-size:0.82rem;color:var(--silver-muted);">VLESS、Trojan、Shadowsocks、Hysteria 2</span>
+            </a>
+            <a href="/network/ip/" class="glass-card" style="padding:16px;display:block;">
+              <strong style="color:var(--silver-ink);display:block;">原生 IP 与流量倍率</strong>
+              <span style="font-size:0.82rem;color:var(--silver-muted);">原生/住宅/广播 IP 与 x1 倍率算账</span>
+            </a>
+            <a href="/network/bgp/" class="glass-card" style="padding:16px;display:block;">
+              <strong style="color:var(--silver-ink);display:block;">BGP 路由与节点地区</strong>
+              <span style="font-size:0.82rem;color:var(--silver-muted);">三网优化、亚太/欧美节点覆盖研究</span>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-kicker">08 · CLIENTS & TUTORIALS</div>
+          <h2 class="section-title" style="margin-bottom:12px;">六大平台 28 款代理客户端与教程</h2>
+          <p class="section-desc" style="margin-bottom:18px;">
+            覆盖 Clash Verge Rev、v2rayN、Shadowrocket、Stash、Quantumult X、Surge、FlClash、sing-box 与 OpenClash。
+          </p>
+          <div class="grid-2" style="gap:12px;">
+            <a href="/clients/" class="glass-card" style="padding:16px;display:block;">
+              <strong style="color:var(--silver-ink);display:block;">28 款客户端完整总库</strong>
+              <span style="font-size:0.82rem;color:var(--silver-muted);">S+ 客户端兼容全书与官方开源入口</span>
+            </a>
+            <a href="/clients/windows/" class="glass-card" style="padding:16px;display:block;">
+              <strong style="color:var(--silver-ink);display:block;">Windows / macOS 桌面</strong>
+              <span style="font-size:0.82rem;color:var(--silver-muted);">Clash Verge Rev、v2rayN、Mihomo</span>
+            </a>
+            <a href="/clients/ios/" class="glass-card" style="padding:16px;display:block;">
+              <strong style="color:var(--silver-ink);display:block;">iOS / Android 移动</strong>
+              <span style="font-size:0.82rem;color:var(--silver-muted);">Shadowrocket、Stash、v2rayNG、Karing</span>
+            </a>
+            <a href="/tutorials/" class="glass-card" style="padding:16px;display:block;">
+              <strong style="color:var(--silver-ink);display:block;">订阅导入与排障教程</strong>
+              <span style="font-size:0.82rem;color:var(--silver-muted);">系统代理 vs TUN、DNS 与超时排查</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 特色消费决策工具 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">09 · TRANSPARENT DECISION TOOLS</div>
+          <h2 class="section-title">5 大可实际运行的消费决策工具</h2>
+          <p class="section-desc">
+            公式完全公开、未知数据绝不参与估算、商业推广绝不影响计算结果。全部在浏览器本地实时运行。
+          </p>
+        </div>
+        <a href="/tools/" class="btn btn-secondary btn-sm">打开全部工具 →</a>
+      </div>
+
+      <div class="grid-3">
+        <a href="/tools/price-calculator/" class="glass-card" style="display:block;">
+          <span class="badge badge-verified" style="margin-bottom:10px;">工具 01</span>
+          <h3 style="margin:0 0 6px;color:var(--silver-ink);font-size:1.06rem;">机场套餐价格比较器</h3>
+          <p style="margin:0;font-size:0.88rem;color:var(--silver-muted);">输入价格、付款周期、流量与重置规则，自动输出实付、月均折算与每 GB 名义成本。</p>
+        </a>
+        <a href="/tools/budget-selector/" class="glass-card" style="display:block;">
+          <span class="badge badge-verified" style="margin-bottom:10px;">工具 02</span>
+          <h3 style="margin:0 0 6px;color:var(--silver-ink);font-size:1.06rem;">机场预算与套餐选择器</h3>
+          <p style="margin:0;font-size:0.88rem;color:var(--silver-muted);">按每月预算、预计流量、周期偏好与使用场景，客观匹配 246 档已核查套餐。</p>
+        </a>
+        <a href="/tools/traffic-calculator/" class="glass-card" style="display:block;">
+          <span class="badge badge-verified" style="margin-bottom:10px;">工具 03</span>
+          <h3 style="margin:0 0 6px;color:var(--silver-ink);font-size:1.06rem;">月度流量消耗计算器</h3>
+          <p style="margin:0;font-size:0.88rem;color:var(--silver-muted);">按 4K/1080P 视频、音乐、网页、AI 对话、下载与设备数科学估算每月流量需求。</p>
+        </a>
+        <a href="/tools/client-compatibility/" class="glass-card" style="display:block;">
+          <span class="badge badge-verified" style="margin-bottom:10px;">工具 04</span>
+          <h3 style="margin:0 0 6px;color:var(--silver-ink);font-size:1.06rem;">客户端兼容查询引擎</h3>
+          <p style="margin:0;font-size:0.88rem;color:var(--silver-muted);">按操作系统、软件名、内核、协议与订阅格式检索 28 款代理客户端官方资料。</p>
+        </a>
+        <a href="/tools/brand-compare/" class="glass-card" style="display:block;">
+          <span class="badge badge-verified" style="margin-bottom:10px;">工具 05</span>
+          <h3 style="margin:0 0 6px;color:var(--silver-ink);font-size:1.06rem;">多品牌参数横向比较器</h3>
+          <p style="margin:0;font-size:0.88rem;color:var(--silver-muted);">任选多达 4 家品牌并列对比价格、流量、线路资料、倍率、设备限制与证据状态。</p>
+        </a>
+        <a href="/search/" class="glass-card" style="display:block;border-color:var(--border-glacier);">
+          <span class="badge badge-cyan" style="margin-bottom:10px;">Pagefind 中文检索</span>
+          <h3 style="margin:0 0 6px;color:var(--silver-ink);font-size:1.06rem;">全站中文静态搜索引擎</h3>
+          <p style="margin:0;font-size:0.88rem;color:var(--silver-muted);">毫秒级检索全部 34 家品牌、10 篇万字支柱、28 款客户端、AI 工具与软件教程。</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 AI、AI短剧、免费资源与软件教程扩展体系 -->
+  <section class="section" style="background:rgba(11,23,42,0.42);border-top:1px solid var(--border-glass);border-bottom:1px solid var(--border-glass);">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">10 · EXTENDED KNOWLEDGE ECOSYSTEM</div>
+          <h2 class="section-title">AI 工具、AI 短剧、免费资源与软件教程知识库</h2>
+          <p class="section-desc">
+            围绕核心用户真实延伸任务构建结构化实体库与任务指南，统一实体去重，不喧宾夺主。
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <a href="/ai/tools/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:8px;">{aiTools.length} 款实体</span>
+          <h3 style="margin:0 0 6px;color:var(--silver-ink);font-size:1.02rem;">AI 工具全景资料库</h3>
+          <p style="margin:0;font-size:0.84rem;color:var(--silver-muted);">覆盖对话、编程、研究、图像、视频、音频与本地部署 8 大类官方入口与限制。</p>
+        </a>
+        <a href="/ai/short-drama/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:8px;">{shortDramaItems.length} 份角色档案</span>
+          <h3 style="margin:0 0 6px;color:var(--silver-ink);font-size:1.02rem;">AI 短剧与漫剧制作</h3>
+          <p style="margin:0;font-size:0.84rem;color:var(--silver-muted);">9 步任务制作链、6 大环节工具角色映射与版权成本检查清单。</p>
+        </a>
+        <a href="/resources/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:8px;">{freeResources.length} 份合法资源</span>
+          <h3 style="margin:0 0 6px;color:var(--silver-ink);font-size:1.02rem;">免费资源分享大全</h3>
+          <p style="margin:0;font-size:0.84rem;color:var(--silver-muted);">网络检测、SEO、静态建站、开源软件、设计素材与学习文档 8 大分类。</p>
+        </a>
+        <a href="/software/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:8px;">{softwareTasks.length} 项任务实操</span>
+          <h3 style="margin:0 0 6px;color:var(--silver-ink);font-size:1.02rem;">软件工具与实用教程</h3>
+          <p style="margin:0;font-size:0.84rem;color:var(--silver-muted);">涵盖 Windows、macOS、开源、开发、办公、浏览器、客户端与建站 10 大领域。</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 最新研究与内容更新 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">11 · LATEST RESEARCH & CHANGELOG</div>
+          <h2 class="section-title">最新研究发布与数据治理更新</h2>
+        </div>
+      </div>
+
+      <div class="glass-card">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>更新日期</th>
+                <th>类型</th>
+                <th>发布/修订条目</th>
+                <th>状态说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="tabular">{SITE_CONFIG.updatedAt}</td>
+                <td><span class="badge badge-cyan">S+ 支柱发布</span></td>
+                <td><a href="/reviews/kexinyun/">可信云机场旗舰万字深评与套餐拆解</a></td>
+                <td>全 IEPL 专线 · 基础版 ¥25/月（150GB）与全系列 6 档完整核查</td>
+              </tr>
+              <tr>
+                <td class="tabular">{SITE_CONFIG.updatedAt}</td>
+                <td><span class="badge badge-verified">数据库建档</span></td>
+                <td><a href="/brands/">完成 34 家机场品牌与 246 档套餐全量结构化入库</a></td>
+                <td>待复核价格自动隔离，商业排序与客观计算严格解耦</td>
+              </tr>
+              <tr>
+                <td class="tabular">{SITE_CONFIG.updatedAt}</td>
+                <td><span class="badge badge-cyan">工具上线</span></td>
+                <td><a href="/tools/">发布 5 大消费决策工具（价格/预算/流量/客户端/品牌对比）</a></td>
+                <td>本地实算，公开公式，零商业干预</td>
+              </tr>
+              <tr>
+                <td class="tabular">{SITE_CONFIG.updatedAt}</td>
+                <td><span class="badge badge-untested">研究基线</span></td>
+                <td><a href="/research/">建立原创网络性能研究中心与证据完整度报告</a></td>
+                <td>公开 15 项实测准入规范与 34 家品牌结构化数据对照</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12 FAQ -->
+  <section class="section-tight">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">12 · FREQUENTLY ASKED QUESTIONS</div>
+          <h2 class="section-title">关于机场king研究门户与核验原则的常见问题</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        {homeFaqs.map((item) => (
+          <details class="faq-item">
+            <summary>{item.q}</summary>
+            <div class="faq-answer">{item.a}</div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

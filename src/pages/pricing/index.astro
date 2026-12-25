@@ -1,0 +1,65 @@
+---
+import PillarPageView from '../../components/PillarPageView.astro';
+import ObservatoryCharts from '../../components/ObservatoryCharts.astro';
+import { getObjectiveOneTimeLeaderboard, getObjectiveYearlyLeaderboard } from '../../lib/data';
+
+const yearlyTop = getObjectiveYearlyLeaderboard().slice(0, 10);
+const oneTimeTop = getObjectiveOneTimeLeaderboard().slice(0, 10);
+---
+
+<PillarPageView
+  pillarId="pricing-analysis"
+  breadcrumbs={[{ name: '套餐价格与性价比研究', href: '/pricing/' }]}
+>
+  <div slot="before-body" style="margin-bottom:26px;">
+    <ObservatoryCharts chart="pricing-bar" />
+
+    <div class="grid-2" style="margin-top:18px;gap:16px;">
+      <div style="padding:16px;border-radius:14px;background:rgba(8,17,32,0.68);border:1px solid var(--border-glass);">
+        <div style="font-size:0.88rem;font-weight:700;color:var(--glacier-ice);margin-bottom:10px;">
+          低门槛年付小包快照（按实付年费升序）
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" style="min-width:340px;">
+            <thead>
+              <tr><th>品牌</th><th>年付总价</th><th>月流量</th><th>折合月均</th></tr>
+            </thead>
+            <tbody>
+              {yearlyTop.map((p) => (
+                <tr class="tabular">
+                  <td>{p.brandName}</td>
+                  <td style="color:var(--glacier-ice);font-weight:700;">¥{p.price}</td>
+                  <td>{p.trafficGB}GB/月</td>
+                  <td>¥{p.monthlyEquivalentPrice?.toFixed(2)}/月</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div style="padding:16px;border-radius:14px;background:rgba(8,17,32,0.68);border:1px solid var(--border-glass);">
+        <div style="font-size:0.88rem;font-weight:700;color:var(--glacier-ice);margin-bottom:10px;">
+          一次性不限时流量包快照（按每 GB 升序）
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" style="min-width:340px;">
+            <thead>
+              <tr><th>品牌</th><th>一次性实付</th><th>总流量</th><th>每 GB</th></tr>
+            </thead>
+            <tbody>
+              {oneTimeTop.map((p) => (
+                <tr class="tabular">
+                  <td>{p.brandName}</td>
+                  <td style="color:var(--glacier-ice);font-weight:700;">¥{p.price}</td>
+                  <td>{p.trafficGB}GB</td>
+                  <td>¥{p.nominalPerGB?.toFixed(3)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</PillarPageView>

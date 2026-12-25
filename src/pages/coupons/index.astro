@@ -1,0 +1,47 @@
+---
+import PillarPageView from '../../components/PillarPageView.astro';
+import AffiliateButton from '../../components/AffiliateButton.astro';
+import { getCommercialOrderedBrands } from '../../lib/data';
+
+const brandsWithCoupons = getCommercialOrderedBrands().filter((b) => b.coupon && (b.coupon.code || b.coupon.note));
+---
+
+<PillarPageView
+  pillarId="coupons-consumer-guide"
+  breadcrumbs={[{ name: '机场优惠码与消费指南', href: '/coupons/' }]}
+>
+  <div slot="before-body" style="margin-bottom:26px;">
+    <div style="padding:18px;border-radius:14px;background:rgba(8,17,32,0.72);border:1px solid var(--border-glacier);">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;">
+        <strong style="color:var(--silver-ink);font-size:1rem;">34 家品牌优惠码资料台账（全量标注：待下单页核验）</strong>
+        <span class="badge badge-conditional">共 {brandsWithCoupons.length} 家含资料记载优惠信息 · 不保证当前有效</span>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>品牌</th>
+              <th>资料记载优惠码</th>
+              <th>折扣与限制说明（原始口径）</th>
+              <th>核验状态</th>
+              <th>入口</th>
+            </tr>
+          </thead>
+          <tbody>
+            {brandsWithCoupons.map((b) => (
+              <tr>
+                <td style="font-weight:700;color:var(--silver-ink);">
+                  <a href={b.canonicalUrl} style="color:inherit;">{b.brandName}</a>
+                </td>
+                <td>{b.coupon?.code ? <code>{b.coupon.code}</code> : '待复核'}</td>
+                <td style="font-size:0.84rem;color:var(--silver-body);">{b.coupon?.note}</td>
+                <td><span class="badge badge-conditional">待下单页核验</span></td>
+                <td><AffiliateButton url={b.registrationUrl} brandName={b.brandName} label="核验入口" variant="ghost" size="sm" /></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</PillarPageView>

@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { brands } from '../../lib/data';
+
+const x1Brands = brands.filter((b) => /x1|1倍|无倍率/i.test(b.multiplier));
+const nativeIpBrands = brands.filter((b) => /原生|住宅/.test(b.ipType));
+---
+
+<BaseLayout
+  title="原生IP、住宅IP与流量倍率完整解析｜别让高倍率吞噬你的套餐流量"
+  description="解释原生IP、住宅IP与广播IP的区别，剖析流媒体/AI解锁为什么不能由原生IP单向保证，并量化计算x1、x2、x5节点流量倍率对真实每GB成本的影响。"
+  canonicalPath="/network/ip/"
+  breadcrumbs={[
+    { name: '线路百科', href: '/network/' },
+    { name: '原生IP与流量倍率', href: '/network/ip/' },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/network/">线路百科</a><span>/</span><span>原生 IP 与流量倍率</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">IP ATTRIBUTES & TRAFFIC MULTIPLIER</span>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.55rem,2.7vw,2.15rem);color:#f8fafc;">
+          原生 IP、住宅 IP 与节点流量倍率深度解析
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:74ch;">
+          购买套餐时，决定「真实到手单价」的往往不是宣传页的大字月费，而是<strong>节点倍率</strong>；决定「AI 与流媒体风控概率」的则是<strong>出口 IP 声誉、共享人数与服务商地区策略</strong>，而非单纯一句「原生 IP」。
+        </p>
+      </header>
+
+      <div class="grid-2" style="margin-bottom:24px;">
+        <section class="glass-card">
+          <h2 style="margin:0 0 12px;font-size:1.16rem;color:var(--silver-ink);">一、原生 IP / 广播 IP / 住宅 IP 的真实边界</h2>
+          <ul style="margin:0;padding-left:18px;font-size:0.92rem;color:var(--silver-body);display:grid;gap:8px;">
+            <li><strong>原生 IP（Native IP）</strong>：IP 地址在 RIR（如 APNIC、ARIN）注册所属国家/地区与服务器实际物理所在地区一致。</li>
+            <li><strong>广播 IP（Broadcast IP）</strong>：从其他地区注册段通过 BGP 广播到当前机房使用，部分流媒体或电商风控库容易出现地区识别漂移。</li>
+            <li><strong>住宅/家宽 IP（ISP / Residential IP）</strong>：ASN 归属当地家庭宽带运营商而非商业数据中心（IDC），但在多人共享机场节点下仍可能因高频并发触发验证码或限流。</li>
+            <li><strong>核验提醒</strong>：可用 <a href="/resources/network/#ripestat">RIPEstat</a> 查阅 ASN 与注册信息，但切记注册地不等于物理机房位置，也绝不保证永久解锁 Netflix 或 ChatGPT。</li>
+          </ul>
+          <div style="margin-top:14px;font-size:0.84rem;color:var(--silver-muted);">
+            本轮资料明确标注「原生 IP / 原生住宅 IP」的品牌（共 {nativeIpBrands.length} 家，均为品牌公开资料整理）：
+            {nativeIpBrands.map((b, i) => (
+              <>
+                {i > 0 && '、'}
+                <a href={b.canonicalUrl}>{b.brandName}</a>
+              </>
+            ))}
+          </div>
+        </section>
+
+        <section class="glass-card">
+          <h2 style="margin:0 0 12px;font-size:1.16rem;color:var(--silver-ink);">二、节点流量倍率如何成倍放大真实流量成本？</h2>
+          <p style="margin:0 0 12px;font-size:0.92rem;color:var(--silver-body);">
+            公式非常直观：<strong>实际扣减流量 = 原始消耗流量 × 节点倍率</strong>。若某套餐标称 ¥25/月 150GB：
+          </p>
+          <div class="table-wrap" style="margin-bottom:12px;">
+            <table class="data-table" style="min-width:340px;">
+              <thead>
+                <tr><th>节点倍率</th><th>150GB 实际可用</th><th>真实每 GB 成本</th></tr>
+              </thead>
+              <tbody>
+                <tr class="tabular"><td>x1 倍率（不额外放大）</td><td style="color:var(--status-verified);">150 GB</td><td>¥0.167 / GB</td></tr>
+                <tr class="tabular"><td>x1.5 倍率</td><td>100 GB</td><td>¥0.250 / GB</td></tr>
+                <tr class="tabular"><td>x2.0 倍率（常见高成本专线）</td><td style="color:var(--status-conditional);">75 GB</td><td>¥0.333 / GB</td></tr>
+                <tr class="tabular"><td>x5.0 倍率（稀缺落地节点）</td><td style="color:var(--status-risk);">30 GB</td><td>¥0.833 / GB</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div style="font-size:0.84rem;color:var(--silver-muted);">
+            资料标注「全节点 x1 / 1倍 / 无倍率」的品牌（共 {x1Brands.length} 家）：
+            {x1Brands.map((b, i) => (
+              <>
+                {i > 0 && '、'}
+                <a href={b.canonicalUrl}>{b.brandName}</a>
+              </>
+            ))}
+          </div>
+        </section>
+      </div>
+
+      <InternalLinksPanel currentUrl="/network/ip/" />
+    </div>
+  </section>
+</BaseLayout>

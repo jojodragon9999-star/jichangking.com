@@ -1,0 +1,6335 @@
+{
+  "generatedAt": "2026-12-25",
+  "byUrl": {
+    "/": [
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "S+ 推荐支柱",
+        "reason": "2027 机场选购全框架"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "旗舰深评",
+        "reason": "可信云万字评测与冲突披露"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌数据库",
+        "reason": "34 家品牌档案筛选"
+      },
+      {
+        "targetUrl": "/tools/",
+        "anchorText": "5 大消费决策工具箱",
+        "relation": "决策工具箱",
+        "reason": "5 套透明公式计算工具"
+      }
+    ],
+    "/recommend/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "旗舰评测",
+        "reason": "主推品牌可信云万字深评与冲突披露"
+      },
+      {
+        "targetUrl": "/ranking/",
+        "anchorText": "机场排行榜与34家品牌横向比较（S+）",
+        "relation": "横向排行支柱",
+        "reason": "商业顺序与客观数据分离的 34 家品牌对比"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "246 档月付/年付/一次性流量包每 GB 成本分析"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验支柱",
+        "reason": "34 家优惠码汇总与首单续费陷阱识别"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌数据库",
+        "reason": "筛选与检索全部 34 家机场档案"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "预算筛选工具",
+        "reason": "按每月预算与流量需求客观匹配套餐"
+      },
+      {
+        "targetUrl": "/research/stability/",
+        "anchorText": "稳定机场判断方法与风控模型（S+）",
+        "relation": "稳定性研究",
+        "reason": "学习晚高峰与客户端锁定风险评估模型"
+      }
+    ],
+    "/ranking/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "旗舰评测",
+        "reason": "主推品牌可信云万字深评与冲突披露"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心推荐支柱",
+        "reason": "2027 机场选购全框架与场景化决策指南"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "246 档月付/年付/一次性流量包每 GB 成本分析"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验支柱",
+        "reason": "34 家优惠码汇总与首单续费陷阱识别"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌数据库",
+        "reason": "筛选与检索全部 34 家机场档案"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "预算筛选工具",
+        "reason": "按每月预算与流量需求客观匹配套餐"
+      },
+      {
+        "targetUrl": "/research/stability/",
+        "anchorText": "稳定机场判断方法与风控模型（S+）",
+        "relation": "稳定性研究",
+        "reason": "学习晚高峰与客户端锁定风险评估模型"
+      }
+    ],
+    "/pricing/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "旗舰评测",
+        "reason": "主推品牌可信云万字深评与冲突披露"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心推荐支柱",
+        "reason": "2027 机场选购全框架与场景化决策指南"
+      },
+      {
+        "targetUrl": "/ranking/",
+        "anchorText": "机场排行榜与34家品牌横向比较（S+）",
+        "relation": "横向排行支柱",
+        "reason": "商业顺序与客观数据分离的 34 家品牌对比"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验支柱",
+        "reason": "34 家优惠码汇总与首单续费陷阱识别"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌数据库",
+        "reason": "筛选与检索全部 34 家机场档案"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "预算筛选工具",
+        "reason": "按每月预算与流量需求客观匹配套餐"
+      },
+      {
+        "targetUrl": "/research/stability/",
+        "anchorText": "稳定机场判断方法与风控模型（S+）",
+        "relation": "稳定性研究",
+        "reason": "学习晚高峰与客户端锁定风险评估模型"
+      }
+    ],
+    "/coupons/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "旗舰评测",
+        "reason": "主推品牌可信云万字深评与冲突披露"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心推荐支柱",
+        "reason": "2027 机场选购全框架与场景化决策指南"
+      },
+      {
+        "targetUrl": "/ranking/",
+        "anchorText": "机场排行榜与34家品牌横向比较（S+）",
+        "relation": "横向排行支柱",
+        "reason": "商业顺序与客观数据分离的 34 家品牌对比"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "246 档月付/年付/一次性流量包每 GB 成本分析"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌数据库",
+        "reason": "筛选与检索全部 34 家机场档案"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "预算筛选工具",
+        "reason": "按每月预算与流量需求客观匹配套餐"
+      },
+      {
+        "targetUrl": "/research/stability/",
+        "anchorText": "稳定机场判断方法与风控模型（S+）",
+        "relation": "稳定性研究",
+        "reason": "学习晚高峰与客户端锁定风险评估模型"
+      }
+    ],
+    "/reviews/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "旗舰评测",
+        "reason": "主推品牌可信云万字深评与冲突披露"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心推荐支柱",
+        "reason": "2027 机场选购全框架与场景化决策指南"
+      },
+      {
+        "targetUrl": "/ranking/",
+        "anchorText": "机场排行榜与34家品牌横向比较（S+）",
+        "relation": "横向排行支柱",
+        "reason": "商业顺序与客观数据分离的 34 家品牌对比"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "246 档月付/年付/一次性流量包每 GB 成本分析"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验支柱",
+        "reason": "34 家优惠码汇总与首单续费陷阱识别"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌数据库",
+        "reason": "筛选与检索全部 34 家机场档案"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "预算筛选工具",
+        "reason": "按每月预算与流量需求客观匹配套餐"
+      },
+      {
+        "targetUrl": "/research/stability/",
+        "anchorText": "稳定机场判断方法与风控模型（S+）",
+        "relation": "稳定性研究",
+        "reason": "学习晚高峰与客户端锁定风险评估模型"
+      }
+    ],
+    "/reviews/kexinyun/": [
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心推荐支柱",
+        "reason": "2027 机场选购全框架与场景化决策指南"
+      },
+      {
+        "targetUrl": "/ranking/",
+        "anchorText": "机场排行榜与34家品牌横向比较（S+）",
+        "relation": "横向排行支柱",
+        "reason": "商业顺序与客观数据分离的 34 家品牌对比"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "246 档月付/年付/一次性流量包每 GB 成本分析"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验支柱",
+        "reason": "34 家优惠码汇总与首单续费陷阱识别"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌数据库",
+        "reason": "筛选与检索全部 34 家机场档案"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "预算筛选工具",
+        "reason": "按每月预算与流量需求客观匹配套餐"
+      },
+      {
+        "targetUrl": "/research/stability/",
+        "anchorText": "稳定机场判断方法与风控模型（S+）",
+        "relation": "稳定性研究",
+        "reason": "学习晚高峰与客户端锁定风险评估模型"
+      }
+    ],
+    "/brands/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "旗舰评测",
+        "reason": "主推品牌可信云万字深评与冲突披露"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心推荐支柱",
+        "reason": "2027 机场选购全框架与场景化决策指南"
+      },
+      {
+        "targetUrl": "/ranking/",
+        "anchorText": "机场排行榜与34家品牌横向比较（S+）",
+        "relation": "横向排行支柱",
+        "reason": "商业顺序与客观数据分离的 34 家品牌对比"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "246 档月付/年付/一次性流量包每 GB 成本分析"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验支柱",
+        "reason": "34 家优惠码汇总与首单续费陷阱识别"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "预算筛选工具",
+        "reason": "按每月预算与流量需求客观匹配套餐"
+      },
+      {
+        "targetUrl": "/research/stability/",
+        "anchorText": "稳定机场判断方法与风控模型（S+）",
+        "relation": "稳定性研究",
+        "reason": "学习晚高峰与客户端锁定风险评估模型"
+      }
+    ],
+    "/research/": [
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "性能评估支柱",
+        "reason": "延迟、抖动、丢包与吞吐量科学测量方法"
+      },
+      {
+        "targetUrl": "/research/stability/",
+        "anchorText": "稳定机场判断方法与风控模型（S+）",
+        "relation": "稳定性支柱",
+        "reason": "从线路冗余到无退款条款的风险预警体系"
+      },
+      {
+        "targetUrl": "/research/traffic-cost/",
+        "anchorText": "246档套餐流量成本量化研究",
+        "relation": "实数研究",
+        "reason": "34 家品牌 246 档套餐真实每 GB 成本分布"
+      },
+      {
+        "targetUrl": "/research/route-analysis/",
+        "anchorText": "34家品牌线路与客户端架构分析",
+        "relation": "架构统计",
+        "reason": "IEPL/IPLC/BGP 声明与专属客户端锁定分布"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "线路百科支柱",
+        "reason": "深入理解专线与公网中转物理链路差异"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "免费测速工具",
+        "reason": "使用 Cloudflare Speed Test、FAST.com 与 RIPEstat 本地自测"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "价格核算工具",
+        "reason": "公开公式自定义验算套餐单位成本"
+      }
+    ],
+    "/research/performance/": [
+      {
+        "targetUrl": "/research/",
+        "anchorText": "原创网络性能研究中心",
+        "relation": "研究中心总览",
+        "reason": "查阅 15 项实测准入元数据与全库证据覆盖率"
+      },
+      {
+        "targetUrl": "/research/stability/",
+        "anchorText": "稳定机场判断方法与风控模型（S+）",
+        "relation": "稳定性支柱",
+        "reason": "从线路冗余到无退款条款的风险预警体系"
+      },
+      {
+        "targetUrl": "/research/traffic-cost/",
+        "anchorText": "246档套餐流量成本量化研究",
+        "relation": "实数研究",
+        "reason": "34 家品牌 246 档套餐真实每 GB 成本分布"
+      },
+      {
+        "targetUrl": "/research/route-analysis/",
+        "anchorText": "34家品牌线路与客户端架构分析",
+        "relation": "架构统计",
+        "reason": "IEPL/IPLC/BGP 声明与专属客户端锁定分布"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "线路百科支柱",
+        "reason": "深入理解专线与公网中转物理链路差异"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "免费测速工具",
+        "reason": "使用 Cloudflare Speed Test、FAST.com 与 RIPEstat 本地自测"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "价格核算工具",
+        "reason": "公开公式自定义验算套餐单位成本"
+      }
+    ],
+    "/research/stability/": [
+      {
+        "targetUrl": "/research/",
+        "anchorText": "原创网络性能研究中心",
+        "relation": "研究中心总览",
+        "reason": "查阅 15 项实测准入元数据与全库证据覆盖率"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "性能评估支柱",
+        "reason": "延迟、抖动、丢包与吞吐量科学测量方法"
+      },
+      {
+        "targetUrl": "/research/traffic-cost/",
+        "anchorText": "246档套餐流量成本量化研究",
+        "relation": "实数研究",
+        "reason": "34 家品牌 246 档套餐真实每 GB 成本分布"
+      },
+      {
+        "targetUrl": "/research/route-analysis/",
+        "anchorText": "34家品牌线路与客户端架构分析",
+        "relation": "架构统计",
+        "reason": "IEPL/IPLC/BGP 声明与专属客户端锁定分布"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "线路百科支柱",
+        "reason": "深入理解专线与公网中转物理链路差异"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "免费测速工具",
+        "reason": "使用 Cloudflare Speed Test、FAST.com 与 RIPEstat 本地自测"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "价格核算工具",
+        "reason": "公开公式自定义验算套餐单位成本"
+      }
+    ],
+    "/research/traffic-cost/": [
+      {
+        "targetUrl": "/research/",
+        "anchorText": "原创网络性能研究中心",
+        "relation": "研究中心总览",
+        "reason": "查阅 15 项实测准入元数据与全库证据覆盖率"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "性能评估支柱",
+        "reason": "延迟、抖动、丢包与吞吐量科学测量方法"
+      },
+      {
+        "targetUrl": "/research/stability/",
+        "anchorText": "稳定机场判断方法与风控模型（S+）",
+        "relation": "稳定性支柱",
+        "reason": "从线路冗余到无退款条款的风险预警体系"
+      },
+      {
+        "targetUrl": "/research/route-analysis/",
+        "anchorText": "34家品牌线路与客户端架构分析",
+        "relation": "架构统计",
+        "reason": "IEPL/IPLC/BGP 声明与专属客户端锁定分布"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "线路百科支柱",
+        "reason": "深入理解专线与公网中转物理链路差异"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "免费测速工具",
+        "reason": "使用 Cloudflare Speed Test、FAST.com 与 RIPEstat 本地自测"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "价格核算工具",
+        "reason": "公开公式自定义验算套餐单位成本"
+      }
+    ],
+    "/research/route-analysis/": [
+      {
+        "targetUrl": "/research/",
+        "anchorText": "原创网络性能研究中心",
+        "relation": "研究中心总览",
+        "reason": "查阅 15 项实测准入元数据与全库证据覆盖率"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "性能评估支柱",
+        "reason": "延迟、抖动、丢包与吞吐量科学测量方法"
+      },
+      {
+        "targetUrl": "/research/stability/",
+        "anchorText": "稳定机场判断方法与风控模型（S+）",
+        "relation": "稳定性支柱",
+        "reason": "从线路冗余到无退款条款的风险预警体系"
+      },
+      {
+        "targetUrl": "/research/traffic-cost/",
+        "anchorText": "246档套餐流量成本量化研究",
+        "relation": "实数研究",
+        "reason": "34 家品牌 246 档套餐真实每 GB 成本分布"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "线路百科支柱",
+        "reason": "深入理解专线与公网中转物理链路差异"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "免费测速工具",
+        "reason": "使用 Cloudflare Speed Test、FAST.com 与 RIPEstat 本地自测"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "价格核算工具",
+        "reason": "公开公式自定义验算套餐单位成本"
+      }
+    ],
+    "/network/": [
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "核心技术支柱",
+        "reason": "IEPL 与 IPLC 专线原理与三段瓶颈深度解析"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议对比",
+        "reason": "VLESS、Trojan、Shadowsocks 与 Hysteria 2 边界"
+      },
+      {
+        "targetUrl": "/network/ip/",
+        "anchorText": "原生 IP、住宅 IP 与流量倍率真相",
+        "relation": "IP 与倍率",
+        "reason": "原生/住宅/广播 IP 及流量倍率对成本的真实影响"
+      },
+      {
+        "targetUrl": "/network/bgp/",
+        "anchorText": "BGP 多线调度与全球节点地区覆盖",
+        "relation": "路由与地区",
+        "reason": "BGP 三网优化与 34 家品牌节点地区覆盖矩阵"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容支柱",
+        "reason": "确认目标协议与代理内核、客户端软件的匹配关系"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "学习如何科学区分标称带宽与晚高峰实际吞吐"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "专线案例参考",
+        "reason": "查看可信云全 IEPL 与全节点 x1 倍率资料剖析"
+      }
+    ],
+    "/network/iepl/": [
+      {
+        "targetUrl": "/network/",
+        "anchorText": "机场线路与网络技术百科",
+        "relation": "线路百科总览",
+        "reason": "五层跨境网络技术概念解耦入口"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议对比",
+        "reason": "VLESS、Trojan、Shadowsocks 与 Hysteria 2 边界"
+      },
+      {
+        "targetUrl": "/network/ip/",
+        "anchorText": "原生 IP、住宅 IP 与流量倍率真相",
+        "relation": "IP 与倍率",
+        "reason": "原生/住宅/广播 IP 及流量倍率对成本的真实影响"
+      },
+      {
+        "targetUrl": "/network/bgp/",
+        "anchorText": "BGP 多线调度与全球节点地区覆盖",
+        "relation": "路由与地区",
+        "reason": "BGP 三网优化与 34 家品牌节点地区覆盖矩阵"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容支柱",
+        "reason": "确认目标协议与代理内核、客户端软件的匹配关系"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "学习如何科学区分标称带宽与晚高峰实际吞吐"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "专线案例参考",
+        "reason": "查看可信云全 IEPL 与全节点 x1 倍率资料剖析"
+      }
+    ],
+    "/network/protocols/": [
+      {
+        "targetUrl": "/network/",
+        "anchorText": "机场线路与网络技术百科",
+        "relation": "线路百科总览",
+        "reason": "五层跨境网络技术概念解耦入口"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "核心技术支柱",
+        "reason": "IEPL 与 IPLC 专线原理与三段瓶颈深度解析"
+      },
+      {
+        "targetUrl": "/network/ip/",
+        "anchorText": "原生 IP、住宅 IP 与流量倍率真相",
+        "relation": "IP 与倍率",
+        "reason": "原生/住宅/广播 IP 及流量倍率对成本的真实影响"
+      },
+      {
+        "targetUrl": "/network/bgp/",
+        "anchorText": "BGP 多线调度与全球节点地区覆盖",
+        "relation": "路由与地区",
+        "reason": "BGP 三网优化与 34 家品牌节点地区覆盖矩阵"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容支柱",
+        "reason": "确认目标协议与代理内核、客户端软件的匹配关系"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "学习如何科学区分标称带宽与晚高峰实际吞吐"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "专线案例参考",
+        "reason": "查看可信云全 IEPL 与全节点 x1 倍率资料剖析"
+      }
+    ],
+    "/network/ip/": [
+      {
+        "targetUrl": "/network/",
+        "anchorText": "机场线路与网络技术百科",
+        "relation": "线路百科总览",
+        "reason": "五层跨境网络技术概念解耦入口"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "核心技术支柱",
+        "reason": "IEPL 与 IPLC 专线原理与三段瓶颈深度解析"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议对比",
+        "reason": "VLESS、Trojan、Shadowsocks 与 Hysteria 2 边界"
+      },
+      {
+        "targetUrl": "/network/bgp/",
+        "anchorText": "BGP 多线调度与全球节点地区覆盖",
+        "relation": "路由与地区",
+        "reason": "BGP 三网优化与 34 家品牌节点地区覆盖矩阵"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容支柱",
+        "reason": "确认目标协议与代理内核、客户端软件的匹配关系"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "学习如何科学区分标称带宽与晚高峰实际吞吐"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "专线案例参考",
+        "reason": "查看可信云全 IEPL 与全节点 x1 倍率资料剖析"
+      }
+    ],
+    "/network/bgp/": [
+      {
+        "targetUrl": "/network/",
+        "anchorText": "机场线路与网络技术百科",
+        "relation": "线路百科总览",
+        "reason": "五层跨境网络技术概念解耦入口"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "核心技术支柱",
+        "reason": "IEPL 与 IPLC 专线原理与三段瓶颈深度解析"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议对比",
+        "reason": "VLESS、Trojan、Shadowsocks 与 Hysteria 2 边界"
+      },
+      {
+        "targetUrl": "/network/ip/",
+        "anchorText": "原生 IP、住宅 IP 与流量倍率真相",
+        "relation": "IP 与倍率",
+        "reason": "原生/住宅/广播 IP 及流量倍率对成本的真实影响"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容支柱",
+        "reason": "确认目标协议与代理内核、客户端软件的匹配关系"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "学习如何科学区分标称带宽与晚高峰实际吞吐"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "专线案例参考",
+        "reason": "查看可信云全 IEPL 与全节点 x1 倍率资料剖析"
+      }
+    ],
+    "/clients/": [
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/tutorials/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/tutorials/clash/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/tutorials/shadowrocket/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/tutorials/v2rayn/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/tutorials/subscription/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/tutorials/troubleshooting/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/tools/": [
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "联动工具",
+        "reason": "自定义折算月付、年付与一次性每 GB 成本"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "联动工具",
+        "reason": "按月预算与流量需求客观筛选 246 档套餐"
+      },
+      {
+        "targetUrl": "/tools/traffic-calculator/",
+        "anchorText": "月度代理流量需求计算器",
+        "relation": "联动工具",
+        "reason": "估算视频、AI 与多设备月度流量需求"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "联动工具",
+        "reason": "任选 4 家品牌同屏对照关键参数"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "联动工具",
+        "reason": "核对 28 款客户端系统、协议与订阅格式"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "阅读万字级套餐成本与避坑深度报告"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌评测",
+        "reason": "查看可信云完整套餐表与冲突披露"
+      }
+    ],
+    "/tools/price-calculator/": [
+      {
+        "targetUrl": "/tools/",
+        "anchorText": "5 大消费决策工具箱",
+        "relation": "决策工具箱总览",
+        "reason": "查看全部 5 套公开公式本地计算引擎"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "联动工具",
+        "reason": "按月预算与流量需求客观筛选 246 档套餐"
+      },
+      {
+        "targetUrl": "/tools/traffic-calculator/",
+        "anchorText": "月度代理流量需求计算器",
+        "relation": "联动工具",
+        "reason": "估算视频、AI 与多设备月度流量需求"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "联动工具",
+        "reason": "任选 4 家品牌同屏对照关键参数"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "联动工具",
+        "reason": "核对 28 款客户端系统、协议与订阅格式"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "阅读万字级套餐成本与避坑深度报告"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌评测",
+        "reason": "查看可信云完整套餐表与冲突披露"
+      }
+    ],
+    "/tools/budget-selector/": [
+      {
+        "targetUrl": "/tools/",
+        "anchorText": "5 大消费决策工具箱",
+        "relation": "决策工具箱总览",
+        "reason": "查看全部 5 套公开公式本地计算引擎"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "联动工具",
+        "reason": "自定义折算月付、年付与一次性每 GB 成本"
+      },
+      {
+        "targetUrl": "/tools/traffic-calculator/",
+        "anchorText": "月度代理流量需求计算器",
+        "relation": "联动工具",
+        "reason": "估算视频、AI 与多设备月度流量需求"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "联动工具",
+        "reason": "任选 4 家品牌同屏对照关键参数"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "联动工具",
+        "reason": "核对 28 款客户端系统、协议与订阅格式"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "阅读万字级套餐成本与避坑深度报告"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌评测",
+        "reason": "查看可信云完整套餐表与冲突披露"
+      }
+    ],
+    "/tools/traffic-calculator/": [
+      {
+        "targetUrl": "/tools/",
+        "anchorText": "5 大消费决策工具箱",
+        "relation": "决策工具箱总览",
+        "reason": "查看全部 5 套公开公式本地计算引擎"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "联动工具",
+        "reason": "自定义折算月付、年付与一次性每 GB 成本"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "联动工具",
+        "reason": "按月预算与流量需求客观筛选 246 档套餐"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "联动工具",
+        "reason": "任选 4 家品牌同屏对照关键参数"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "联动工具",
+        "reason": "核对 28 款客户端系统、协议与订阅格式"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "阅读万字级套餐成本与避坑深度报告"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌评测",
+        "reason": "查看可信云完整套餐表与冲突披露"
+      }
+    ],
+    "/tools/client-compatibility/": [
+      {
+        "targetUrl": "/tools/",
+        "anchorText": "5 大消费决策工具箱",
+        "relation": "决策工具箱总览",
+        "reason": "查看全部 5 套公开公式本地计算引擎"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "联动工具",
+        "reason": "自定义折算月付、年付与一次性每 GB 成本"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "联动工具",
+        "reason": "按月预算与流量需求客观筛选 246 档套餐"
+      },
+      {
+        "targetUrl": "/tools/traffic-calculator/",
+        "anchorText": "月度代理流量需求计算器",
+        "relation": "联动工具",
+        "reason": "估算视频、AI 与多设备月度流量需求"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "联动工具",
+        "reason": "任选 4 家品牌同屏对照关键参数"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "阅读万字级套餐成本与避坑深度报告"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌评测",
+        "reason": "查看可信云完整套餐表与冲突披露"
+      }
+    ],
+    "/tools/brand-compare/": [
+      {
+        "targetUrl": "/tools/",
+        "anchorText": "5 大消费决策工具箱",
+        "relation": "决策工具箱总览",
+        "reason": "查看全部 5 套公开公式本地计算引擎"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "联动工具",
+        "reason": "自定义折算月付、年付与一次性每 GB 成本"
+      },
+      {
+        "targetUrl": "/tools/budget-selector/",
+        "anchorText": "机场预算与套餐客观选择器",
+        "relation": "联动工具",
+        "reason": "按月预算与流量需求客观筛选 246 档套餐"
+      },
+      {
+        "targetUrl": "/tools/traffic-calculator/",
+        "anchorText": "月度代理流量需求计算器",
+        "relation": "联动工具",
+        "reason": "估算视频、AI 与多设备月度流量需求"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "联动工具",
+        "reason": "核对 28 款客户端系统、协议与订阅格式"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "价格研究支柱",
+        "reason": "阅读万字级套餐成本与避坑深度报告"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌评测",
+        "reason": "查看可信云完整套餐表与冲突披露"
+      }
+    ],
+    "/ai/": [
+      {
+        "targetUrl": "/ai/tools/",
+        "anchorText": "45 款 AI 工具全景资料库",
+        "relation": "45款 AI 工具库",
+        "reason": "按 8 大分类查阅官方入口与订阅/API 限制"
+      },
+      {
+        "targetUrl": "/ai/short-drama/",
+        "anchorText": "AI 短剧与 AI 漫剧 9 步制作专题",
+        "relation": "AI 短剧专题",
+        "reason": "9 步制作链与 40 份短剧工具角色档案"
+      },
+      {
+        "targetUrl": "/resources/ai/",
+        "anchorText": "免费AI资源（免费资源分类）",
+        "relation": "免费 AI 资源",
+        "reason": "本地推理 Ollama/LM Studio 与免费额度清单"
+      },
+      {
+        "targetUrl": "/tools/traffic-calculator/",
+        "anchorText": "月度代理流量需求计算器",
+        "relation": "AI 流量估算",
+        "reason": "估算日常 AI 对话与多模态使用月流量"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "机场选购支柱",
+        "reason": "结合 AI 办公场景挑选适配网络服务"
+      },
+      {
+        "targetUrl": "/network/ip/",
+        "anchorText": "原生 IP、住宅 IP 与流量倍率真相",
+        "relation": "原生 IP 百科",
+        "reason": "理解出口 IP 声誉、地区政策与风控边界"
+      },
+      {
+        "targetUrl": "/software/ai/",
+        "anchorText": "AI 软件工具（软件实用教程）",
+        "relation": "AI 软件实操",
+        "reason": "核对 AI 表格复算、代码审查与交互清单任务"
+      }
+    ],
+    "/ai/tools/": [
+      {
+        "targetUrl": "/ai/",
+        "anchorText": "AI 机场与 AI 工具完整指南（S+）",
+        "relation": "AI 机场支柱",
+        "reason": "ChatGPT/Claude/Gemini 网络接入条件与合规边界"
+      },
+      {
+        "targetUrl": "/ai/short-drama/",
+        "anchorText": "AI 短剧与 AI 漫剧 9 步制作专题",
+        "relation": "AI 短剧专题",
+        "reason": "9 步制作链与 40 份短剧工具角色档案"
+      },
+      {
+        "targetUrl": "/resources/ai/",
+        "anchorText": "免费AI资源（免费资源分类）",
+        "relation": "免费 AI 资源",
+        "reason": "本地推理 Ollama/LM Studio 与免费额度清单"
+      },
+      {
+        "targetUrl": "/tools/traffic-calculator/",
+        "anchorText": "月度代理流量需求计算器",
+        "relation": "AI 流量估算",
+        "reason": "估算日常 AI 对话与多模态使用月流量"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "机场选购支柱",
+        "reason": "结合 AI 办公场景挑选适配网络服务"
+      },
+      {
+        "targetUrl": "/network/ip/",
+        "anchorText": "原生 IP、住宅 IP 与流量倍率真相",
+        "relation": "原生 IP 百科",
+        "reason": "理解出口 IP 声誉、地区政策与风控边界"
+      },
+      {
+        "targetUrl": "/software/ai/",
+        "anchorText": "AI 软件工具（软件实用教程）",
+        "relation": "AI 软件实操",
+        "reason": "核对 AI 表格复算、代码审查与交互清单任务"
+      }
+    ],
+    "/ai/short-drama/": [
+      {
+        "targetUrl": "/ai/",
+        "anchorText": "AI 机场与 AI 工具完整指南（S+）",
+        "relation": "AI 机场支柱",
+        "reason": "ChatGPT/Claude/Gemini 网络接入条件与合规边界"
+      },
+      {
+        "targetUrl": "/ai/tools/",
+        "anchorText": "45 款 AI 工具全景资料库",
+        "relation": "45款 AI 工具库",
+        "reason": "按 8 大分类查阅官方入口与订阅/API 限制"
+      },
+      {
+        "targetUrl": "/resources/ai/",
+        "anchorText": "免费AI资源（免费资源分类）",
+        "relation": "免费 AI 资源",
+        "reason": "本地推理 Ollama/LM Studio 与免费额度清单"
+      },
+      {
+        "targetUrl": "/tools/traffic-calculator/",
+        "anchorText": "月度代理流量需求计算器",
+        "relation": "AI 流量估算",
+        "reason": "估算日常 AI 对话与多模态使用月流量"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "机场选购支柱",
+        "reason": "结合 AI 办公场景挑选适配网络服务"
+      },
+      {
+        "targetUrl": "/network/ip/",
+        "anchorText": "原生 IP、住宅 IP 与流量倍率真相",
+        "relation": "原生 IP 百科",
+        "reason": "理解出口 IP 声誉、地区政策与风控边界"
+      },
+      {
+        "targetUrl": "/software/ai/",
+        "anchorText": "AI 软件工具（软件实用教程）",
+        "relation": "AI 软件实操",
+        "reason": "核对 AI 表格复算、代码审查与交互清单任务"
+      }
+    ],
+    "/resources/": [
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "网络检测工具",
+        "reason": "Cloudflare Speed Test、FAST.com 与 RIPEstat"
+      },
+      {
+        "targetUrl": "/resources/seo/",
+        "anchorText": "免费SEO与网站检测（免费资源分类）",
+        "relation": "免费 SEO 工具",
+        "reason": "GSC、Bing 站长、PageSpeed 与结构化验证"
+      },
+      {
+        "targetUrl": "/resources/development/",
+        "anchorText": "免费建站与开发资源（免费资源分类）",
+        "relation": "静态建站资源",
+        "reason": "Astro、Pagefind、GitHub 与 Cloudflare Pages"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "结合免费网络检测工具开展可复现本地记录"
+      },
+      {
+        "targetUrl": "/software/open-source/",
+        "anchorText": "开源软件（软件实用教程）",
+        "relation": "开源软件教程",
+        "reason": "GitHub Releases、7-Zip、OBS 与 Audacity 实操"
+      },
+      {
+        "targetUrl": "/ai/tools/",
+        "anchorText": "45 款 AI 工具全景资料库",
+        "relation": "AI 工具库",
+        "reason": "查阅 45 款 AI 平台官方入口与费用边界"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络服务研究主支柱"
+      }
+    ],
+    "/software/": [
+      {
+        "targetUrl": "/software/network-clients/",
+        "anchorText": "网络客户端（软件实用教程）",
+        "relation": "客户端任务",
+        "reason": "核查 Clash、Mihomo 日志与 Shadowrocket 边界"
+      },
+      {
+        "targetUrl": "/software/site-building/",
+        "anchorText": "网站建设工具（软件实用教程）",
+        "relation": "建站实操",
+        "reason": "Astro 路由、Pagefind 检索与静态站验收"
+      },
+      {
+        "targetUrl": "/software/browser/",
+        "anchorText": "浏览器工具（软件实用教程）",
+        "relation": "浏览器排错",
+        "reason": "Chrome DevTools Network 面板耗时定位"
+      },
+      {
+        "targetUrl": "/resources/software/",
+        "anchorText": "免费开源桌面软件（免费资源分类）",
+        "relation": "免费开源软件",
+        "reason": "获取 7-Zip、VLC、OBS、Inkscape 等官方入口"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "代理客户端总库",
+        "reason": "返回 28 款网络代理软件实体库"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "网络故障手册",
+        "reason": "结合本地系统与浏览器排查网络异常"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络研究指南"
+      }
+    ],
+    "/about/": [
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "S+ 推荐支柱",
+        "reason": "2027 机场选购全框架"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "旗舰深评",
+        "reason": "可信云万字评测与冲突披露"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌数据库",
+        "reason": "34 家品牌档案筛选"
+      },
+      {
+        "targetUrl": "/tools/",
+        "anchorText": "5 大消费决策工具箱",
+        "relation": "决策工具箱",
+        "reason": "5 套透明公式计算工具"
+      }
+    ],
+    "/privacy/": [
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "S+ 推荐支柱",
+        "reason": "2027 机场选购全框架"
+      },
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "旗舰深评",
+        "reason": "可信云万字评测与冲突披露"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌数据库",
+        "reason": "34 家品牌档案筛选"
+      },
+      {
+        "targetUrl": "/tools/",
+        "anchorText": "5 大消费决策工具箱",
+        "relation": "决策工具箱",
+        "reason": "5 套透明公式计算工具"
+      }
+    ],
+    "/brands/firefly/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/weifeng/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/wuyoulianjie/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/shanyue/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/lingmao/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/kuajieyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/feimaoyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/weituyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/u1s1/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/lightspeed/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/sogoyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/xingdaomeng/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/ermaoyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/yifanyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/muguang/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/quanqiuyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/yinxingren/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/dalaoyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/kuaili/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/liulianyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/shandianshu/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/huanqiuti/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/shenxing/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/yunjiexian/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/yuzhouyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/feiv/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/tiziyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/lingdongyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/sujie/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/guangnianti/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/langwang/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/bianyuanjiedian/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/brands/jilianyun/": [
+      {
+        "targetUrl": "/reviews/kexinyun/",
+        "anchorText": "可信云机场旗舰万字深评（S+）",
+        "relation": "主推品牌对比",
+        "reason": "与本站主推品牌可信云的套餐结构与线路资料横向参照"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "所属数据库",
+        "reason": "返回 34 家机场品牌完整筛选数据库"
+      },
+      {
+        "targetUrl": "/tools/brand-compare/",
+        "anchorText": "34 家机场品牌参数横向比较器",
+        "relation": "消费决策工具",
+        "reason": "将本品牌与其他候选品牌并列对比价格、倍率与退款条款"
+      },
+      {
+        "targetUrl": "/tools/price-calculator/",
+        "anchorText": "机场套餐价格与每 GB 成本比较器",
+        "relation": "成本核算",
+        "reason": "自定义核算该品牌不同计费周期的每 GB 名义单价"
+      },
+      {
+        "targetUrl": "/pricing/",
+        "anchorText": "机场套餐价格与性价比研究（S+）",
+        "relation": "父级价格支柱",
+        "reason": "结合 246 档全库价格模型判断该品牌所处性价比区间"
+      },
+      {
+        "targetUrl": "/network/iepl/",
+        "anchorText": "IEPL / IPLC 专线完整技术指南（S+）",
+        "relation": "技术原理关联",
+        "reason": "理解线路声明中的 IEPL/IPLC 专线、BGP 与原生 IP 边界"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端兼容",
+        "reason": "核实专属客户端与 Clash/Shadowrocket 通用订阅差异"
+      },
+      {
+        "targetUrl": "/coupons/",
+        "anchorText": "机场优惠码与消费避坑指南（S+）",
+        "relation": "优惠核验",
+        "reason": "查阅 34 家品牌优惠码资料与下单前核验清单"
+      }
+    ],
+    "/clients/windows/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/macos/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/ios/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/android/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/linux/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/openwrt/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/clash-verge-rev/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/v2rayn/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/flclash/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/clash-nyanpasu/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/hiddify/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/karing/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/clash-mi/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/clash-party/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/v2rayng/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/clash-meta-for-android/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/nekobox-android/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/sing-box-android/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/shadowrocket/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/stash/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/quantumult-x/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/surge-ios/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/sing-box-ios/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/streisand/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/potatso/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/oneclick/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/surge-mac/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/sing-box-macos/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/v2raya/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/sing-box-desktop/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/openclash/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/passwall2/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/nikki/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/clients/homeproxy/": [
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "客户端总库支柱",
+        "reason": "六大平台 28 款代理客户端兼容全书"
+      },
+      {
+        "targetUrl": "/tutorials/",
+        "anchorText": "代理客户端实操与故障排查教程",
+        "relation": "实操教程中心",
+        "reason": "Clash、小火箭、v2rayN 与连接超时故障排查"
+      },
+      {
+        "targetUrl": "/tools/client-compatibility/",
+        "anchorText": "28 款客户端与协议兼容查询引擎",
+        "relation": "兼容查询工具",
+        "reason": "按系统、内核、协议与订阅格式筛选软件"
+      },
+      {
+        "targetUrl": "/tutorials/clash/",
+        "anchorText": "Clash Verge Rev 与 Mihomo 配置教程",
+        "relation": "桌面端教程",
+        "reason": "Clash Verge Rev 与 Mihomo 系统代理/TUN 配置"
+      },
+      {
+        "targetUrl": "/tutorials/shadowrocket/",
+        "anchorText": "Shadowrocket 小火箭使用与核验指南",
+        "relation": "移动端教程",
+        "reason": "Shadowrocket 官方核验与规则分流指南"
+      },
+      {
+        "targetUrl": "/tutorials/v2rayn/",
+        "anchorText": "v2rayN 多核心配置与选包教程",
+        "relation": "多核心教程",
+        "reason": "v2rayN 多核心选择（Xray/sing-box）与配置指南"
+      },
+      {
+        "targetUrl": "/tutorials/subscription/",
+        "anchorText": "机场订阅格式全解与防泄露守则",
+        "relation": "订阅安全指南",
+        "reason": "Clash YAML / sing-box JSON / URI 格式区别与防泄露"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "故障诊断",
+        "reason": "6 步法定位节点超时、订阅失败与 DNS 故障"
+      },
+      {
+        "targetUrl": "/network/protocols/",
+        "anchorText": "VLESS / Trojan / SS / Hysteria 2 协议百科",
+        "relation": "协议百科",
+        "reason": "核对 VLESS、Trojan、Hysteria 2 与内核要求"
+      },
+      {
+        "targetUrl": "/brands/",
+        "anchorText": "34家机场品牌资料数据库",
+        "relation": "品牌客户端核验",
+        "reason": "在 34 家品牌库中筛查专属客户端与通用订阅边界"
+      }
+    ],
+    "/resources/network/": [
+      {
+        "targetUrl": "/resources/",
+        "anchorText": "48 份合法免费资源分享大全",
+        "relation": "免费资源总览",
+        "reason": "浏览 8 大分类全部 48 份合法免费资源"
+      },
+      {
+        "targetUrl": "/resources/seo/",
+        "anchorText": "免费SEO与网站检测（免费资源分类）",
+        "relation": "免费 SEO 工具",
+        "reason": "GSC、Bing 站长、PageSpeed 与结构化验证"
+      },
+      {
+        "targetUrl": "/resources/development/",
+        "anchorText": "免费建站与开发资源（免费资源分类）",
+        "relation": "静态建站资源",
+        "reason": "Astro、Pagefind、GitHub 与 Cloudflare Pages"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "结合免费网络检测工具开展可复现本地记录"
+      },
+      {
+        "targetUrl": "/software/open-source/",
+        "anchorText": "开源软件（软件实用教程）",
+        "relation": "开源软件教程",
+        "reason": "GitHub Releases、7-Zip、OBS 与 Audacity 实操"
+      },
+      {
+        "targetUrl": "/ai/tools/",
+        "anchorText": "45 款 AI 工具全景资料库",
+        "relation": "AI 工具库",
+        "reason": "查阅 45 款 AI 平台官方入口与费用边界"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络服务研究主支柱"
+      }
+    ],
+    "/resources/seo/": [
+      {
+        "targetUrl": "/resources/",
+        "anchorText": "48 份合法免费资源分享大全",
+        "relation": "免费资源总览",
+        "reason": "浏览 8 大分类全部 48 份合法免费资源"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "网络检测工具",
+        "reason": "Cloudflare Speed Test、FAST.com 与 RIPEstat"
+      },
+      {
+        "targetUrl": "/resources/development/",
+        "anchorText": "免费建站与开发资源（免费资源分类）",
+        "relation": "静态建站资源",
+        "reason": "Astro、Pagefind、GitHub 与 Cloudflare Pages"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "结合免费网络检测工具开展可复现本地记录"
+      },
+      {
+        "targetUrl": "/software/open-source/",
+        "anchorText": "开源软件（软件实用教程）",
+        "relation": "开源软件教程",
+        "reason": "GitHub Releases、7-Zip、OBS 与 Audacity 实操"
+      },
+      {
+        "targetUrl": "/ai/tools/",
+        "anchorText": "45 款 AI 工具全景资料库",
+        "relation": "AI 工具库",
+        "reason": "查阅 45 款 AI 平台官方入口与费用边界"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络服务研究主支柱"
+      }
+    ],
+    "/resources/development/": [
+      {
+        "targetUrl": "/resources/",
+        "anchorText": "48 份合法免费资源分享大全",
+        "relation": "免费资源总览",
+        "reason": "浏览 8 大分类全部 48 份合法免费资源"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "网络检测工具",
+        "reason": "Cloudflare Speed Test、FAST.com 与 RIPEstat"
+      },
+      {
+        "targetUrl": "/resources/seo/",
+        "anchorText": "免费SEO与网站检测（免费资源分类）",
+        "relation": "免费 SEO 工具",
+        "reason": "GSC、Bing 站长、PageSpeed 与结构化验证"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "结合免费网络检测工具开展可复现本地记录"
+      },
+      {
+        "targetUrl": "/software/open-source/",
+        "anchorText": "开源软件（软件实用教程）",
+        "relation": "开源软件教程",
+        "reason": "GitHub Releases、7-Zip、OBS 与 Audacity 实操"
+      },
+      {
+        "targetUrl": "/ai/tools/",
+        "anchorText": "45 款 AI 工具全景资料库",
+        "relation": "AI 工具库",
+        "reason": "查阅 45 款 AI 平台官方入口与费用边界"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络服务研究主支柱"
+      }
+    ],
+    "/resources/design/": [
+      {
+        "targetUrl": "/resources/",
+        "anchorText": "48 份合法免费资源分享大全",
+        "relation": "免费资源总览",
+        "reason": "浏览 8 大分类全部 48 份合法免费资源"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "网络检测工具",
+        "reason": "Cloudflare Speed Test、FAST.com 与 RIPEstat"
+      },
+      {
+        "targetUrl": "/resources/seo/",
+        "anchorText": "免费SEO与网站检测（免费资源分类）",
+        "relation": "免费 SEO 工具",
+        "reason": "GSC、Bing 站长、PageSpeed 与结构化验证"
+      },
+      {
+        "targetUrl": "/resources/development/",
+        "anchorText": "免费建站与开发资源（免费资源分类）",
+        "relation": "静态建站资源",
+        "reason": "Astro、Pagefind、GitHub 与 Cloudflare Pages"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "结合免费网络检测工具开展可复现本地记录"
+      },
+      {
+        "targetUrl": "/software/open-source/",
+        "anchorText": "开源软件（软件实用教程）",
+        "relation": "开源软件教程",
+        "reason": "GitHub Releases、7-Zip、OBS 与 Audacity 实操"
+      },
+      {
+        "targetUrl": "/ai/tools/",
+        "anchorText": "45 款 AI 工具全景资料库",
+        "relation": "AI 工具库",
+        "reason": "查阅 45 款 AI 平台官方入口与费用边界"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络服务研究主支柱"
+      }
+    ],
+    "/resources/utilities/": [
+      {
+        "targetUrl": "/resources/",
+        "anchorText": "48 份合法免费资源分享大全",
+        "relation": "免费资源总览",
+        "reason": "浏览 8 大分类全部 48 份合法免费资源"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "网络检测工具",
+        "reason": "Cloudflare Speed Test、FAST.com 与 RIPEstat"
+      },
+      {
+        "targetUrl": "/resources/seo/",
+        "anchorText": "免费SEO与网站检测（免费资源分类）",
+        "relation": "免费 SEO 工具",
+        "reason": "GSC、Bing 站长、PageSpeed 与结构化验证"
+      },
+      {
+        "targetUrl": "/resources/development/",
+        "anchorText": "免费建站与开发资源（免费资源分类）",
+        "relation": "静态建站资源",
+        "reason": "Astro、Pagefind、GitHub 与 Cloudflare Pages"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "结合免费网络检测工具开展可复现本地记录"
+      },
+      {
+        "targetUrl": "/software/open-source/",
+        "anchorText": "开源软件（软件实用教程）",
+        "relation": "开源软件教程",
+        "reason": "GitHub Releases、7-Zip、OBS 与 Audacity 实操"
+      },
+      {
+        "targetUrl": "/ai/tools/",
+        "anchorText": "45 款 AI 工具全景资料库",
+        "relation": "AI 工具库",
+        "reason": "查阅 45 款 AI 平台官方入口与费用边界"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络服务研究主支柱"
+      }
+    ],
+    "/resources/software/": [
+      {
+        "targetUrl": "/resources/",
+        "anchorText": "48 份合法免费资源分享大全",
+        "relation": "免费资源总览",
+        "reason": "浏览 8 大分类全部 48 份合法免费资源"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "网络检测工具",
+        "reason": "Cloudflare Speed Test、FAST.com 与 RIPEstat"
+      },
+      {
+        "targetUrl": "/resources/seo/",
+        "anchorText": "免费SEO与网站检测（免费资源分类）",
+        "relation": "免费 SEO 工具",
+        "reason": "GSC、Bing 站长、PageSpeed 与结构化验证"
+      },
+      {
+        "targetUrl": "/resources/development/",
+        "anchorText": "免费建站与开发资源（免费资源分类）",
+        "relation": "静态建站资源",
+        "reason": "Astro、Pagefind、GitHub 与 Cloudflare Pages"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "结合免费网络检测工具开展可复现本地记录"
+      },
+      {
+        "targetUrl": "/software/open-source/",
+        "anchorText": "开源软件（软件实用教程）",
+        "relation": "开源软件教程",
+        "reason": "GitHub Releases、7-Zip、OBS 与 Audacity 实操"
+      },
+      {
+        "targetUrl": "/ai/tools/",
+        "anchorText": "45 款 AI 工具全景资料库",
+        "relation": "AI 工具库",
+        "reason": "查阅 45 款 AI 平台官方入口与费用边界"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络服务研究主支柱"
+      }
+    ],
+    "/resources/learning/": [
+      {
+        "targetUrl": "/resources/",
+        "anchorText": "48 份合法免费资源分享大全",
+        "relation": "免费资源总览",
+        "reason": "浏览 8 大分类全部 48 份合法免费资源"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "网络检测工具",
+        "reason": "Cloudflare Speed Test、FAST.com 与 RIPEstat"
+      },
+      {
+        "targetUrl": "/resources/seo/",
+        "anchorText": "免费SEO与网站检测（免费资源分类）",
+        "relation": "免费 SEO 工具",
+        "reason": "GSC、Bing 站长、PageSpeed 与结构化验证"
+      },
+      {
+        "targetUrl": "/resources/development/",
+        "anchorText": "免费建站与开发资源（免费资源分类）",
+        "relation": "静态建站资源",
+        "reason": "Astro、Pagefind、GitHub 与 Cloudflare Pages"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "结合免费网络检测工具开展可复现本地记录"
+      },
+      {
+        "targetUrl": "/software/open-source/",
+        "anchorText": "开源软件（软件实用教程）",
+        "relation": "开源软件教程",
+        "reason": "GitHub Releases、7-Zip、OBS 与 Audacity 实操"
+      },
+      {
+        "targetUrl": "/ai/tools/",
+        "anchorText": "45 款 AI 工具全景资料库",
+        "relation": "AI 工具库",
+        "reason": "查阅 45 款 AI 平台官方入口与费用边界"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络服务研究主支柱"
+      }
+    ],
+    "/resources/ai/": [
+      {
+        "targetUrl": "/resources/",
+        "anchorText": "48 份合法免费资源分享大全",
+        "relation": "免费资源总览",
+        "reason": "浏览 8 大分类全部 48 份合法免费资源"
+      },
+      {
+        "targetUrl": "/resources/network/",
+        "anchorText": "免费网络资源与检测（免费资源分类）",
+        "relation": "网络检测工具",
+        "reason": "Cloudflare Speed Test、FAST.com 与 RIPEstat"
+      },
+      {
+        "targetUrl": "/resources/seo/",
+        "anchorText": "免费SEO与网站检测（免费资源分类）",
+        "relation": "免费 SEO 工具",
+        "reason": "GSC、Bing 站长、PageSpeed 与结构化验证"
+      },
+      {
+        "targetUrl": "/resources/development/",
+        "anchorText": "免费建站与开发资源（免费资源分类）",
+        "relation": "静态建站资源",
+        "reason": "Astro、Pagefind、GitHub 与 Cloudflare Pages"
+      },
+      {
+        "targetUrl": "/research/performance/",
+        "anchorText": "网络性能评估体系与实测方法（S+）",
+        "relation": "实测方法论",
+        "reason": "结合免费网络检测工具开展可复现本地记录"
+      },
+      {
+        "targetUrl": "/software/open-source/",
+        "anchorText": "开源软件（软件实用教程）",
+        "relation": "开源软件教程",
+        "reason": "GitHub Releases、7-Zip、OBS 与 Audacity 实操"
+      },
+      {
+        "targetUrl": "/ai/tools/",
+        "anchorText": "45 款 AI 工具全景资料库",
+        "relation": "AI 工具库",
+        "reason": "查阅 45 款 AI 平台官方入口与费用边界"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络服务研究主支柱"
+      }
+    ],
+    "/software/windows/": [
+      {
+        "targetUrl": "/software/",
+        "anchorText": "10 大领域 50 项软件实用教程",
+        "relation": "软件教程总览",
+        "reason": "查看 10 大领域全部 50 项实用任务指南"
+      },
+      {
+        "targetUrl": "/software/network-clients/",
+        "anchorText": "网络客户端（软件实用教程）",
+        "relation": "客户端任务",
+        "reason": "核查 Clash、Mihomo 日志与 Shadowrocket 边界"
+      },
+      {
+        "targetUrl": "/software/site-building/",
+        "anchorText": "网站建设工具（软件实用教程）",
+        "relation": "建站实操",
+        "reason": "Astro 路由、Pagefind 检索与静态站验收"
+      },
+      {
+        "targetUrl": "/software/browser/",
+        "anchorText": "浏览器工具（软件实用教程）",
+        "relation": "浏览器排错",
+        "reason": "Chrome DevTools Network 面板耗时定位"
+      },
+      {
+        "targetUrl": "/resources/software/",
+        "anchorText": "免费开源桌面软件（免费资源分类）",
+        "relation": "免费开源软件",
+        "reason": "获取 7-Zip、VLC、OBS、Inkscape 等官方入口"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "代理客户端总库",
+        "reason": "返回 28 款网络代理软件实体库"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "网络故障手册",
+        "reason": "结合本地系统与浏览器排查网络异常"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络研究指南"
+      }
+    ],
+    "/software/macos/": [
+      {
+        "targetUrl": "/software/",
+        "anchorText": "10 大领域 50 项软件实用教程",
+        "relation": "软件教程总览",
+        "reason": "查看 10 大领域全部 50 项实用任务指南"
+      },
+      {
+        "targetUrl": "/software/network-clients/",
+        "anchorText": "网络客户端（软件实用教程）",
+        "relation": "客户端任务",
+        "reason": "核查 Clash、Mihomo 日志与 Shadowrocket 边界"
+      },
+      {
+        "targetUrl": "/software/site-building/",
+        "anchorText": "网站建设工具（软件实用教程）",
+        "relation": "建站实操",
+        "reason": "Astro 路由、Pagefind 检索与静态站验收"
+      },
+      {
+        "targetUrl": "/software/browser/",
+        "anchorText": "浏览器工具（软件实用教程）",
+        "relation": "浏览器排错",
+        "reason": "Chrome DevTools Network 面板耗时定位"
+      },
+      {
+        "targetUrl": "/resources/software/",
+        "anchorText": "免费开源桌面软件（免费资源分类）",
+        "relation": "免费开源软件",
+        "reason": "获取 7-Zip、VLC、OBS、Inkscape 等官方入口"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "代理客户端总库",
+        "reason": "返回 28 款网络代理软件实体库"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "网络故障手册",
+        "reason": "结合本地系统与浏览器排查网络异常"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络研究指南"
+      }
+    ],
+    "/software/open-source/": [
+      {
+        "targetUrl": "/software/",
+        "anchorText": "10 大领域 50 项软件实用教程",
+        "relation": "软件教程总览",
+        "reason": "查看 10 大领域全部 50 项实用任务指南"
+      },
+      {
+        "targetUrl": "/software/network-clients/",
+        "anchorText": "网络客户端（软件实用教程）",
+        "relation": "客户端任务",
+        "reason": "核查 Clash、Mihomo 日志与 Shadowrocket 边界"
+      },
+      {
+        "targetUrl": "/software/site-building/",
+        "anchorText": "网站建设工具（软件实用教程）",
+        "relation": "建站实操",
+        "reason": "Astro 路由、Pagefind 检索与静态站验收"
+      },
+      {
+        "targetUrl": "/software/browser/",
+        "anchorText": "浏览器工具（软件实用教程）",
+        "relation": "浏览器排错",
+        "reason": "Chrome DevTools Network 面板耗时定位"
+      },
+      {
+        "targetUrl": "/resources/software/",
+        "anchorText": "免费开源桌面软件（免费资源分类）",
+        "relation": "免费开源软件",
+        "reason": "获取 7-Zip、VLC、OBS、Inkscape 等官方入口"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "代理客户端总库",
+        "reason": "返回 28 款网络代理软件实体库"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "网络故障手册",
+        "reason": "结合本地系统与浏览器排查网络异常"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络研究指南"
+      }
+    ],
+    "/software/ai/": [
+      {
+        "targetUrl": "/software/",
+        "anchorText": "10 大领域 50 项软件实用教程",
+        "relation": "软件教程总览",
+        "reason": "查看 10 大领域全部 50 项实用任务指南"
+      },
+      {
+        "targetUrl": "/software/network-clients/",
+        "anchorText": "网络客户端（软件实用教程）",
+        "relation": "客户端任务",
+        "reason": "核查 Clash、Mihomo 日志与 Shadowrocket 边界"
+      },
+      {
+        "targetUrl": "/software/site-building/",
+        "anchorText": "网站建设工具（软件实用教程）",
+        "relation": "建站实操",
+        "reason": "Astro 路由、Pagefind 检索与静态站验收"
+      },
+      {
+        "targetUrl": "/software/browser/",
+        "anchorText": "浏览器工具（软件实用教程）",
+        "relation": "浏览器排错",
+        "reason": "Chrome DevTools Network 面板耗时定位"
+      },
+      {
+        "targetUrl": "/resources/software/",
+        "anchorText": "免费开源桌面软件（免费资源分类）",
+        "relation": "免费开源软件",
+        "reason": "获取 7-Zip、VLC、OBS、Inkscape 等官方入口"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "代理客户端总库",
+        "reason": "返回 28 款网络代理软件实体库"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "网络故障手册",
+        "reason": "结合本地系统与浏览器排查网络异常"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络研究指南"
+      }
+    ],
+    "/software/developer/": [
+      {
+        "targetUrl": "/software/",
+        "anchorText": "10 大领域 50 项软件实用教程",
+        "relation": "软件教程总览",
+        "reason": "查看 10 大领域全部 50 项实用任务指南"
+      },
+      {
+        "targetUrl": "/software/network-clients/",
+        "anchorText": "网络客户端（软件实用教程）",
+        "relation": "客户端任务",
+        "reason": "核查 Clash、Mihomo 日志与 Shadowrocket 边界"
+      },
+      {
+        "targetUrl": "/software/site-building/",
+        "anchorText": "网站建设工具（软件实用教程）",
+        "relation": "建站实操",
+        "reason": "Astro 路由、Pagefind 检索与静态站验收"
+      },
+      {
+        "targetUrl": "/software/browser/",
+        "anchorText": "浏览器工具（软件实用教程）",
+        "relation": "浏览器排错",
+        "reason": "Chrome DevTools Network 面板耗时定位"
+      },
+      {
+        "targetUrl": "/resources/software/",
+        "anchorText": "免费开源桌面软件（免费资源分类）",
+        "relation": "免费开源软件",
+        "reason": "获取 7-Zip、VLC、OBS、Inkscape 等官方入口"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "代理客户端总库",
+        "reason": "返回 28 款网络代理软件实体库"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "网络故障手册",
+        "reason": "结合本地系统与浏览器排查网络异常"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络研究指南"
+      }
+    ],
+    "/software/office/": [
+      {
+        "targetUrl": "/software/",
+        "anchorText": "10 大领域 50 项软件实用教程",
+        "relation": "软件教程总览",
+        "reason": "查看 10 大领域全部 50 项实用任务指南"
+      },
+      {
+        "targetUrl": "/software/network-clients/",
+        "anchorText": "网络客户端（软件实用教程）",
+        "relation": "客户端任务",
+        "reason": "核查 Clash、Mihomo 日志与 Shadowrocket 边界"
+      },
+      {
+        "targetUrl": "/software/site-building/",
+        "anchorText": "网站建设工具（软件实用教程）",
+        "relation": "建站实操",
+        "reason": "Astro 路由、Pagefind 检索与静态站验收"
+      },
+      {
+        "targetUrl": "/software/browser/",
+        "anchorText": "浏览器工具（软件实用教程）",
+        "relation": "浏览器排错",
+        "reason": "Chrome DevTools Network 面板耗时定位"
+      },
+      {
+        "targetUrl": "/resources/software/",
+        "anchorText": "免费开源桌面软件（免费资源分类）",
+        "relation": "免费开源软件",
+        "reason": "获取 7-Zip、VLC、OBS、Inkscape 等官方入口"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "代理客户端总库",
+        "reason": "返回 28 款网络代理软件实体库"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "网络故障手册",
+        "reason": "结合本地系统与浏览器排查网络异常"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络研究指南"
+      }
+    ],
+    "/software/browser/": [
+      {
+        "targetUrl": "/software/",
+        "anchorText": "10 大领域 50 项软件实用教程",
+        "relation": "软件教程总览",
+        "reason": "查看 10 大领域全部 50 项实用任务指南"
+      },
+      {
+        "targetUrl": "/software/network-clients/",
+        "anchorText": "网络客户端（软件实用教程）",
+        "relation": "客户端任务",
+        "reason": "核查 Clash、Mihomo 日志与 Shadowrocket 边界"
+      },
+      {
+        "targetUrl": "/software/site-building/",
+        "anchorText": "网站建设工具（软件实用教程）",
+        "relation": "建站实操",
+        "reason": "Astro 路由、Pagefind 检索与静态站验收"
+      },
+      {
+        "targetUrl": "/resources/software/",
+        "anchorText": "免费开源桌面软件（免费资源分类）",
+        "relation": "免费开源软件",
+        "reason": "获取 7-Zip、VLC、OBS、Inkscape 等官方入口"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "代理客户端总库",
+        "reason": "返回 28 款网络代理软件实体库"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "网络故障手册",
+        "reason": "结合本地系统与浏览器排查网络异常"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络研究指南"
+      }
+    ],
+    "/software/network-clients/": [
+      {
+        "targetUrl": "/software/",
+        "anchorText": "10 大领域 50 项软件实用教程",
+        "relation": "软件教程总览",
+        "reason": "查看 10 大领域全部 50 项实用任务指南"
+      },
+      {
+        "targetUrl": "/software/site-building/",
+        "anchorText": "网站建设工具（软件实用教程）",
+        "relation": "建站实操",
+        "reason": "Astro 路由、Pagefind 检索与静态站验收"
+      },
+      {
+        "targetUrl": "/software/browser/",
+        "anchorText": "浏览器工具（软件实用教程）",
+        "relation": "浏览器排错",
+        "reason": "Chrome DevTools Network 面板耗时定位"
+      },
+      {
+        "targetUrl": "/resources/software/",
+        "anchorText": "免费开源桌面软件（免费资源分类）",
+        "relation": "免费开源软件",
+        "reason": "获取 7-Zip、VLC、OBS、Inkscape 等官方入口"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "代理客户端总库",
+        "reason": "返回 28 款网络代理软件实体库"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "网络故障手册",
+        "reason": "结合本地系统与浏览器排查网络异常"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络研究指南"
+      }
+    ],
+    "/software/site-building/": [
+      {
+        "targetUrl": "/software/",
+        "anchorText": "10 大领域 50 项软件实用教程",
+        "relation": "软件教程总览",
+        "reason": "查看 10 大领域全部 50 项实用任务指南"
+      },
+      {
+        "targetUrl": "/software/network-clients/",
+        "anchorText": "网络客户端（软件实用教程）",
+        "relation": "客户端任务",
+        "reason": "核查 Clash、Mihomo 日志与 Shadowrocket 边界"
+      },
+      {
+        "targetUrl": "/software/browser/",
+        "anchorText": "浏览器工具（软件实用教程）",
+        "relation": "浏览器排错",
+        "reason": "Chrome DevTools Network 面板耗时定位"
+      },
+      {
+        "targetUrl": "/resources/software/",
+        "anchorText": "免费开源桌面软件（免费资源分类）",
+        "relation": "免费开源软件",
+        "reason": "获取 7-Zip、VLC、OBS、Inkscape 等官方入口"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "代理客户端总库",
+        "reason": "返回 28 款网络代理软件实体库"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "网络故障手册",
+        "reason": "结合本地系统与浏览器排查网络异常"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络研究指南"
+      }
+    ],
+    "/software/nas/": [
+      {
+        "targetUrl": "/software/",
+        "anchorText": "10 大领域 50 项软件实用教程",
+        "relation": "软件教程总览",
+        "reason": "查看 10 大领域全部 50 项实用任务指南"
+      },
+      {
+        "targetUrl": "/software/network-clients/",
+        "anchorText": "网络客户端（软件实用教程）",
+        "relation": "客户端任务",
+        "reason": "核查 Clash、Mihomo 日志与 Shadowrocket 边界"
+      },
+      {
+        "targetUrl": "/software/site-building/",
+        "anchorText": "网站建设工具（软件实用教程）",
+        "relation": "建站实操",
+        "reason": "Astro 路由、Pagefind 检索与静态站验收"
+      },
+      {
+        "targetUrl": "/software/browser/",
+        "anchorText": "浏览器工具（软件实用教程）",
+        "relation": "浏览器排错",
+        "reason": "Chrome DevTools Network 面板耗时定位"
+      },
+      {
+        "targetUrl": "/resources/software/",
+        "anchorText": "免费开源桌面软件（免费资源分类）",
+        "relation": "免费开源软件",
+        "reason": "获取 7-Zip、VLC、OBS、Inkscape 等官方入口"
+      },
+      {
+        "targetUrl": "/clients/",
+        "anchorText": "Clash 机场推荐与 28 款代理客户端全书（S+）",
+        "relation": "代理客户端总库",
+        "reason": "返回 28 款网络代理软件实体库"
+      },
+      {
+        "targetUrl": "/tutorials/troubleshooting/",
+        "anchorText": "代理连接超时、DNS 与系统代理排障手册",
+        "relation": "网络故障手册",
+        "reason": "结合本地系统与浏览器排查网络异常"
+      },
+      {
+        "targetUrl": "/recommend/",
+        "anchorText": "2027 机场推荐与选择指南（S+）",
+        "relation": "核心门户支柱",
+        "reason": "返回机场推荐与网络研究指南"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+---
+import PillarPageView from '../../components/PillarPageView.astro';
+---
+
+<PillarPageView
+  pillarId="recommend-guide"
+  breadcrumbs={[{ name: '2027 机场推荐指南', href: '/recommend/' }]}
+>
+  <div slot="before-body" style="margin-bottom:24px;">
+    <div class="grid-3" style="gap:12px;">
+      <a href="/tools/budget-selector/" style="padding:14px;border-radius:12px;background:rgba(8,17,32,0.68);border:1px solid var(--border-glacier);display:block;">
+        <strong style="color:var(--glacier-ice);display:block;font-size:0.92rem;">按预算自动筛选套餐 →</strong>
+        <span style="font-size:0.8rem;color:var(--silver-muted);">在 246 档已核查套餐中按月预算与流量匹配</span>
+      </a>
+      <a href="/brands/" style="padding:14px;border-radius:12px;background:rgba(8,17,32,0.68);border:1px solid var(--border-glass);display:block;">
+        <strong style="color:var(--silver-ink);display:block;font-size:0.92rem;">浏览 34 家完整品牌库 →</strong>
+        <span style="font-size:0.8rem;color:var(--silver-muted);">逐一核查线路、客户端模式与退款条款</span>
+      </a>
+      <a href="/reviews/kexinyun/" style="padding:14px;border-radius:12px;background:rgba(8,17,32,0.68);border:1px solid var(--border-glass);display:block;">
+        <strong style="color:var(--silver-ink);display:block;font-size:0.92rem;">主推品牌：可信云评测 →</strong>
+        <span style="font-size:0.8rem;color:var(--silver-muted);">查看全 IEPL 专线万字级结构拆解与套餐详解</span>
+      </a>
+    </div>
+  </div>
+</PillarPageView>

@@ -1,0 +1,219 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { clients, type ClientEntity } from '../../lib/data';
+
+interface PlatformDef {
+  slug: string;
+  key: string;
+  title: string;
+  desc: string;
+  safetyNote: string;
+}
+
+export function getStaticPaths() {
+  const PLATFORMS: PlatformDef[] = [
+    {
+      slug: 'windows',
+      key: 'Windows',
+      title: 'Windows 机场代理客户端大全与选型指南',
+      desc: '收录 Clash Verge Rev、v2rayN、FlClash、Clash Nyanpasu、Hiddify、Karing、Clash Mi 与 Clash Party 等主流 Windows 客户端官方入口与内核边界。',
+      safetyNote: '安装前核对 Windows 架构（x64/ARM64）、官方 GitHub Release 发布者与签名，切勿将已归档的旧 Clash for Windows 当作 Clash Verge Rev。',
+    },
+    {
+      slug: 'macos',
+      key: 'macOS',
+      title: 'macOS / Mac 机场代理客户端选型指南',
+      desc: '区分 Apple Silicon（arm64）、Intel（x86_64）与 Universal DMG/PKG 资产，涵盖 Clash Verge Rev、Surge Mac、FlClash、v2rayN 与 sing-box。',
+      safetyNote: '请仅从官方仓库或开发者官网获取安装包，保持 macOS 系统安全与 Gatekeeper 防护，不运行来历不明的提权脚本。',
+    },
+    {
+      slug: 'ios',
+      key: 'iOS',
+      title: 'iOS / iPadOS 苹果代理客户端档案（小火箭 / Stash / 圈X / Surge）',
+      desc: '梳理 Shadowrocket、Stash、Quantumult X、Surge 5、sing-box for iOS、Hiddify、Karing、Streisand 等官方 App Store 生态实体。',
+      safetyNote: '不同 App Store 地区上架、售价与内购条件存在差异；本站仅提供合法官方入口参考，严禁共享账号、破解版或不明企业签名证书。',
+    },
+    {
+      slug: 'android',
+      key: 'Android',
+      title: 'Android 安卓机场代理客户端大全',
+      desc: '覆盖 v2rayNG、FlClash、Clash Meta for Android、NekoBox、sing-box for Android、Hiddify 与 Karing，区分 CPU ABI 与 VPN 权限管理。',
+      safetyNote: '核对 CPU ABI（arm64-v8a / armeabi-v7a）与官方包名签名，绝不从第三方下载站安装来历不明的同名 APK。',
+    },
+    {
+      slug: 'linux',
+      key: 'Linux',
+      title: 'Linux 桌面与网关代理客户端档案',
+      desc: '收录 Clash Verge Rev、v2rayN、FlClash、v2rayA、sing-box Desktop 与 Hiddify，区分 DEB/RPM/AppImage 与桌面/服务器权限差异。',
+      safetyNote: '不同发行版（Ubuntu、Debian、Arch、Fedora）依赖与系统代理行为不同，开启 TUN 前请核查权限与防火墙规则。',
+    },
+    {
+      slug: 'openwrt',
+      key: 'OpenWrt',
+      title: 'OpenWrt 软路由代理客户端专题（OpenClash / PassWall2 / Nikki / HomeProxy）',
+      desc: '面向旁路由与主路由用户的 OpenWrt 代理插件实体库，覆盖 LuCI、firewall4、内核空间与架构匹配要点。',
+      safetyNote: '刷入或安装 OpenWrt 插件前必须先核对固件版本、包管理器（opkg/apk）、CPU 架构、剩余闪存空间并做好配置备份与回滚方案。',
+    },
+  ];
+  const platformPaths = PLATFORMS.map((plat) => ({
+    params: { slug: plat.slug },
+    props: { kind: 'platform' as const, platform: plat, client: null },
+  }));
+  const clientPaths = clients.map((c) => ({
+    params: { slug: c.clientId },
+    props: { kind: 'client' as const, platform: null, client: c },
+  }));
+  return [...platformPaths, ...clientPaths];
+}
+
+const { kind, platform, client } = Astro.props as {
+  kind: 'platform' | 'client';
+  platform: PlatformDef | null;
+  client: ClientEntity | null;
+};
+
+const platformClients = platform ? clients.filter((c) => c.platforms.includes(platform.key)) : [];
+---
+
+{kind === 'platform' && platform && (
+  <BaseLayout
+    title={platform.title}
+    description={platform.desc}
+    canonicalPath={`/clients/${platform.slug}/`}
+    breadcrumbs={[
+      { name: '代理客户端总库', href: '/clients/' },
+      { name: `${platform.key} 平台`, href: `/clients/${platform.slug}/` },
+    ]}
+  >
+    <section class="section-tight">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+          <a href="/">首页</a><span>/</span><a href="/clients/">代理客户端总库</a><span>/</span><span>{platform.key}</span>
+        </nav>
+
+        <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+          <span class="badge badge-cyan" style="margin-bottom:10px;">PLATFORM HUB · {platform.key.toUpperCase()}</span>
+          <h1 style="margin:0 0 10px;font-size:clamp(1.55rem,2.7vw,2.15rem);color:#f8fafc;">{platform.title}</h1>
+          <p style="margin:0 0 12px;color:var(--silver-body);max-width:74ch;">{platform.desc}</p>
+          <div style="padding:12px 14px;border-radius:10px;background:rgba(251,191,36,0.08);border:1px solid rgba(251,191,36,0.24);font-size:0.84rem;color:#fde68a;">
+            <strong>安装与安全核验提示：</strong>{platform.safetyNote}
+          </div>
+        </header>
+
+        <div class="grid-2">
+          {platformClients.map((c) => (
+            <article class="glass-card" style="display:flex;flex-direction:column;gap:10px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+                <h2 style="margin:0;font-size:1.12rem;color:var(--silver-ink);">
+                  <a href={c.canonicalUrl} style="color:inherit;">{c.name}</a>
+                </h2>
+                <span class="badge badge-cyan">{c.cores[0]}</span>
+              </div>
+              <p style="margin:0;font-size:0.88rem;color:var(--silver-body);">{c.facts}</p>
+              <div style="font-size:0.82rem;color:var(--silver-muted);">
+                <strong>配置格式：</strong>{c.configFormats.join('、')} · <strong>研究方向：</strong>{c.researchFocus}
+              </div>
+              <div style="margin-top:auto;display:flex;gap:8px;padding-top:6px;">
+                <a href={c.canonicalUrl} class="btn btn-secondary btn-sm">查看完整客户端档案</a>
+                {c.officialUrl && (
+                  <a href={c.officialUrl} target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">官方入口 ↗</a>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <InternalLinksPanel currentUrl={`/clients/${platform.slug}/`} />
+      </div>
+    </section>
+  </BaseLayout>
+)}
+
+{kind === 'client' && client && (
+  <BaseLayout
+    title={`${client.name}下载与使用指南：${client.researchFocus}`}
+    description={client.answerFirst || `${client.name}官方入口、支持平台、核心协议、订阅兼容性与故障排查指南。`}
+    canonicalPath={client.canonicalUrl}
+    ogType="article"
+    breadcrumbs={[
+      { name: '代理客户端总库', href: '/clients/' },
+      { name: client.name, href: client.canonicalUrl },
+    ]}
+    jsonLd={
+      client.faqs.length > 0
+        ? {
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: client.faqs.map((f) => ({
+              '@type': 'Question',
+              name: f.q,
+              acceptedAnswer: { '@type': 'Answer', text: f.a },
+            })),
+          }
+        : undefined
+    }
+  >
+    <article class="section-tight">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+          <a href="/">首页</a><span>/</span><a href="/clients/">代理客户端总库</a><span>/</span><span>{client.name}</span>
+        </nav>
+
+        <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+            <span class="badge badge-cyan">客户端实体档案 · {client.clientId}</span>
+            <span class="badge badge-untested">入口核查日期：{client.checkedAt}</span>
+          </div>
+          <h1 style="margin:0 0 12px;font-size:clamp(1.55rem,2.7vw,2.15rem);color:#f8fafc;">
+            {client.name} 客户端详解：{client.researchFocus}与兼容核验
+          </h1>
+          <p style="margin:0 0 16px;color:var(--silver-ink);font-size:0.96rem;">{client.answerFirst}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            {client.officialUrl && (
+              <a href={client.officialUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                访问官方项目 / 商店页面 ↗
+              </a>
+            )}
+            <a href="/tools/client-compatibility/" class="btn btn-secondary btn-sm">对比其他客户端兼容性</a>
+            <a href="/tutorials/" class="btn btn-ghost btn-sm">订阅导入与排障教程</a>
+          </div>
+        </header>
+
+        <section class="glass-card" style="margin-bottom:24px;">
+          <h2 style="margin:0 0 14px;font-size:1.18rem;color:var(--silver-ink);">实体技术规格与边界说明</h2>
+          <div class="table-wrap">
+            <table class="data-table">
+              <tbody>
+                <tr><th style="width:180px;">软件名称 / ID</th><td>{client.name}（<code>{client.clientId}</code>）</td></tr>
+                <tr><th>支持平台范围</th><td>{client.platformsRaw}</td></tr>
+                <tr><th>关联内核资料</th><td>{client.cores.join('、')}</td></tr>
+                <tr><th>常见协议支持（依版本核对）</th><td>{client.protocols.join('、')}</td></tr>
+                <tr><th>订阅 / 配置格式</th><td>{client.configFormats.join('、')}</td></tr>
+                <tr><th>官方项目 / 产品入口</th><td>{client.officialUrl ? <a href={client.officialUrl} target="_blank" rel="noopener noreferrer">{client.officialUrl}</a> : '待核实'}</td></tr>
+                <tr><th>事实更新与核查记录</th><td>{client.facts}（{client.checkNote}）</td></tr>
+                <tr><th>重要实体边界</th><td>第三方客户端软件仅负责本地配置与连接管理，不包含任何节点或机场流量；软件支持某协议不代表自动兼容采用「专属客户端」的机场套餐。</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        {client.faqs.length > 0 && (
+          <section style="margin-bottom:24px;">
+            <h2 style="margin:0 0 14px;font-size:1.2rem;color:var(--silver-ink);">{client.name} 常见问题解答（AEO）</h2>
+            <div class="faq-list">
+              {client.faqs.map((item) => (
+                <details class="faq-item">
+                  <summary>{item.q}</summary>
+                  <div class="faq-answer">{item.a}</div>
+                </details>
+              ))}
+            </div>
+          </section>
+        )}
+
+        <InternalLinksPanel currentUrl={client.canonicalUrl} />
+      </div>
+    </article>
+  </BaseLayout>
+)}

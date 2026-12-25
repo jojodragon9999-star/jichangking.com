@@ -1,0 +1,75 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+
+const toolsList = [
+  {
+    href: '/tools/price-calculator/',
+    badge: '工具 01 · 价格核算',
+    title: '机场套餐价格比较器',
+    desc: '输入实际价格、付款周期、流量额度、重置方式与节点倍率，实时输出月均折算、每 GB 名义成本及多套餐并列对照表。',
+  },
+  {
+    href: '/tools/budget-selector/',
+    badge: '工具 02 · 预算匹配',
+    title: '机场预算与套餐选择器',
+    desc: '输入每月预算、预计月流量与场景偏好，在 34 家品牌已确认套餐中客观筛选符合条件的方案，商业顺序零干预。',
+  },
+  {
+    href: '/tools/traffic-calculator/',
+    badge: '工具 03 · 流量估算',
+    title: '月度流量消耗计算器',
+    desc: '按 4K/1080P 视频、音乐、网页、AI 对话、大文件下载与多设备数量估算月均流量，避免买小不够或买大浪费。',
+  },
+  {
+    href: '/tools/client-compatibility/',
+    badge: '工具 04 · 兼容核对',
+    title: '代理客户端兼容查询引擎',
+    desc: '按系统平台、代理内核、传输协议与订阅格式检索全部 28 款代理软件实体与官方下载入口。',
+  },
+  {
+    href: '/tools/brand-compare/',
+    badge: '工具 05 · 横向对比',
+    title: '多品牌参数横向比较器',
+    desc: '自由挑选最多 4 家机场品牌（覆盖全部 34 家），同屏对比价格、线路、倍率、客户端、退款条款与实测状态。',
+  },
+];
+---
+
+<BaseLayout
+  title="机场消费决策工具箱｜价格比较、预算筛选、流量计算、客户端与品牌对比"
+  description="可信云5大本地运行消费决策工具：套餐价格比较器、预算选择器、月度流量计算器、客户端兼容查询与34品牌横向对比器。公式透明公开，商业推广零干预。"
+  canonicalPath="/tools/"
+  breadcrumbs={[{ name: '消费决策工具箱', href: '/tools/' }]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><span>消费决策工具箱</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">TRANSPARENT LOCAL DECISION ENGINES</span>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.6rem,2.7vw,2.2rem);color:#f8fafc;">
+          机场king消费决策工具箱（5 套纯本地实算引擎）
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:76ch;">
+          所有工具遵循三条铁律：（1）计算公式、单位与换算假设全部公开；（2）OCR 待复核或未知字段自动排除，绝不用 0 或估算值充数；（3）商业推广合作与佣金绝不介入排序和筛选逻辑。
+        </p>
+      </header>
+
+      <div class="grid-2">
+        {toolsList.map((t) => (
+          <a href={t.href} class="glass-card" style="display:block;">
+            <span class="badge badge-verified" style="margin-bottom:10px;">{t.badge}</span>
+            <h2 style="margin:0 0 8px;font-size:1.18rem;color:var(--silver-ink);">{t.title}</h2>
+            <p style="margin:0 0 12px;font-size:0.9rem;color:var(--silver-muted);">{t.desc}</p>
+            <span style="font-size:0.86rem;font-weight:600;color:var(--glacier-cyan);">立即使用工具 →</span>
+          </a>
+        ))}
+      </div>
+
+      <InternalLinksPanel currentUrl="/tools/" />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,2 @@
+Top queries,Clicks,Impressions,CTR,Position
+# 示例表头：请从 Google Search Console 导出 Queries CSV 后运行 node scripts/search-growth-engine.mjs --gsc data/gsc.csv

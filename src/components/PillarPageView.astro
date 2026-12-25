@@ -1,0 +1,37 @@
+---
+import { getEntry, render } from 'astro:content';
+import ArticleLayout, { type BreadcrumbItem } from '../layouts/ArticleLayout.astro';
+
+export interface Props {
+  pillarId: string;
+  breadcrumbs: BreadcrumbItem[];
+}
+
+const { pillarId, breadcrumbs } = Astro.props;
+const entry = await getEntry('pillars', pillarId);
+if (!entry) {
+  throw new Error(`Missing pillar content entry: ${pillarId}`);
+}
+const { Content, headings } = await render(entry);
+const cjkCount = (entry.body?.match(/[\u4e00-\u9fff]/g) || []).length;
+---
+
+<ArticleLayout
+  title={entry.data.title}
+  h1={entry.data.h1}
+  description={entry.data.description}
+  canonicalPath={entry.data.canonicalPath}
+  tier={entry.data.tier}
+  categoryLabel={entry.data.categoryLabel}
+  answerFirst={entry.data.answerFirst}
+  evidenceNote={entry.data.evidenceNote}
+  updatedAt={entry.data.updatedAt}
+  headings={headings}
+  faqs={entry.data.faqs}
+  breadcrumbs={breadcrumbs}
+  wordCount={cjkCount}
+>
+  <slot name="before-body" />
+  <Content />
+  <slot name="after-body" />
+</ArticleLayout>

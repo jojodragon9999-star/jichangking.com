@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="页面未找到 (404)"
+  description="您访问的页面不存在或已迁移，可通过首页、34家品牌数据库或站内全文搜索快速定位所需内容。"
+  canonicalPath="/404.html"
+  noindexOverride={true}
+  pagefindIgnore={true}
+>
+  <section class="section">
+    <div class="container" style="max-width:720px;text-align:center;">
+      <div class="glass-card glass-card-featured" style="padding:44px 28px;">
+        <span class="badge badge-conditional" style="margin-bottom:14px;">HTTP 404 · NOT FOUND</span>
+        <h1 style="margin:0 0 12px;font-size:2rem;color:#f8fafc;">未找到您请求的页面</h1>
+        <p style="margin:0 0 24px;color:var(--silver-body);">
+          该地址可能已调整规范路径或输入有误。建议直接返回核心导航或使用全站中文检索定位内容。
+        </p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+          <a href="/" class="btn btn-primary">返回首页</a>
+          <a href="/brands/" class="btn btn-secondary">34家品牌数据库</a>
+          <a href="/reviews/kexinyun/" class="btn btn-ghost">可信云旗舰评测</a>
+          <a href="/search/" class="btn btn-ghost">站内中文搜索</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

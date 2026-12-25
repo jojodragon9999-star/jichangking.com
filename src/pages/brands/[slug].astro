@@ -1,0 +1,326 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BrandMonogram from '../../components/BrandMonogram.astro';
+import AffiliateButton from '../../components/AffiliateButton.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { brands, formatCycleLabel, formatClientModeLabel } from '../../lib/data';
+import { SITE_CONFIG } from '../../data/site-config';
+
+export function getStaticPaths() {
+  return brands
+    .filter((b) => b.slug !== 'kexinyun')
+    .map((brand) => ({
+      params: { slug: brand.slug },
+      props: { brand },
+    }));
+}
+
+const { brand } = Astro.props;
+
+const monthlyPlans = brand.plans.filter((p) => p.billingCycle === 'monthly');
+const yearlyPlans = brand.plans.filter((p) => p.billingCycle === 'yearly');
+const oneTimePlans = brand.plans.filter((p) => p.billingCycle === 'one_time');
+const otherPlans = brand.plans.filter((p) => !['monthly', 'yearly', 'one_time'].includes(p.billingCycle));
+
+const yearlyText = brand.lowestYearlyPrice ? '，已知年付档位起步 ¥' + brand.lowestYearlyPrice + '/年' : '';
+const monthlyText = brand.lowestMonthlyPrice ? '，月付档位起步 ¥' + brand.lowestMonthlyPrice + '/月' : '';
+const oneTimeText = brand.hasOneTimePlan ? '，并包含一次性不限时流量包' : '';
+const clientAdviceText =
+  brand.clientMode === 'proprietary_only'
+    ? '该品牌主打专属客户端（下载登录即用），对新手配置门槛更低；如需在 Clash Verge Rev、Shadowrocket 或 OpenWrt 软路由上使用，建议付款前向官网核实具体套餐的客户端适配支持。'
+    : '建议在购买前进入后台或通过客服确认具体套餐的客户端适配与配置方式。';
+
+// Build unique, brand-specific FAQs grounded in this brand's actual data
+const brandFaqs = [
+  {
+    q: `${brand.brandName}的线路和协议资料显示采用什么架构？`,
+    a: `根据本轮原始资料，${brand.brandName}的线路描述为「${brand.routeType}」，协议标注为「${brand.protocol}」，节点流量倍率记载为「${brand.multiplier}」。上述信息依据品牌公开资料整理，具体以官方最新说明为准。`,
+  },
+  {
+    q: `${brand.brandName}是否支持 Clash、Shadowrocket 等第三方客户端？`,
+    a: `原始资料对客户端的记载为「${brand.clientSupport}」。${clientAdviceText}`,
+  },
+  {
+    q: `${brand.brandName}的起步价格和计费方式有哪些？`,
+    a: `目前数据库共收录 ${brand.brandName} ${brand.plans.length} 档套餐资料${yearlyText}${monthlyText}${oneTimeText}。实际结算金额、折后价及重置周期请以官方下单页面为准。`,
+  },
+  {
+    q: `${brand.brandName}支持退款吗？购买前应重点核实什么？`,
+    a: `资料中退款政策记载为「${brand.refundPolicy}」。购买前建议核实四项核心边界：（1）最新结算价格与优惠码适用范围；（2）设备并发与同时在线限制；（3）客户端接入形态；（4）首次尝试优先选择低金额短周期档位降低试错风险。`,
+  },
+];
+
+// Find 4 comparable peer brands with similar route or price range
+const peerBrands = brands
+  .filter((b) => b.slug !== brand.slug)
+  .sort((a, b) => {
+    const scoreA =
+      (a.slug === 'kexinyun' ? 3 : 0) +
+      (a.hasOneTimePlan === brand.hasOneTimePlan ? 1 : 0) +
+      (Math.abs((a.lowestMonthlyPrice ?? 25) - (brand.lowestMonthlyPrice ?? 25)) < 8 ? 2 : 0);
+    const scoreB =
+      (b.slug === 'kexinyun' ? 3 : 0) +
+      (b.hasOneTimePlan === brand.hasOneTimePlan ? 1 : 0) +
+      (Math.abs((b.lowestMonthlyPrice ?? 25) - (brand.lowestMonthlyPrice ?? 25)) < 8 ? 2 : 0);
+    return scoreB - scoreA;
+  })
+  .slice(0, 4);
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: brandFaqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: `${brand.brandName}机场资料档案：套餐价格、线路、客户端与购买前核验指南`,
+  description: `查看${brand.brandName}全部${brand.plans.length}档套餐价格、每GB名义成本、线路协议资料、客户端条件、限制风险及核验清单。`,
+  datePublished: '2026-12-25',
+  dateModified: brand.updatedAt,
+  inLanguage: 'zh-CN',
+  publisher: { '@type': 'Organization', name: SITE_CONFIG.brandName, url: SITE_CONFIG.siteUrl },
+};
+---
+
+<BaseLayout
+  title={`${brand.brandName}机场评测与套餐档案：价格、线路、客户端与核验指南`}
+  description={`${brand.brandName}独立研究档案：汇总${brand.plans.length}档套餐价格与每GB成本折算、线路资料（${brand.routeType}）、客户端条件、节点地区、优惠码核验与同类品牌对比。`}
+  canonicalPath={brand.canonicalUrl}
+  ogType="article"
+  breadcrumbs={[
+    { name: '品牌数据库', href: '/brands/' },
+    { name: `${brand.brandName}档案`, href: brand.canonicalUrl },
+  ]}
+  jsonLd={[articleSchema, faqSchema]}
+>
+  <article class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/brands/">34家品牌数据库</a><span>/</span><span>{brand.brandName}</span>
+      </nav>
+
+      <!-- Header Card -->
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:18px;">
+          <div style="display:flex;align-items:flex-start;gap:16px;">
+            <BrandMonogram name={brand.brandName} accentColor={brand.accentColor} size={56} />
+            <div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+                <span class="badge badge-cyan">品牌研究档案</span>
+                {brand.commercialRank && <span class="badge badge-conditional">重点推荐品牌</span>}
+                <span class="badge badge-untested tabular">核查基准：{brand.verifiedAt}</span>
+              </div>
+              <h1 style="margin:0 0 8px;font-size:clamp(1.5rem,2.7vw,2.15rem);color:#f8fafc;">
+                {brand.brandName}{brand.englishName ? `（${brand.englishName}）` : ''} 机场资料档案与消费核验指南
+              </h1>
+              <p style="margin:0;color:var(--silver-body);max-width:68ch;font-size:0.95rem;">
+                本页整理 {brand.brandName} 在本轮资料中的全部 {brand.plans.length} 档套餐结构、线路与协议声明、客户端约束、优惠信息与待核实缺口，帮助你在购买前建立清晰预期。
+              </p>
+            </div>
+          </div>
+
+          <AffiliateButton
+            url={brand.registrationUrl}
+            brandName={brand.brandName}
+            label={`前往 ${brand.brandName} 推广入口`}
+            variant="primary"
+            showDisclosure={true}
+          />
+        </div>
+      </header>
+
+      <!-- Key Facts Snapshot Grid -->
+      <section class="glass-card" style="margin-bottom:24px;">
+        <h2 style="margin:0 0 16px;font-size:1.22rem;color:var(--silver-ink);">一、基础技术参数概览（品牌资料口径）</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <tbody>
+              <tr>
+                <th style="width:180px;">品牌名称与 ID</th>
+                <td>{brand.brandName}{brand.englishName ? ` / ${brand.englishName}` : ''}（<code>{brand.brandId}</code>）</td>
+                <th style="width:180px;">线路类型资料</th>
+                <td>{brand.routeType}</td>
+              </tr>
+              <tr>
+                <th>传输协议资料</th>
+                <td>{brand.protocol}</td>
+                <th>流量倍率资料</th>
+                <td>{brand.multiplier}</td>
+              </tr>
+              <tr>
+                <th>速率与带宽描述</th>
+                <td>{brand.speedClaim}</td>
+                <th>IP 属性描述</th>
+                <td>{brand.ipType}</td>
+              </tr>
+              <tr>
+                <th>设备并发限制</th>
+                <td>{brand.deviceLimit}</td>
+                <th>客户端接入方式</th>
+                <td>{brand.clientSupport}</td>
+              </tr>
+              <tr>
+                <th>节点地区覆盖</th>
+                <td>{brand.regionsRaw}</td>
+                <th>退款政策资料</th>
+                <td>{brand.refundPolicy}</td>
+              </tr>
+              <tr>
+                <th>资料记载优惠码</th>
+                <td>
+                  {brand.coupon?.code ? (
+                    <>
+                      <code>{brand.coupon.code}</code>（{brand.coupon.note}）
+                    </>
+                  ) : (
+                    brand.coupon?.note || '本轮资料未记载公开优惠码'
+                  )}
+                </td>
+                <th>资料核查口径</th>
+                <td><span class="badge badge-cyan">品牌公开资料整理 · 以官网实时信息为准</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Complete Plans Pricing Table -->
+      <section class="glass-card" style="margin-bottom:24px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
+          <h2 style="margin:0;font-size:1.22rem;color:var(--silver-ink);">
+            二、完整套餐价格与每 GB 名义成本（共 {brand.plans.length} 档）
+          </h2>
+          <a href="/tools/price-calculator/" class="btn btn-ghost btn-sm">用价格计算器自定义核算 →</a>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>套餐名称</th>
+                <th>资料价格</th>
+                <th>计费周期</th>
+                <th>流量规格</th>
+                <th>月均折算</th>
+                <th>名义每 GB</th>
+                <th>数据状态</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[...monthlyPlans, ...yearlyPlans, ...oneTimePlans, ...otherPlans].map((p) => (
+                <tr class="tabular">
+                  <td style="font-weight:600;color:var(--silver-ink);">{p.name}</td>
+                  <td style="color:var(--glacier-ice);font-weight:700;">{p.rawPrice}</td>
+                  <td>{formatCycleLabel(p.billingCycle)}</td>
+                  <td>{p.rawTraffic}</td>
+                  <td>{p.monthlyEquivalentPrice !== null ? `¥${p.monthlyEquivalentPrice.toFixed(2)}/月` : '—'}</td>
+                  <td>{p.nominalPerGB !== null ? `¥${p.nominalPerGB.toFixed(3)}/GB` : '待复核（不参与排行）'}</td>
+                  <td>
+                    {p.priceStatus === 'pending_verification' ? (
+                      <span class="badge badge-conditional">待复核</span>
+                    ) : (
+                      <span class="badge badge-untested">资料记载</span>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        {brand.planDetailsRaw.length > 0 && (
+          <div style="margin-top:16px;padding:14px 16px;border-radius:12px;background:rgba(8,17,32,0.58);border:1px solid var(--border-glass);">
+            <div style="font-size:0.84rem;font-weight:700;color:var(--glacier-ice);margin-bottom:8px;">原始资料套餐补充说明</div>
+            <ul style="margin:0;padding-left:18px;font-size:0.88rem;color:var(--silver-body);">
+              {brand.planDetailsRaw.slice(0, 12).map((line) => (
+                <li style="margin-bottom:4px;">{line.replace(/^-\s*/, '')}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </section>
+
+      <!-- Two-Column Analysis: Selling Points vs Limitations & Risks -->
+      <div class="grid-2" style="margin-bottom:24px;">
+        <section class="glass-card">
+          <h2 style="margin:0 0 12px;font-size:1.15rem;color:var(--silver-ink);">三、资料记载核心特点与适用场景</h2>
+          {brand.sellingPoints.length > 0 ? (
+            <ul style="margin:0 0 14px;padding-left:18px;font-size:0.92rem;color:var(--silver-body);">
+              {brand.sellingPoints.map((sp) => (
+                <li style="margin-bottom:6px;">{sp}</li>
+              ))}
+            </ul>
+          ) : (
+            <p style="font-size:0.9rem;color:var(--silver-muted);">本轮原始资料未单列卖点条目，请参考上方套餐表与基础参数。</p>
+          )}
+
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
+            {brand.aiClaims.length > 0 && (
+              <span class="badge badge-cyan">AI 资料覆盖：{brand.aiClaims.join(' / ')}</span>
+            )}
+            {brand.streamingClaims.length > 0 && (
+              <span class="badge badge-cyan">流媒体资料覆盖：{brand.streamingClaims.join(' / ')}</span>
+            )}
+          </div>
+        </section>
+
+        <section class="glass-card">
+          <h2 style="margin:0 0 12px;font-size:1.15rem;color:var(--silver-ink);">四、使用限制、证据缺口与购买前风险提示</h2>
+          <ul style="margin:0;padding-left:18px;font-size:0.92rem;color:var(--silver-body);">
+            {brand.limitations.map((lim) => (
+              <li style="margin-bottom:8px;">{lim}</li>
+            ))}
+          </ul>
+          <div style="margin-top:14px;padding:12px 14px;border-radius:10px;background:rgba(251,191,36,0.08);border:1px solid rgba(251,191,36,0.24);font-size:0.84rem;color:#fde68a;">
+            <strong>消费建议：</strong>在无独立实测样本与未确认退款条款前，建议先验证客户端形态（{formatClientModeLabel(brand.clientMode)}），优先从最低月付档位体验自身宽带晚高峰表现，再决定是否续费或升级长期档位。
+          </div>
+        </section>
+      </div>
+
+      <!-- Peer Comparison -->
+      <section class="glass-card" style="margin-bottom:24px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;">
+          <h2 style="margin:0;font-size:1.16rem;color:var(--silver-ink);">五、同类价位与架构品牌横向参考</h2>
+          <a href="/tools/brand-compare/" class="btn btn-secondary btn-sm">打开多品牌并列比较器 →</a>
+        </div>
+        <div class="grid-4">
+          {peerBrands.map((peer) => (
+            <a href={peer.canonicalUrl} style="display:block;padding:14px;border-radius:12px;background:rgba(8,17,32,0.62);border:1px solid var(--border-glass);">
+              <strong style="color:var(--silver-ink);display:block;margin-bottom:4px;">{peer.brandName}</strong>
+              <div style="font-size:0.8rem;color:var(--silver-muted);margin-bottom:6px;">{peer.routeType.slice(0, 18)}</div>
+              <div class="tabular" style="font-size:0.82rem;color:var(--glacier-ice);">
+                {peer.lowestMonthlyPrice ? `月付 ¥${peer.lowestMonthlyPrice}起` : '见详情'}
+                {peer.hasOneTimePlan ? ' · 含不限时' : ''}
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <!-- Brand FAQ -->
+      <section style="margin-bottom:24px;">
+        <h2 style="margin:0 0 14px;font-size:1.22rem;color:var(--silver-ink);">六、{brand.brandName} 常见问题（FAQ）</h2>
+        <div class="faq-list">
+          {brandFaqs.map((item) => (
+            <details class="faq-item">
+              <summary>{item.q}</summary>
+              <div class="faq-answer">{item.a}</div>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <InternalLinksPanel currentUrl={brand.canonicalUrl} />
+
+      <div class="disclosure-box" style="margin-top:20px;">
+        <strong>独立性披露：</strong>{SITE_CONFIG.disclaimerShort} 本页所有数据源自用户本轮提供的品牌清单 V2.2，更新时间 {brand.updatedAt}。
+      </div>
+    </div>
+  </article>
+</BaseLayout>

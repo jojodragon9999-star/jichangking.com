@@ -1,0 +1,250 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+---
+
+<BaseLayout
+  title="机场套餐价格比较器｜月均折算与每GB名义成本在线计算"
+  description="输入机场套餐实际价格、付款周期、流量额度、重置规则与节点倍率，实时计算月均折算价、每GB名义成本及真实折合单价，支持多方案对比。"
+  canonicalPath="/tools/price-calculator/"
+  breadcrumbs={[
+    { name: '消费工具', href: '/tools/' },
+    { name: '套餐价格比较器', href: '/tools/price-calculator/' },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/tools/">消费工具</a><span>/</span><span>套餐价格比较器</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-verified" style="margin-bottom:8px;">TOOL 01 · 公开公式 · 零商业干预</span>
+        <h1 style="margin:0 0 8px;font-size:clamp(1.5rem,2.6vw,2.1rem);color:#f8fafc;">
+          机场套餐价格与每 GB 成本比较器
+        </h1>
+        <p style="margin:0;color:var(--silver-body);">
+          将不同付款周期（月付/季付/年付/一次性）、不同流量刷新方式与不同节点倍率拉回同一客观刻度对比。
+        </p>
+      </header>
+
+      <div class="grid-2" style="margin-bottom:24px;">
+        <section class="glass-card">
+          <h2 style="margin:0 0 14px;font-size:1.12rem;color:var(--silver-ink);">输入套餐参数</h2>
+          <div class="tool-form-grid">
+            <div class="field-group">
+              <label class="field-label" for="pcName">方案名称（便于对比）</label>
+              <input id="pcName" class="field-input" type="text" value="可信云 基础版 Basic" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="pcPrice">实际付款金额（人民币 ¥）</label>
+              <input id="pcPrice" class="field-input tabular" type="number" min="0.01" step="0.01" value="25" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="pcCycle">付款周期</label>
+              <select id="pcCycle" class="field-select">
+                <option value="monthly" selected>月付（1个月）</option>
+                <option value="quarterly">季付（3个月）</option>
+                <option value="semiannual">半年付（6个月）</option>
+                <option value="yearly">年付（12个月）</option>
+                <option value="one_time">一次性不限时流量包</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="pcTraffic">流量数值（GB）</label>
+              <input id="pcTraffic" class="field-input tabular" type="number" min="1" step="1" value="150" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="pcReset">流量重置周期</label>
+              <select id="pcReset" class="field-select">
+                <option value="monthly_reset" selected>每月自动刷新</option>
+                <option value="total_quota">周期内一次性总额度</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="pcMultiplier">常用节点倍率（默认 1x）</label>
+              <input id="pcMultiplier" class="field-input tabular" type="number" min="0.1" step="0.1" value="1" />
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;">
+            <button id="pcAddBtn" type="button" class="btn btn-primary btn-sm">加入下方对比表</button>
+            <button id="pcPresetKexinYear" type="button" class="btn btn-ghost btn-sm">示例：可信云年付 ¥96/60GB</button>
+            <button id="pcPresetOneTime" type="button" class="btn btn-ghost btn-sm">示例：不限时 ¥50/50GB</button>
+          </div>
+        </section>
+
+        <section class="glass-card glass-card-featured">
+          <h2 style="margin:0 0 14px;font-size:1.12rem;color:var(--silver-ink);">实时核算结果</h2>
+          <div class="grid-2" style="gap:12px;margin-bottom:16px;">
+            <div class="metric-chip">
+              <span class="metric-chip-lbl">当次实际付款</span>
+              <span id="outActualPay" class="metric-chip-val" style="color:var(--glacier-ice);">¥25.00</span>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-chip-lbl">月均折算成本</span>
+              <span id="outMonthlyEq" class="metric-chip-val">¥25.00 / 月</span>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-chip-lbl">每 GB 名义单价（x1）</span>
+              <span id="outPerGB" class="metric-chip-val" style="color:var(--status-verified);">¥0.167 / GB</span>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-chip-lbl">按倍率折合实际每 GB</span>
+              <span id="outEffPerGB" class="metric-chip-val" style="color:var(--status-conditional);">¥0.167 / GB</span>
+            </div>
+          </div>
+          <div id="pcFormulaBox" style="padding:12px 14px;border-radius:10px;background:rgba(8,17,32,0.7);border:1px solid var(--border-glass);font-size:0.83rem;color:var(--silver-muted);line-height:1.65;">
+            公式说明：周期总名义流量 = 150 GB × 1 月 = 150 GB；名义每 GB = ¥25.00 ÷ 150 GB = ¥0.1667；实际倍率折算 = 名义每 GB × 倍率。
+          </div>
+        </section>
+      </div>
+
+      <section class="glass-card" style="margin-bottom:24px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <h2 style="margin:0;font-size:1.14rem;color:var(--silver-ink);">多方案对照表</h2>
+          <button id="pcClearList" type="button" class="btn btn-ghost btn-sm">清空对照表</button>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>方案名称</th>
+                <th>实际付款</th>
+                <th>周期</th>
+                <th>周期总名义流量</th>
+                <th>月均折算</th>
+                <th>名义每 GB</th>
+                <th>倍率后每 GB</th>
+              </tr>
+            </thead>
+            <tbody id="pcCompareBody">
+              <tr class="tabular">
+                <td style="font-weight:600;color:var(--silver-ink);">可信云 年费小礼包（示例）</td>
+                <td>¥96.00</td>
+                <td>年付</td>
+                <td>720 GB（60GB×12月）</td>
+                <td>¥8.00/月</td>
+                <td style="color:var(--status-verified);">¥0.133/GB</td>
+                <td>¥0.133/GB</td>
+              </tr>
+              <tr class="tabular">
+                <td style="font-weight:600;color:var(--silver-ink);">可信云 基础版 Basic（示例）</td>
+                <td>¥25.00</td>
+                <td>月付</td>
+                <td>150 GB</td>
+                <td>¥25.00/月</td>
+                <td style="color:var(--status-verified);">¥0.167/GB</td>
+                <td>¥0.167/GB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <InternalLinksPanel currentUrl="/tools/price-calculator/" />
+    </div>
+  </section>
+
+  <script is:inline>
+    const els = {
+      name: document.getElementById('pcName'),
+      price: document.getElementById('pcPrice'),
+      cycle: document.getElementById('pcCycle'),
+      traffic: document.getElementById('pcTraffic'),
+      reset: document.getElementById('pcReset'),
+      mult: document.getElementById('pcMultiplier'),
+      outPay: document.getElementById('outActualPay'),
+      outEq: document.getElementById('outMonthlyEq'),
+      outGB: document.getElementById('outPerGB'),
+      outEff: document.getElementById('outEffPerGB'),
+      formula: document.getElementById('pcFormulaBox'),
+      tbody: document.getElementById('pcCompareBody'),
+    };
+
+    const MONTHS = { monthly: 1, quarterly: 3, semiannual: 6, yearly: 12, one_time: null };
+    const LABELS = { monthly: '月付', quarterly: '季付', semiannual: '半年付', yearly: '年付', one_time: '一次性不限时' };
+
+    function compute() {
+      const price = Number(els.price.value);
+      const traffic = Number(els.traffic.value);
+      const mult = Number(els.mult.value);
+      const cycle = els.cycle.value;
+      const reset = cycle === 'one_time' ? 'total_quota' : els.reset.value;
+
+      if (!(price > 0) || !(traffic > 0) || !(mult > 0)) {
+        els.outPay.textContent = '请输入有效正数';
+        els.outEq.textContent = '—';
+        els.outGB.textContent = '—';
+        els.outEff.textContent = '—';
+        els.formula.textContent = '未知或非正数输入不参与计算。';
+        return null;
+      }
+
+      const months = MONTHS[cycle];
+      const totalGB = reset === 'monthly_reset' && months ? traffic * months : traffic;
+      const monthlyEq = months ? price / months : null;
+      const perGB = price / totalGB;
+      const effPerGB = perGB * mult;
+
+      els.outPay.textContent = `¥${price.toFixed(2)}`;
+      els.outEq.textContent = monthlyEq !== null ? `¥${monthlyEq.toFixed(2)} / 月` : '一次性（不按月折算）';
+      els.outGB.textContent = `¥${perGB.toFixed(3)} / GB`;
+      els.outEff.textContent = `¥${effPerGB.toFixed(3)} / GB`;
+      els.formula.textContent =
+        `公开公式：周期名义总流量 = ${totalGB.toFixed(0)} GB` +
+        (monthlyEq !== null ? `；月均折算 = ¥${price.toFixed(2)} ÷ ${months} 月 = ¥${monthlyEq.toFixed(2)}/月` : '；一次性包无固定有效期承诺') +
+        `；名义每 GB = ¥${price.toFixed(2)} ÷ ${totalGB.toFixed(0)} GB = ¥${perGB.toFixed(4)}；按 ${mult}x 倍率实际每 GB = ¥${effPerGB.toFixed(4)}。`;
+
+      return { name: els.name.value.trim() || '自定义方案', price, cycleLabel: LABELS[cycle], totalGB, monthlyEq, perGB, effPerGB };
+    }
+
+    ['input', 'change'].forEach((evt) => {
+      [els.name, els.price, els.cycle, els.traffic, els.reset, els.mult].forEach((el) => el.addEventListener(evt, compute));
+    });
+
+    document.getElementById('pcAddBtn').addEventListener('click', () => {
+      const res = compute();
+      if (!res) return;
+      const tr = document.createElement('tr');
+      tr.className = 'tabular';
+      tr.innerHTML = `
+        <td style="font-weight:600;color:var(--silver-ink);"></td>
+        <td>¥${res.price.toFixed(2)}</td>
+        <td>${res.cycleLabel}</td>
+        <td>${res.totalGB.toFixed(0)} GB</td>
+        <td>${res.monthlyEq !== null ? `¥${res.monthlyEq.toFixed(2)}/月` : '一次性'}</td>
+        <td style="color:var(--status-verified);">¥${res.perGB.toFixed(3)}/GB</td>
+        <td style="color:var(--status-conditional);">¥${res.effPerGB.toFixed(3)}/GB</td>
+      `;
+      tr.children[0].textContent = res.name;
+      els.tbody.prepend(tr);
+    });
+
+    document.getElementById('pcPresetKexinYear').addEventListener('click', () => {
+      els.name.value = '可信云 年费小礼包';
+      els.price.value = '96';
+      els.cycle.value = 'yearly';
+      els.traffic.value = '60';
+      els.reset.value = 'monthly_reset';
+      els.mult.value = '1';
+      compute();
+    });
+
+    document.getElementById('pcPresetOneTime').addEventListener('click', () => {
+      els.name.value = '可信云 轻量不限时包';
+      els.price.value = '50';
+      els.cycle.value = 'one_time';
+      els.traffic.value = '50';
+      els.reset.value = 'total_quota';
+      els.mult.value = '1';
+      compute();
+    });
+
+    document.getElementById('pcClearList').addEventListener('click', () => {
+      els.tbody.innerHTML = '';
+    });
+
+    compute();
+  </script>
+</BaseLayout>

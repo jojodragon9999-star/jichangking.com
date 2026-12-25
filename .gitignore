@@ -1,0 +1,37 @@
+# Dependencies & Framework Cache
+node_modules/
+.astro/
+.env
+.env.*
+
+# Build Output & Private Delivery Archives
+dist/
+*.zip
+
+# Non-Public Internal Audit, QA & Editorial Governance Reports
+reports/
+qa-evidence/
+reference/
+DATA-AUDIT.md
+DATA-CONFLICTS.md
+SEO-AUDIT.md
+SEARCH-GROWTH-REPORT.md
+ACCEPTANCE.md
+HANDOFF.md
+PROJECT.md
+SITE-DNA.md
+KEYWORD-MASTER.csv
+KEYWORD-OWNERSHIP.csv
+PAGE-KEYWORD-MATRIX.csv
+INTERNAL-LINK-GRAPH.json
+INTERNAL-LINK-OPPORTUNITIES.csv
+PILLAR-LINK-REPORT.csv
+CONTENT-PLAN.csv
+CONTENT-QUALITY-REPORT.csv
+SEARCH-INTENTS.json
+TOPIC-CLUSTERS.json
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+*.log

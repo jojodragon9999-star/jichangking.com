@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { aiTools } from '../../lib/data';
+
+const categories = Array.from(new Set(aiTools.map((t) => t.category).filter(Boolean)));
+---
+
+<BaseLayout
+  title="AI 工具全景资料库｜45款主流AI对话、编程、绘图与视频工具实体档案"
+  description="收录45款AI工具与平台档案（涵盖ChatGPT、Claude、Gemini、Codex、Antigravity、Cursor、Midjourney、Runway、Ollama等），明确区分工具、模型、会员与API使用条件。"
+  canonicalPath="/ai/tools/"
+  breadcrumbs={[
+    { name: 'AI 专题', href: '/ai/' },
+    { name: '45款 AI 工具库', href: '/ai/tools/' },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/ai/">AI 专题</a><span>/</span><span>AI 工具全景库</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <span class="badge badge-cyan">AI TOOLS DATABASE · {aiTools.length} ENTITIES</span>
+          <span class="badge badge-untested">资料核查日：2026-12-09 · 分类不构成排名</span>
+        </div>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.6rem,2.7vw,2.2rem);color:#f8fafc;">
+          通用 AI 工具大全与使用条件资料库（{aiTools.length} 款）
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:76ch;">
+          所有工具严格区分网页订阅会员、API 余额、底层模型与本地推理引擎。入口、地区资格、费用与隐私条款请以各产品官方实时说明为准，严禁将网络可达等同于平台地区资格。
+        </p>
+      </header>
+
+      <div class="glass-card" style="margin-bottom:22px;padding:16px;">
+        <div class="tool-form-grid">
+          <div class="field-group">
+            <label class="field-label" for="aiSearch">检索 AI 工具名称 / 提供方 / 场景</label>
+            <input id="aiSearch" class="field-input" type="search" placeholder="如：ChatGPT、Claude、编程、本地推理..." />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="aiCat">按 8 大分类筛选</label>
+            <select id="aiCat" class="field-select">
+              <option value="all">全部分类（{aiTools.length} 款）</option>
+              {categories.map((cat) => (
+                <option value={cat}>{cat}</option>
+              ))}
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="aiGrid" class="grid-3">
+        {aiTools.map((tool) => (
+          <article
+            id={tool.slug}
+            class="glass-card ai-card"
+            data-text={`${tool.name} ${tool.provider || ''} ${tool.category || ''} ${tool.summary}`.toLowerCase()}
+            data-cat={tool.category || ''}
+            style="display:flex;flex-direction:column;gap:10px;"
+          >
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+              <div>
+                <h2 style="margin:0;font-size:1.06rem;color:var(--silver-ink);">{tool.name}</h2>
+                <div style="font-size:0.78rem;color:var(--silver-muted);">{tool.provider} · <code>{tool.toolId}</code></div>
+              </div>
+              <span class="badge badge-cyan">{tool.category}</span>
+            </div>
+            <p style="margin:0;font-size:0.86rem;color:var(--silver-body);">{tool.summary}</p>
+            {tool.limitations && (
+              <p style="margin:0;font-size:0.8rem;color:var(--silver-muted);">
+                <strong>限制边界：</strong>{tool.limitations}
+              </p>
+            )}
+            <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:8px;border-top:1px solid rgba(148,163,184,0.12);">
+              <span style="font-size:0.75rem;color:var(--silver-muted);">官方资料整理</span>
+              {tool.officialUrl && (
+                <a href={tool.officialUrl} target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">官方入口 ↗</a>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <InternalLinksPanel currentUrl="/ai/tools/" />
+    </div>
+  </section>
+
+  <script is:inline>
+    const aiSearch = document.getElementById('aiSearch');
+    const aiCat = document.getElementById('aiCat');
+    const aiCards = Array.from(document.querySelectorAll('.ai-card'));
+    function filterAI() {
+      const q = (aiSearch.value || '').trim().toLowerCase();
+      const cat = aiCat.value;
+      for (const c of aiCards) {
+        const ok = (!q || c.dataset.text.includes(q)) && (cat === 'all' || c.dataset.cat === cat);
+        c.style.display = ok ? 'flex' : 'none';
+      }
+    }
+    aiSearch.addEventListener('input', filterAI);
+    aiCat.addEventListener('change', filterAI);
+  </script>
+</BaseLayout>

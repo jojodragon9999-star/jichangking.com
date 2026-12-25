@@ -1,0 +1,16 @@
+---
+import PillarPageView from '../../components/PillarPageView.astro';
+import ObservatoryCharts from '../../components/ObservatoryCharts.astro';
+---
+
+<PillarPageView
+  pillarId="network-iepl"
+  breadcrumbs={[
+    { name: '线路百科', href: '/network/' },
+    { name: 'IEPL/IPLC 专线指南', href: '/network/iepl/' },
+  ]}
+>
+  <div slot="before-body" style="margin-bottom:24px;">
+    <ObservatoryCharts chart="network-concept" />
+  </div>
+</PillarPageView>

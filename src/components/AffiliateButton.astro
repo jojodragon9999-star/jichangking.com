@@ -1,0 +1,41 @@
+---
+export interface Props {
+  url: string;
+  brandName: string;
+  label?: string;
+  variant?: 'primary' | 'secondary' | 'ghost';
+  size?: 'md' | 'sm';
+  showDisclosure?: boolean;
+}
+
+const {
+  url,
+  brandName,
+  label = `前往 ${brandName} 推广注册入口`,
+  variant = 'primary',
+  size = 'md',
+  showDisclosure = false,
+} = Astro.props;
+---
+
+<div style="display:inline-flex;flex-direction:column;gap:6px;">
+  <a
+    href={url}
+    target="_blank"
+    rel="nofollow sponsored noopener noreferrer"
+    class:list={['btn', `btn-${variant}`, size === 'sm' ? 'btn-sm' : '']}
+    data-affiliate-brand={brandName}
+  >
+    <span>{label}</span>
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+      <polyline points="15 3 21 3 21 9" />
+      <line x1="10" y1="14" x2="21" y2="3" />
+    </svg>
+  </a>
+  {showDisclosure && (
+    <span style="font-size:0.74rem;color:var(--silver-muted);">
+      商业推广链接（含推广参数）· 非服务商官网客服，下单前请核对实时价格与退款规则
+    </span>
+  )}
+</div>

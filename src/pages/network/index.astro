@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ObservatoryCharts from '../../components/ObservatoryCharts.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+---
+
+<BaseLayout
+  title="机场线路与网络技术百科｜IEPL/IPLC、BGP、协议、原生IP与倍率"
+  description="系统拆解跨境代理网络五层技术概念：IEPL/IPLC物理专线、BGP路由调度、VLESS/Trojan/Shadowsocks/Hysteria 2协议、原生IP属性与节点流量倍率。"
+  canonicalPath="/network/"
+  breadcrumbs={[{ name: '线路与技术百科', href: '/network/' }]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><span>线路与技术百科</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">NETWORK ENCYCLOPEDIA</span>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.6rem,2.8vw,2.25rem);color:#f8fafc;">
+          机场线路、协议与网络基础设施技术百科
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:74ch;">
+          选机场最大的认知陷阱，就是把「物理专线」「路由机制」「传输协议」「代理软件」与「出口 IP」混为一谈。本百科将这五层概念彻底拆解。
+        </p>
+      </header>
+
+      <div style="margin-bottom:24px;">
+        <ObservatoryCharts chart="network-concept" />
+      </div>
+
+      <div class="grid-2">
+        <a href="/network/iepl/" class="glass-card glass-card-featured" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:10px;">S+ 万字核心百科</span>
+          <h2 style="margin:0 0 8px;font-size:1.18rem;color:var(--silver-ink);">IEPL 与 IPLC 专线完整技术指南</h2>
+          <p style="margin:0;font-size:0.9rem;color:var(--silver-muted);">深入拆解 IEPL/IPLC 二层专线原理、入口/专线/落地三段瓶颈、公网中转与直连差异。</p>
+        </a>
+
+        <a href="/network/protocols/" class="glass-card" style="display:block;">
+          <span class="badge badge-verified" style="margin-bottom:10px;">协议专题</span>
+          <h2 style="margin:0 0 8px;font-size:1.18rem;color:var(--silver-ink);">VLESS、Trojan、Shadowsocks 与 Hysteria 2</h2>
+          <p style="margin:0;font-size:0.9rem;color:var(--silver-muted);">对比主流加密传输协议在 TCP/QUIC 握手、抗丢包、客户端内核依赖上的真实差异。</p>
+        </a>
+
+        <a href="/network/ip/" class="glass-card" style="display:block;">
+          <span class="badge badge-verified" style="margin-bottom:10px;">IP 与倍率</span>
+          <h2 style="margin:0 0 8px;font-size:1.18rem;color:var(--silver-ink);">原生 IP、住宅 IP 与流量倍率真相</h2>
+          <p style="margin:0;font-size:0.9rem;color:var(--silver-muted);">解释为什么原生 IP 不等于永久解锁流媒体或 AI，以及 1x 与 2x/5x 节点倍率如何吞噬流量。</p>
+        </a>
+
+        <a href="/network/bgp/" class="glass-card" style="display:block;">
+          <span class="badge badge-verified" style="margin-bottom:10px;">路由与地区</span>
+          <h2 style="margin:0 0 8px;font-size:1.18rem;color:var(--silver-ink);">BGP 三网优化与全球节点地区覆盖</h2>
+          <p style="margin:0;font-size:0.9rem;color:var(--silver-muted);">分析 BGP 多线入口作用、香港/日本/新加坡/台湾/美国节点延迟特征与 34 品牌地区统计。</p>
+        </a>
+      </div>
+
+      <InternalLinksPanel currentUrl="/network/" />
+    </div>
+  </section>
+</BaseLayout>

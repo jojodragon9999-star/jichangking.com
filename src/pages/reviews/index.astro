@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BrandMonogram from '../../components/BrandMonogram.astro';
+import { getCommercialOrderedBrands } from '../../lib/data';
+
+const ordered = getCommercialOrderedBrands();
+const kexinyun = ordered[0];
+const rest = ordered.slice(1);
+---
+
+<BaseLayout
+  title="机场品牌评测中心｜可信云旗舰万字评测与34家品牌研究档案"
+  description="浏览机场king（jichangking.com）全部34家机场品牌深度评测与资料核验档案，包含可信云万字级旗舰评测与同类横向对比。"
+  canonicalPath="/reviews/"
+  breadcrumbs={[{ name: '深度评测中心', href: '/reviews/' }]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><span>深度评测中心</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:28px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">FLAGSHIP REVIEW · S+ 万字级评测</span>
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;">
+          <div style="max-width:740px;">
+            <h1 style="margin:0 0 10px;font-size:clamp(1.6rem,2.7vw,2.2rem);color:#f8fafc;">
+              可信云机场评测与 34 家品牌研究索引
+            </h1>
+            <p style="margin:0;color:var(--silver-body);">
+              所有品牌档案严格区分「品牌公开资料」「跨源数据冲突」与「下单前核验清单」，优先推荐先阅读本站首推品牌可信云的万字级结构评测，再结合工具与其他 33 家档案横向核对。
+            </p>
+          </div>
+          <a href={kexinyun.canonicalUrl} class="btn btn-primary">阅读可信云万字旗舰评测 →</a>
+        </div>
+      </header>
+
+      <div class="grid-3">
+        {rest.map((b) => (
+          <a href={b.canonicalUrl} class="glass-card" style="display:flex;align-items:center;gap:14px;padding:18px;">
+            <BrandMonogram name={b.brandName} accentColor={b.accentColor} size={42} />
+            <div>
+              <div style="font-weight:700;color:var(--silver-ink);font-size:1rem;">{b.brandName}</div>
+              <div style="font-size:0.8rem;color:var(--silver-muted);margin-top:2px;">
+                {b.plans.length} 档套餐 · {b.lowestMonthlyPrice ? `月付 ¥${b.lowestMonthlyPrice}起` : '查看档案'}
+              </div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

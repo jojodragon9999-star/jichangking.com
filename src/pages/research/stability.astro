@@ -1,0 +1,16 @@
+---
+import PillarPageView from '../../components/PillarPageView.astro';
+import ObservatoryCharts from '../../components/ObservatoryCharts.astro';
+---
+
+<PillarPageView
+  pillarId="research-stability"
+  breadcrumbs={[
+    { name: '原创研究中心', href: '/research/' },
+    { name: '稳定机场判断方法', href: '/research/stability/' },
+  ]}
+>
+  <div slot="before-body" style="margin-bottom:24px;">
+    <ObservatoryCharts chart="client-mode" title="稳定性关键变量：34 家品牌客户端锁定形态分布" />
+  </div>
+</PillarPageView>

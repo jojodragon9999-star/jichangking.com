@@ -1,0 +1,147 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { clients } from '../../lib/data';
+---
+
+<BaseLayout
+  title="代理客户端兼容查询工具｜按系统、内核、协议与订阅格式检索28款软件"
+  description="免费在线查询28款主流代理客户端（Clash Verge Rev、Shadowrocket、v2rayN、FlClash、sing-box、OpenClash等）的系统支持、代理内核、协议与配置格式。"
+  canonicalPath="/tools/client-compatibility/"
+  breadcrumbs={[
+    { name: '消费工具', href: '/tools/' },
+    { name: '客户端兼容查询', href: '/tools/client-compatibility/' },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/tools/">消费工具</a><span>/</span><span>客户端兼容查询</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-verified" style="margin-bottom:8px;">TOOL 04 · 28 款客户端实体引擎</span>
+        <h1 style="margin:0 0 8px;font-size:clamp(1.5rem,2.6vw,2.1rem);color:#f8fafc;">
+          代理客户端与协议/订阅格式兼容查询器
+        </h1>
+        <p style="margin:0;color:var(--silver-body);">
+          严格区分软件 GUI、代理内核、传输协议与订阅格式。软件支持某协议仅代表技术能力范围，不代表自动兼容标注「专属客户端」的机场套餐。
+        </p>
+      </header>
+
+      <section class="glass-card" style="margin-bottom:22px;">
+        <div class="grid-4" style="gap:12px;">
+          <div class="field-group">
+            <label class="field-label" for="ccOs">操作系统平台</label>
+            <select id="ccOs" class="field-select">
+              <option value="all">全部六大平台</option>
+              <option value="Windows">Windows</option>
+              <option value="macOS">macOS</option>
+              <option value="iOS">iOS / iPadOS</option>
+              <option value="Android">Android</option>
+              <option value="Linux">Linux</option>
+              <option value="OpenWrt">OpenWrt 软路由</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="ccProto">目标传输协议</label>
+            <select id="ccProto" class="field-select">
+              <option value="all">全部协议</option>
+              <option value="VLESS">VLESS</option>
+              <option value="Trojan">Trojan</option>
+              <option value="Shadowsocks">Shadowsocks</option>
+              <option value="VMess">VMess</option>
+              <option value="Hysteria 2">Hysteria 2</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="ccFormat">订阅 / 配置格式</label>
+            <select id="ccFormat" class="field-select">
+              <option value="all">全部格式</option>
+              <option value="Clash YAML">Clash YAML</option>
+              <option value="sing-box JSON">sing-box JSON</option>
+              <option value="URI">标准节点 URI / Base64</option>
+              <option value="Surge Conf">Surge Conf</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="ccSearch">软件名或内核关键字</label>
+            <input id="ccSearch" class="field-input" type="search" placeholder="如：Mihomo、小火箭、Xray..." />
+          </div>
+        </div>
+        <div id="ccSummary" style="margin-top:12px;font-size:0.84rem;color:var(--silver-muted);">
+          当前显示：28 / 28 款代理客户端
+        </div>
+      </section>
+
+      <div class="table-wrap" style="margin-bottom:24px;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>客户端软件</th>
+              <th>支持系统</th>
+              <th>核心/内核资料</th>
+              <th>协议资料</th>
+              <th>订阅格式</th>
+              <th>官方入口与档案</th>
+            </tr>
+          </thead>
+          <tbody id="ccBody">
+            {clients.map((c) => (
+              <tr
+                class="cc-row"
+                data-os={c.platforms.join(',')}
+                data-proto={c.protocols.join(',')}
+                data-format={c.configFormats.join(',')}
+                data-text={`${c.name} ${c.clientId} ${c.cores.join(' ')} ${c.researchFocus}`.toLowerCase()}
+              >
+                <td style="font-weight:700;color:var(--silver-ink);white-space:nowrap;">
+                  <a href={c.canonicalUrl}>{c.name}</a>
+                </td>
+                <td style="font-size:0.84rem;">{c.platforms.join('、')}</td>
+                <td style="font-size:0.84rem;">{c.cores.join(' / ')}</td>
+                <td style="font-size:0.82rem;color:var(--silver-muted);">{c.protocols.join('、')}</td>
+                <td style="font-size:0.82rem;"><span class="badge badge-cyan">{c.configFormats[0]}</span></td>
+                <td style="white-space:nowrap;">
+                  <a href={c.canonicalUrl} style="margin-right:10px;">档案</a>
+                  {c.officialUrl && <a href={c.officialUrl} target="_blank" rel="noopener noreferrer">官方 ↗</a>}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <InternalLinksPanel currentUrl="/tools/client-compatibility/" />
+    </div>
+  </section>
+
+  <script is:inline>
+    const osEl = document.getElementById('ccOs');
+    const protoEl = document.getElementById('ccProto');
+    const fmtEl = document.getElementById('ccFormat');
+    const qEl = document.getElementById('ccSearch');
+    const sumEl = document.getElementById('ccSummary');
+    const rows = Array.from(document.querySelectorAll('.cc-row'));
+
+    function runFilter() {
+      const os = osEl.value;
+      const proto = protoEl.value;
+      const fmt = fmtEl.value;
+      const q = (qEl.value || '').trim().toLowerCase();
+      let count = 0;
+      for (const r of rows) {
+        const okOs = os === 'all' || r.dataset.os.includes(os);
+        const okProto = proto === 'all' || r.dataset.proto.includes(proto);
+        const okFmt = fmt === 'all' || r.dataset.format.includes(fmt);
+        const okQ = !q || r.dataset.text.includes(q);
+        const show = okOs && okProto && okFmt && okQ;
+        r.style.display = show ? '' : 'none';
+        if (show) count++;
+      }
+      sumEl.textContent = `当前显示：${count} / ${rows.length} 款客户端档案`;
+    }
+
+    [osEl, protoEl, fmtEl, qEl].forEach((el) => el.addEventListener('input', runFilter));
+  </script>
+</BaseLayout>

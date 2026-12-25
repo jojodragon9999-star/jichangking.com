@@ -1,0 +1,136 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+---
+
+<BaseLayout
+  title="机场月度流量消耗计算器｜视频、AI、音乐与多设备流量科学估算"
+  description="根据每天观看4K/1080P视频、音乐、网页浏览、AI工具使用、大文件下载与设备数量，按公开单位换算公式估算每月所需机场流量，并给出合理档位建议。"
+  canonicalPath="/tools/traffic-calculator/"
+  breadcrumbs={[
+    { name: '消费工具', href: '/tools/' },
+    { name: '月度流量计算器', href: '/tools/traffic-calculator/' },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/tools/">消费工具</a><span>/</span><span>月度流量计算器</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-verified" style="margin-bottom:8px;">TOOL 03 · 公开换算基准</span>
+        <h1 style="margin:0 0 8px;font-size:clamp(1.5rem,2.6vw,2.1rem);color:#f8fafc;">
+          月度代理流量需求估算器
+        </h1>
+        <p style="margin:0;color:var(--silver-body);">
+          根据你的真实日常习惯估算每月代理流量（含 20% 冗余余量建议），避免盲目购买大流量包造成每月清零浪费。
+        </p>
+      </header>
+
+      <div class="grid-2" style="margin-bottom:24px;">
+        <section class="glass-card">
+          <h2 style="margin:0 0 14px;font-size:1.12rem;color:var(--silver-ink);">输入你的日常使用强度</h2>
+          <div class="tool-form-grid">
+            <div class="field-group">
+              <label class="field-label" for="tc4k">4K 流媒体视频（小时/天 · ≈7 GB/h）</label>
+              <input id="tc4k" class="field-input tabular" type="number" min="0" step="0.5" value="0.5" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="tc1080">1080P 视频/短剧（小时/天 · ≈2.2 GB/h）</label>
+              <input id="tc1080" class="field-input tabular" type="number" min="0" step="0.5" value="1.5" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="tcMusic">在线音乐/播客（小时/天 · ≈0.14 GB/h）</label>
+              <input id="tcMusic" class="field-input tabular" type="number" min="0" step="0.5" value="1" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="tcWeb">网页/社交/图文（小时/天 · ≈0.15 GB/h）</label>
+              <input id="tcWeb" class="field-input tabular" type="number" min="0" step="0.5" value="2" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="tcAi">AI 对话/编程/文档（小时/天 · ≈0.08 GB/h）</label>
+              <input id="tcAi" class="field-input tabular" type="number" min="0" step="0.5" value="2" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="tcDl">软件/模型/游戏下载（GB/月）</label>
+              <input id="tcDl" class="field-input tabular" type="number" min="0" step="5" value="15" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="tcDevices">活跃用户/独立设备人数</label>
+              <input id="tcDevices" class="field-input tabular" type="number" min="1" max="10" step="1" value="1" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="tcMult">节点流量倍率（默认 1x）</label>
+              <input id="tcMult" class="field-input tabular" type="number" min="0.5" step="0.1" value="1" />
+            </div>
+          </div>
+        </section>
+
+        <section class="glass-card glass-card-featured">
+          <h2 style="margin:0 0 14px;font-size:1.12rem;color:var(--silver-ink);">估算结果与档位建议</h2>
+          <div class="grid-2" style="gap:12px;margin-bottom:16px;">
+            <div class="metric-chip">
+              <span class="metric-chip-lbl">原始月均消耗估算</span>
+              <span id="tcRawOut" class="metric-chip-val" style="color:var(--glacier-ice);">— GB</span>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-chip-lbl">含倍率与 20% 余量建议额度</span>
+              <span id="tcRecOut" class="metric-chip-val" style="color:var(--status-verified);">— GB</span>
+            </div>
+          </div>
+          <div id="tcTierAdvice" style="padding:14px;border-radius:12px;background:rgba(8,17,32,0.72);border:1px solid var(--border-glass);font-size:0.9rem;color:var(--silver-body);margin-bottom:14px;"></div>
+          <div style="font-size:0.8rem;color:var(--silver-muted);margin-bottom:14px;">
+            公开换算基准（按每月 30 天计算）：4K 视频 7 GB/小时、1080P 视频 2.2 GB/小时、音频 0.14 GB/小时、网页社交 0.15 GB/小时、AI 文本/多模态 0.08 GB/小时。结果为估算参考，不代表服务商实际计费精度。
+          </div>
+          <a id="tcJumpBudget" href="/tools/budget-selector/" class="btn btn-primary btn-sm">带着估算流量去预算选择器筛选 →</a>
+        </section>
+      </div>
+
+      <InternalLinksPanel currentUrl="/tools/traffic-calculator/" />
+    </div>
+  </section>
+
+  <script is:inline>
+    const ids = ['tc4k', 'tc1080', 'tcMusic', 'tcWeb', 'tcAi', 'tcDl', 'tcDevices', 'tcMult'];
+    const inputs = Object.fromEntries(ids.map((id) => [id, document.getElementById(id)]));
+    const rawOut = document.getElementById('tcRawOut');
+    const recOut = document.getElementById('tcRecOut');
+    const advice = document.getElementById('tcTierAdvice');
+
+    function calc() {
+      const h4k = Math.max(0, Number(inputs.tc4k.value) || 0);
+      const h1080 = Math.max(0, Number(inputs.tc1080.value) || 0);
+      const hMusic = Math.max(0, Number(inputs.tcMusic.value) || 0);
+      const hWeb = Math.max(0, Number(inputs.tcWeb.value) || 0);
+      const hAi = Math.max(0, Number(inputs.tcAi.value) || 0);
+      const dl = Math.max(0, Number(inputs.tcDl.value) || 0);
+      const users = Math.max(1, Number(inputs.tcDevices.value) || 1);
+      const mult = Math.max(0.1, Number(inputs.tcMult.value) || 1);
+
+      const daily = h4k * 7 + h1080 * 2.2 + hMusic * 0.14 + hWeb * 0.15 + hAi * 0.08;
+      const monthlyRaw = (daily * 30 + dl) * users;
+      const recommended = Math.ceil(monthlyRaw * mult * 1.2);
+
+      rawOut.textContent = `${Math.round(monthlyRaw)} GB / 月`;
+      recOut.textContent = `${recommended} GB / 月`;
+
+      let tierText = '';
+      if (recommended <= 60) {
+        tierText = '【轻量级档位（≤ 60GB/月）】适合年付小包（如 50–60GB/月档位）或低频一次性不限时流量包，兼顾极低年度支出。';
+      } else if (recommended <= 160) {
+        tierText = '【主流入门档（100–160GB/月）】市场上竞争最充分的档位（约 ¥18–¥27/月），优先选择全节点 x1 倍率方案。';
+      } else if (recommended <= 350) {
+        tierText = '【标准进阶档（200–350GB/月）】适合高频 1080P 流媒体与办公双修用户，建议核实晚高峰表现后再续长期档。';
+      } else if (recommended <= 700) {
+        tierText = '【大流量专业档（450–700GB/月）】建议重点关注全节点 x1 倍率与不限设备并发条款，降低单位流量成本。';
+      } else {
+        tierText = '【重度/家庭/团队档（1TB+/月）】需要 1TB–1.5TB 旗舰档位，务必优先确认服务商是否支持高并发与多设备规则。';
+      }
+      advice.textContent = tierText;
+    }
+
+    Object.values(inputs).forEach((el) => el.addEventListener('input', calc));
+    calc();
+  </script>
+</BaseLayout>

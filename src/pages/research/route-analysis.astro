@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ObservatoryCharts from '../../components/ObservatoryCharts.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { brands } from '../../lib/data';
+
+const protocolKnown = brands.filter((b) => !/未明确|待核实/.test(b.protocol));
+---
+
+<BaseLayout
+  title="线路架构与客户端锁定分析｜34家机场品牌IEPL/IPLC/BGP分布报告"
+  description="从34家机场原始资料出发，统计IEPL、IPLC、BGP中转声明分布、已明确披露协议的品牌列表与专属客户端锁定趋势。"
+  canonicalPath="/research/route-analysis/"
+  breadcrumbs={[
+    { name: '原创研究中心', href: '/research/' },
+    { name: '线路架构分析', href: '/research/route-analysis/' },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/research/">原创研究中心</a><span>/</span><span>线路架构分析</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">RESEARCH · ROUTE & CLIENT ARCHITECTURE</span>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.55rem,2.7vw,2.15rem);color:#f8fafc;">
+          34 家机场品牌线路声明与客户端架构研究
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:74ch;">
+          本报告聚焦两个关键架构特征：一是各品牌对 IEPL/IPLC/BGP 线路与协议的信息披露情况；二是各品牌在「专属客户端（下载登录即用）」与「第三方客户端适配」上的形态分布。
+        </p>
+      </header>
+
+      <div style="margin-bottom:24px;">
+        <ObservatoryCharts chart="network-concept" />
+      </div>
+
+      <div class="grid-2" style="margin-bottom:24px;">
+        <ObservatoryCharts chart="route-distribution" />
+        <ObservatoryCharts chart="client-mode" />
+      </div>
+
+      <section class="glass-card" style="margin-bottom:24px;">
+        <h2 style="margin:0 0 14px;font-size:1.18rem;color:var(--silver-ink);">
+          原始资料已明确标注传输协议的品牌清单（共 {protocolKnown.length} 家）
+        </h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>品牌</th>
+                <th>线路资料</th>
+                <th>标注协议</th>
+                <th>客户端模式</th>
+                <th>档案</th>
+              </tr>
+            </thead>
+            <tbody>
+              {protocolKnown.map((b) => (
+                <tr>
+                  <td style="font-weight:700;color:var(--silver-ink);">{b.brandName}</td>
+                  <td>{b.routeType}</td>
+                  <td><span class="badge badge-cyan">{b.protocol}</span></td>
+                  <td style="font-size:0.84rem;color:var(--silver-muted);">{b.clientSupport}</td>
+                  <td><a href={b.canonicalUrl}>查看档案 →</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <InternalLinksPanel currentUrl="/research/route-analysis/" />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { freeResources } from '../../lib/data';
+
+const catMap = new Map<string, { slug: string; name: string; count: number }>();
+for (const r of freeResources) {
+  if (!catMap.has(r.categorySlug)) {
+    catMap.set(r.categorySlug, { slug: r.categorySlug, name: r.category, count: 0 });
+  }
+  catMap.get(r.categorySlug)!.count++;
+}
+const categories = Array.from(catMap.values());
+---
+
+<BaseLayout
+  title="免费资源分享大全｜48份合法免费网络检测、SEO、开发、开源与学习工具"
+  description="机场king免费资源库收录8大分类共48份合法免费工具、开源桌面软件与学习平台，清晰标注开源协议、免费额度与商用限制，拒绝盗版与来历不明订阅。"
+  canonicalPath="/resources/"
+  breadcrumbs={[{ name: '免费资源库', href: '/resources/' }]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><span>免费资源分享库</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">FREE RESOURCES · {freeResources.length} VERIFIED ENTRIES</span>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.6rem,2.7vw,2.2rem);color:#f8fafc;">
+          合法免费资源与开源工具大全（{freeResources.length} 份档案）
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:76ch;">
+          严格区分「开源软件」「免费公共服务」「免费基础计划」与「免费额度」，不把免费入口等同于永久免费或无限制商用，坚决杜绝盗版软件、共享付费账号与来历不明免费机场订阅。
+        </p>
+      </header>
+
+      <div class="grid-4" style="margin-bottom:26px;">
+        {categories.map((c) => (
+          <a href={`/resources/${c.slug}/`} class="glass-card" style="display:block;padding:18px;">
+            <span class="badge badge-cyan tabular" style="margin-bottom:8px;">{c.count} 份资源</span>
+            <h2 style="margin:0 0 4px;font-size:1rem;color:var(--silver-ink);">{c.name}</h2>
+            <span style="font-size:0.8rem;color:var(--glacier-ice);">浏览该分类全部档案 →</span>
+          </a>
+        ))}
+      </div>
+
+      <section class="glass-card">
+        <h2 style="margin:0 0 14px;font-size:1.18rem;color:var(--silver-ink);">全量 48 份免费资源快速总览</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>资源名称</th>
+                <th>分类</th>
+                <th>免费类型</th>
+                <th>核心功能与限制边界</th>
+                <th>官方入口</th>
+              </tr>
+            </thead>
+            <tbody>
+              {freeResources.map((r) => (
+                <tr>
+                  <td style="font-weight:700;color:var(--silver-ink);white-space:nowrap;">
+                    <a href={r.canonicalUrl} style="color:inherit;">{r.name}</a>
+                  </td>
+                  <td style="font-size:0.82rem;white-space:nowrap;">{r.category}</td>
+                  <td><span class="badge badge-verified">{r.freeType || '免费'}</span></td>
+                  <td style="font-size:0.84rem;color:var(--silver-body);">
+                    {r.summary}
+                    <div style="font-size:0.78rem;color:var(--silver-muted);margin-top:3px;">限制：{r.limitations}</div>
+                  </td>
+                  <td>
+                    {r.officialUrl ? <a href={r.officialUrl} target="_blank" rel="noopener noreferrer">官网 ↗</a> : '待核'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <InternalLinksPanel currentUrl="/resources/" />
+    </div>
+  </section>
+</BaseLayout>

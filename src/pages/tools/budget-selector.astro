@@ -1,0 +1,181 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { brands, plans } from '../../lib/data';
+
+// Prepare clean, verified-numeric plan dataset for client-side objective filtering (no commercial bias)
+const brandMap = Object.fromEntries(brands.map((b) => [b.brandId, b]));
+const eligiblePlans = plans
+  .filter(
+    (p) =>
+      p.price !== null &&
+      p.trafficGB !== null &&
+      p.trafficGB > 0 &&
+      p.priceStatus !== 'pending_verification' &&
+      p.billingCycle !== 'custom'
+  )
+  .map((p) => {
+    const b = brandMap[p.brandId];
+    return {
+      planId: p.planId,
+      brandId: p.brandId,
+      brandName: p.brandName,
+      canonicalUrl: b?.canonicalUrl || `/brands/${p.brandId}/`,
+      name: p.name,
+      price: p.price,
+      trafficGB: p.trafficGB,
+      billingCycle: p.billingCycle,
+      monthlyEq: p.monthlyEquivalentPrice,
+      nominalPerGB: p.nominalPerGB,
+      routeType: b?.routeType || '待核实',
+      clientMode: b?.clientMode || 'unknown',
+      aiCount: b?.aiClaims?.length || 0,
+      streamCount: b?.streamingClaims?.length || 0,
+    };
+  });
+---
+
+<BaseLayout
+  title="机场预算与套餐选择器｜按月预算、流量与场景客观匹配34家品牌"
+  description="输入你的每月预算、预计流量、计费周期与使用场景，基于公开规则客观匹配34家品牌已确认套餐，商业推广顺序绝不干预筛选结果。"
+  canonicalPath="/tools/budget-selector/"
+  breadcrumbs={[
+    { name: '消费工具', href: '/tools/' },
+    { name: '预算选择器', href: '/tools/budget-selector/' },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/tools/">消费工具</a><span>/</span><span>预算选择器</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-verified" style="margin-bottom:8px;">TOOL 02 · 严格客观排序（按月均价与每GB成本）</span>
+        <h1 style="margin:0 0 8px;font-size:clamp(1.5rem,2.6vw,2.1rem);color:#f8fafc;">
+          机场预算与套餐客观选择器
+        </h1>
+        <p style="margin:0;color:var(--silver-body);">
+          共载入 {eligiblePlans.length} 档数值明确、非定制套餐（已自动隔离 OCR 待复核档位）。结果仅按你的预算、流量与透明数学公式排序，不受商业推广权重影响。
+        </p>
+      </header>
+
+      <section class="glass-card" style="margin-bottom:22px;">
+        <div class="grid-4" style="gap:14px;">
+          <div class="field-group">
+            <label class="field-label" for="bsBudget">月均预算上限（¥/月，一次性按总价）</label>
+            <input id="bsBudget" class="field-input tabular" type="number" min="5" max="1500" value="35" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="bsTraffic">最低流量需求（GB）</label>
+            <input id="bsTraffic" class="field-input tabular" type="number" min="10" max="2000" value="100" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="bsCycle">计费周期偏好</label>
+            <select id="bsCycle" class="field-select">
+              <option value="all" selected>全部周期（月付/年付/一次性）</option>
+              <option value="monthly">仅看月付（低试错成本）</option>
+              <option value="yearly">仅看年付小包</option>
+              <option value="one_time">仅看一次性不限时包</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="bsScene">场景与排序偏好</label>
+            <select id="bsScene" class="field-select">
+              <option value="per_gb" selected>按每 GB 名义成本从低到高</option>
+              <option value="price_asc">按实付/月均金额从低到高</option>
+              <option value="ai_only">优先含 AI 资料覆盖品牌</option>
+              <option value="iepl_only">仅看资料标注 IEPL/IPLC 专线</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-top:12px;font-size:0.84rem;color:var(--silver-muted);" id="bsStatus">
+          正在载入客观匹配结果...
+        </div>
+      </section>
+
+      <section class="glass-card" style="margin-bottom:24px;">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>品牌</th>
+                <th>套餐名称</th>
+                <th>周期</th>
+                <th>实际付款</th>
+                <th>月均折算</th>
+                <th>流量</th>
+                <th>名义每 GB</th>
+                <th>线路资料</th>
+              </tr>
+            </thead>
+            <tbody id="bsResults"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <InternalLinksPanel currentUrl="/tools/budget-selector/" />
+    </div>
+  </section>
+
+  <script is:inline define:vars={{ eligiblePlans }}>
+    const budgetEl = document.getElementById('bsBudget');
+    const trafficEl = document.getElementById('bsTraffic');
+    const cycleEl = document.getElementById('bsCycle');
+    const sceneEl = document.getElementById('bsScene');
+    const statusEl = document.getElementById('bsStatus');
+    const tbody = document.getElementById('bsResults');
+
+    const cycleLabel = { monthly: '月付', yearly: '年付', quarterly: '季付', semiannual: '半年付', one_time: '一次性' };
+
+    function render() {
+      const maxBudget = Number(budgetEl.value) || 0;
+      const minTraffic = Number(trafficEl.value) || 0;
+      const cycle = cycleEl.value;
+      const scene = sceneEl.value;
+
+      let list = eligiblePlans.filter((p) => {
+        if (cycle !== 'all' && p.billingCycle !== cycle) return false;
+        const costCheck = p.billingCycle === 'one_time' ? p.price <= maxBudget : (p.monthlyEq ?? p.price) <= maxBudget;
+        if (!costCheck) return false;
+        if (p.trafficGB < minTraffic) return false;
+        if (scene === 'ai_only' && p.aiCount === 0) return false;
+        if (scene === 'iepl_only' && !/IEPL|IPLC/i.test(p.routeType)) return false;
+        return true;
+      });
+
+      list.sort((a, b) => {
+        if (scene === 'price_asc') return (a.monthlyEq ?? a.price) - (b.monthlyEq ?? b.price);
+        return (a.nominalPerGB ?? 999) - (b.nominalPerGB ?? 999);
+      });
+
+      statusEl.textContent = `客观匹配到 ${list.length} 档符合条件的已确认套餐（展示前 30 条，商业推广权重 = 0）`;
+
+      if (list.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;color:var(--silver-muted);padding:24px;">无满足全部条件的套餐，请适当提高预算上限或降低流量下限。</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = list
+        .slice(0, 30)
+        .map(
+          (p) => `
+          <tr class="tabular">
+            <td style="font-weight:700;"><a href="${p.canonicalUrl}">${p.brandName}</a></td>
+            <td>${p.name}</td>
+            <td>${cycleLabel[p.billingCycle] || p.billingCycle}</td>
+            <td style="color:var(--glacier-ice);font-weight:700;">¥${p.price}</td>
+            <td>${p.monthlyEq !== null ? `¥${p.monthlyEq.toFixed(2)}/月` : '一次性'}</td>
+            <td>${p.trafficGB} GB</td>
+            <td style="color:var(--status-verified);font-weight:700;">¥${(p.nominalPerGB ?? 0).toFixed(3)}/GB</td>
+            <td style="font-size:0.82rem;color:var(--silver-muted);">${p.routeType}</td>
+          </tr>
+        `
+        )
+        .join('');
+    }
+
+    [budgetEl, trafficEl, cycleEl, sceneEl].forEach((el) => el.addEventListener('input', render));
+    render();
+  </script>
+</BaseLayout>

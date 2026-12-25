@@ -1,0 +1,107 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ObservatoryCharts from '../../components/ObservatoryCharts.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import {
+  plans,
+  getObjectiveMonthlyLeaderboard,
+  getObjectiveYearlyLeaderboard,
+  getObjectiveOneTimeLeaderboard,
+} from '../../lib/data';
+
+const monthlyValid = getObjectiveMonthlyLeaderboard();
+const yearlyValid = getObjectiveYearlyLeaderboard();
+const oneTimeValid = getObjectiveOneTimeLeaderboard();
+const pendingCount = plans.filter((p) => p.priceStatus === 'pending_verification').length;
+---
+
+<BaseLayout
+  title="机场套餐流量成本研究｜246档月付、年付与不限时单价统计"
+  description="基于34家机场品牌246档结构化套餐，客观统计月付、年付折算与一次性不限时包的每GB名义成本分布，隔离待复核价格，透明公开计算公式。"
+  canonicalPath="/research/traffic-cost/"
+  breadcrumbs={[
+    { name: '原创研究中心', href: '/research/' },
+    { name: '套餐流量成本研究', href: '/research/traffic-cost/' },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/research/">原创研究中心</a><span>/</span><span>套餐流量成本研究</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">RESEARCH · TRAFFIC COST MODEL</span>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.55rem,2.7vw,2.15rem);color:#f8fafc;">
+          34 家机场品牌 246 档套餐流量成本量化研究
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:74ch;">
+          本报告直接从统一套餐数据库读取数值：共纳入有效月付档 {monthlyValid.length} 档、有效年付档 {yearlyValid.length} 档、有效一次性不限时包 {oneTimeValid.length} 档，已自动隔离 {pendingCount} 档 OCR 存疑或待复核记录。
+        </p>
+      </header>
+
+      <div style="margin-bottom:24px;">
+        <ObservatoryCharts chart="pricing-bar" />
+      </div>
+
+      <div class="grid-2" style="margin-bottom:24px;">
+        <section class="glass-card">
+          <h2 style="margin:0 0 12px;font-size:1.14rem;color:var(--silver-ink);">年付小包低门槛排行（前 12 档）</h2>
+          <div class="table-wrap">
+            <table class="data-table" style="min-width:360px;">
+              <thead>
+                <tr><th>品牌</th><th>套餐</th><th>年付总价</th><th>月流量</th><th>折合月均</th></tr>
+              </thead>
+              <tbody>
+                {yearlyValid.slice(0, 12).map((p) => (
+                  <tr class="tabular">
+                    <td style="font-weight:600;color:var(--silver-ink);">{p.brandName}</td>
+                    <td>{p.name}</td>
+                    <td style="color:var(--glacier-ice);font-weight:700;">¥{p.price}</td>
+                    <td>{p.trafficGB}GB/月</td>
+                    <td>¥{p.monthlyEquivalentPrice?.toFixed(2)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="glass-card">
+          <h2 style="margin:0 0 12px;font-size:1.14rem;color:var(--silver-ink);">一次性不限时流量包每 GB 排行（前 12 档）</h2>
+          <div class="table-wrap">
+            <table class="data-table" style="min-width:360px;">
+              <thead>
+                <tr><th>品牌</th><th>套餐</th><th>实付</th><th>总流量</th><th>名义每 GB</th></tr>
+              </thead>
+              <tbody>
+                {oneTimeValid.slice(0, 12).map((p) => (
+                  <tr class="tabular">
+                    <td style="font-weight:600;color:var(--silver-ink);">{p.brandName}</td>
+                    <td>{p.name}</td>
+                    <td style="color:var(--glacier-ice);font-weight:700;">¥{p.price}</td>
+                    <td>{p.trafficGB}GB</td>
+                    <td style="color:var(--status-verified);font-weight:700;">¥{p.nominalPerGB?.toFixed(3)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <div class="glass-card" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;">
+        <div>
+          <strong style="color:var(--silver-ink);">想按你自己的每月实际用量算出最省钱的套餐？</strong>
+          <p style="margin:4px 0 0;font-size:0.88rem;color:var(--silver-muted);">前往本地工具自定义输入价格、倍率、视频/AI 消耗量，实时对比周期订阅与不限时包。</p>
+        </div>
+        <div style="display:flex;gap:10px;">
+          <a href="/tools/price-calculator/" class="btn btn-primary btn-sm">套餐价格比较器</a>
+          <a href="/pricing/" class="btn btn-secondary btn-sm">阅读万字价格支柱 →</a>
+        </div>
+      </div>
+
+      <InternalLinksPanel currentUrl="/research/traffic-cost/" />
+    </div>
+  </section>
+</BaseLayout>

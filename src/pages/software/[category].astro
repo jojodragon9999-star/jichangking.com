@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { softwareTasks } from '../../lib/data';
+
+export function getStaticPaths() {
+  const map = new Map<string, { slug: string; name: string }>();
+  for (const t of softwareTasks) {
+    if (!map.has(t.categorySlug)) map.set(t.categorySlug, { slug: t.categorySlug, name: t.category });
+  }
+  return Array.from(map.values()).map((c) => ({
+    params: { category: c.slug },
+    props: { category: c },
+  }));
+}
+
+const { category } = Astro.props;
+const tasks = softwareTasks.filter((t) => t.categorySlug === category.slug);
+---
+
+<BaseLayout
+  title={`${category.name}｜实用任务操作与验收指南`}
+  description={`查看「${category.name}」领域全部 ${tasks.length} 项任务型实操教程，含直接答案、关键操作步骤、无敏感样本验收方法与常见问题解答。`}
+  canonicalPath={`/software/${category.slug}/`}
+  breadcrumbs={[
+    { name: '软件教程', href: '/software/' },
+    { name: category.name, href: `/software/${category.slug}/` },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/software/">软件实用教程</a><span>/</span><span>{category.name}</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:8px;">SOFTWARE CATEGORY · {tasks.length} TASKS</span>
+        <h1 style="margin:0 0 8px;font-size:clamp(1.5rem,2.6vw,2.1rem);color:#f8fafc;">{category.name}</h1>
+        <p style="margin:0;color:var(--silver-body);">本页整理 {tasks.length} 项高频实用任务的操作流程、样本验收口径与回退建议。</p>
+      </header>
+
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        {tasks.map((t) => (
+          <article id={t.taskId.toLowerCase()} class="glass-card">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="badge badge-cyan">{t.taskId} · {t.title}</span>
+              <span style="font-size:0.76rem;color:var(--silver-muted);">{t.sourceNote}</span>
+            </div>
+            <h2 style="margin:0 0 10px;font-size:1.18rem;color:var(--silver-ink);">{t.h1}</h2>
+            <p style="margin:0 0 12px;color:var(--glacier-ice);font-size:0.94rem;"><strong>直接答案：</strong>{t.directAnswer}</p>
+            <div class="grid-2" style="gap:12px;margin-bottom:12px;">
+              <div style="padding:12px 14px;border-radius:10px;background:rgba(8,17,32,0.6);border:1px solid var(--border-glass);font-size:0.86rem;">
+                <strong style="color:var(--silver-ink);display:block;margin-bottom:4px;">关键操作流程</strong>
+                {t.stepsSummary}
+              </div>
+              <div style="padding:12px 14px;border-radius:10px;background:rgba(8,17,32,0.6);border:1px solid var(--border-glass);font-size:0.86rem;">
+                <strong style="color:var(--silver-ink);display:block;margin-bottom:4px;">无敏感样本与验收口径</strong>
+                {t.verification}
+              </div>
+            </div>
+            {t.faqs.length > 0 && (
+              <div class="faq-list">
+                {t.faqs.map((qa) => (
+                  <details class="faq-item">
+                    <summary>{qa.q}</summary>
+                    <div class="faq-answer">{qa.a}</div>
+                  </details>
+                ))}
+              </div>
+            )}
+          </article>
+        ))}
+      </div>
+
+      <InternalLinksPanel currentUrl={`/software/${category.slug}/`} />
+    </div>
+  </section>
+</BaseLayout>

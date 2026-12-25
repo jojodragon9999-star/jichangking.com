@@ -1,0 +1,107 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { shortDramaItems } from '../../lib/data';
+
+const stages = Array.from(new Set(shortDramaItems.map((i) => i.category).filter(Boolean)));
+const nineSteps = [
+  '01 故事策划与题材定位（明确受众、集数与版权边界）',
+  '02 分集剧本与人物小传（人工审查人物动机与台词节奏）',
+  '03 角色设定与一致性资产（三视图、服化道提示词基准卡）',
+  '04 分镜拆解与静态关键帧（景别、构图与镜头连贯检查）',
+  '05 视频生成与抽卡成本账本（记录模型、版本、秒数与返工率）',
+  '06 角色配音、对口型与配乐音效（核查声音克隆与音乐商用许可）',
+  '07 剪辑、字幕与画质增强交付（统一帧率、色域与成片验收）',
+  '08 权利审核与平台合规发布（核对肖像、字体、配乐与模型商用条款）',
+  '09 真实投放与复盘（仅统计真实数据，绝不把流程示例当成功案例）',
+];
+---
+
+<BaseLayout
+  title="AI 短剧与 AI 漫剧制作专题｜9步任务链与40份垂直工具角色档案"
+  description="系统梳理AI短剧与AI漫剧9步生产任务链，收录6大制作环节共40份工具角色映射档案，明确区分工作室、视频模型、API与剪辑软件实体边界。"
+  canonicalPath="/ai/short-drama/"
+  breadcrumbs={[
+    { name: 'AI 专题', href: '/ai/' },
+    { name: 'AI 短剧与漫剧', href: '/ai/short-drama/' },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/ai/">AI 专题</a><span>/</span><span>AI 短剧与漫剧制作</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <span class="badge badge-cyan">AI SHORT DRAMA · {shortDramaItems.length} ROLE PROFILES</span>
+          <span class="badge badge-untested">整理日：2026-12-11 · 跨库同实体复用</span>
+        </div>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.55rem,2.7vw,2.2rem);color:#f8fafc;">
+          AI 短剧与 AI 漫剧制作大全：9 步工作流与 40 份工具角色档案
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:78ch;">
+          本专题作为 AI 体系下的垂直研究扩展，严格区分一站式工作室、视频生成模型、API 与传统剪辑软件（如即梦 ≠ Seedance、Flow ≠ Veo、剪映 ≠ CapCut 权益），不提供盗版影视小说资源，也不承诺出片率或商业收益。
+        </p>
+      </header>
+
+      <section class="glass-card" style="margin-bottom:24px;">
+        <h2 style="margin:0 0 14px;font-size:1.18rem;color:var(--silver-ink);">九步标准化生产任务链（含人工复核与权利边界）</h2>
+        <div class="grid-3" style="gap:10px;">
+          {nineSteps.map((step) => (
+            <div style="padding:12px 14px;border-radius:10px;background:rgba(8,17,32,0.65);border:1px solid var(--border-glass);font-size:0.86rem;color:var(--silver-body);">
+              {step}
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {stages.map((stage) => {
+        const stageItems = shortDramaItems.filter((x) => x.category === stage);
+        return (
+          <section class="glass-card" style="margin-bottom:20px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+              <h2 style="margin:0;font-size:1.14rem;color:var(--silver-ink);">{stage}</h2>
+              <span class="badge badge-cyan tabular">{stageItems.length} 份角色档案</span>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>编号 / 工具</th>
+                    <th>产品类型</th>
+                    <th>短剧研究角色定位</th>
+                    <th>使用条件与限制</th>
+                    <th>官方入口</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {stageItems.map((item) => (
+                    <tr>
+                      <td style="font-weight:700;color:var(--silver-ink);white-space:nowrap;">
+                        {item.name}
+                        <div style="font-size:0.74rem;color:var(--silver-muted);font-weight:400;">{item.code}</div>
+                      </td>
+                      <td style="font-size:0.84rem;">{item.productType || '待核实'}</td>
+                      <td style="font-size:0.86rem;">{item.shortDramaRole}</td>
+                      <td style="font-size:0.82rem;color:var(--silver-muted);">{item.limitations}</td>
+                      <td>
+                        {item.officialUrl ? (
+                          <a href={item.officialUrl} target="_blank" rel="noopener noreferrer">入口 ↗</a>
+                        ) : (
+                          '待核'
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        );
+      })}
+
+      <InternalLinksPanel currentUrl="/ai/short-drama/" />
+    </div>
+  </section>
+</BaseLayout>

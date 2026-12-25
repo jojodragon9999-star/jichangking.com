@@ -1,0 +1,104 @@
+---
+export interface Props {
+  brandCount: number;
+  planCount: number;
+  clientCount: number;
+}
+
+const { brandCount, planCount, clientCount } = Astro.props;
+---
+
+<div class="glass-card glass-card-featured" style="padding:22px;position:relative;overflow:hidden;">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+    <span class="badge badge-cyan">GLACIER NETWORK TOPOLOGY</span>
+    <span style="font-size:0.74rem;color:var(--silver-muted);font-family:var(--font-mono);">SCHEMA v2.2 · AUDITED</span>
+  </div>
+
+  <svg
+    viewBox="0 0 520 300"
+    role="img"
+    aria-label="冰川网络观测站立体拓扑与研究实体架构示意"
+    style="width:100%;height:auto;display:block;border-radius:14px;background:radial-gradient(circle at 50% 44%, rgba(56,189,248,0.16), rgba(7,17,32,0.92) 72%);border:1px solid rgba(125,211,252,0.18);"
+  >
+    <defs>
+      <linearGradient id="glacierLine" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
+        <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.9" />
+        <stop offset="100%" stop-color="#34d399" stop-opacity="0.45" />
+      </linearGradient>
+      <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#e0f2fe" stop-opacity="1" />
+        <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.85" />
+        <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+
+    <!-- Subtle orbital rings (Glacier Observatory, not hacker grid) -->
+    <ellipse cx="260" cy="150" rx="195" ry="96" fill="none" stroke="rgba(125,211,252,0.12)" stroke-width="1" />
+    <ellipse cx="260" cy="150" rx="130" ry="62" fill="none" stroke="rgba(56,189,248,0.16)" stroke-dasharray="4 6" stroke-width="1" />
+
+    <!-- Connection paths -->
+    <path d="M90,150 Q175,78 260,150" fill="none" stroke="url(#glacierLine)" stroke-width="2" />
+    <path d="M90,150 Q175,222 260,150" fill="none" stroke="rgba(125,211,252,0.35)" stroke-width="1.4" stroke-dasharray="5 5" />
+    <path d="M260,150 Q345,84 430,108" fill="none" stroke="url(#glacierLine)" stroke-width="2" />
+    <path d="M260,150 Q345,152 430,158" fill="none" stroke="url(#glacierLine)" stroke-width="1.8" />
+    <path d="M260,150 Q345,216 430,212" fill="none" stroke="rgba(52,211,153,0.48)" stroke-width="1.6" />
+
+    <!-- Ambient glacier particles -->
+    <circle cx="145" cy="70" r="2" fill="#bae6fd" opacity="0.55" />
+    <circle cx="385" cy="64" r="2.2" fill="#38bdf8" opacity="0.6" />
+    <circle cx="185" cy="242" r="1.8" fill="#7dd3fc" opacity="0.45" />
+    <circle cx="348" cy="248" r="2" fill="#34d399" opacity="0.5" />
+
+    <!-- Left Node: User Client -->
+    <g transform="translate(34,122)">
+      <rect width="108" height="56" rx="12" fill="rgba(15,28,49,0.92)" stroke="rgba(125,211,252,0.42)" />
+      <text x="54" y="24" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="700">用户客户端</text>
+      <text x="54" y="42" text-anchor="middle" fill="#94a3b8" font-size="9.5">{clientCount} 款软件实体</text>
+    </g>
+
+    <!-- Center Core: Glacier Observatory Core -->
+    <circle cx="260" cy="150" r="34" fill="url(#nodeGlow)" opacity="0.28" />
+    <polygon points="260,116 290,133 290,167 260,184 230,167 230,133" fill="rgba(14,34,62,0.96)" stroke="#38bdf8" stroke-width="1.8" />
+    <text x="260" y="147" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="800">线路与核验</text>
+    <text x="260" y="163" text-anchor="middle" fill="#7dd3fc" font-size="9">IEPL/IPLC/BGP</text>
+
+    <!-- Right Nodes: 34 Brands / 246 Plans / Evidence -->
+    <g transform="translate(396,82)">
+      <rect width="104" height="44" rx="10" fill="rgba(15,28,49,0.92)" stroke="rgba(56,189,248,0.4)" />
+      <text x="52" y="20" text-anchor="middle" fill="#f1f5f9" font-size="10.5" font-weight="700">{brandCount} 品牌档案</text>
+      <text x="52" y="34" text-anchor="middle" fill="#7dd3fc" font-size="8.8">商业与客观分离</text>
+    </g>
+
+    <g transform="translate(396,136)">
+      <rect width="104" height="44" rx="10" fill="rgba(15,28,49,0.92)" stroke="rgba(56,189,248,0.4)" />
+      <text x="52" y="20" text-anchor="middle" fill="#f1f5f9" font-size="10.5" font-weight="700">{planCount} 套餐快照</text>
+      <text x="52" y="34" text-anchor="middle" fill="#7dd3fc" font-size="8.8">透明每GB折算</text>
+    </g>
+
+    <g transform="translate(396,190)">
+      <rect width="104" height="44" rx="10" fill="rgba(15,28,49,0.92)" stroke="rgba(52,211,153,0.45)" />
+      <text x="52" y="20" text-anchor="middle" fill="#f1f5f9" font-size="10.5" font-weight="700">冲突与证据库</text>
+      <text x="52" y="34" text-anchor="middle" fill="#34d399" font-size="8.8">0 虚构测速曲线</text>
+    </g>
+
+    <text x="260" y="284" text-anchor="middle" fill="rgba(148,163,184,0.68)" font-size="9.5">
+      概念结构示意（非实时链路监控） · 整理/制图：机场king jichangking.com
+    </text>
+  </svg>
+
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px;">
+    <div style="padding:10px 12px;border-radius:10px;background:rgba(8,17,32,0.68);border:1px solid var(--border-glass);">
+      <div style="font-size:0.72rem;color:var(--silver-muted);">数据核查口径</div>
+      <div style="font-size:0.86rem;font-weight:700;color:var(--glacier-ice);margin-top:2px;">结构化建档</div>
+    </div>
+    <div style="padding:10px 12px;border-radius:10px;background:rgba(8,17,32,0.68);border:1px solid var(--border-glass);">
+      <div style="font-size:0.72rem;color:var(--silver-muted);">冲突透明登记</div>
+      <div style="font-size:0.86rem;font-weight:700;color:var(--status-verified);margin-top:2px;">100% 留档</div>
+    </div>
+    <div style="padding:10px 12px;border-radius:10px;background:rgba(8,17,32,0.68);border:1px solid var(--border-glass);">
+      <div style="font-size:0.72rem;color:var(--silver-muted);">本地决策工具</div>
+      <div style="font-size:0.86rem;font-weight:700;color:var(--glacier-ice);margin-top:2px;">5 套实算引擎</div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,65 @@
+[
+  {
+    "sourceId": "src-kexinyun-primary",
+    "title": "主推可信云品牌信息.txt",
+    "type": "user_supplied_vendor_material",
+    "date": "2026-12-25",
+    "publicExport": false
+  },
+  {
+    "sourceId": "src-brand-list-v22",
+    "title": "推广机场品牌清单 SEOGEOAEO 全品牌增强版 V2.2.txt",
+    "type": "user_supplied_vendor_material",
+    "date": "2026-12-25",
+    "publicExport": false
+  },
+  {
+    "sourceId": "src-content-matrix-v31",
+    "title": "通用全站内容矩阵生产系统_V3.1.txt",
+    "type": "engineering_spec",
+    "date": "2026-12-22",
+    "publicExport": false
+  },
+  {
+    "sourceId": "src-chart-spec-v20",
+    "title": "机场品牌图表样式 (6).txt",
+    "type": "visualization_spec",
+    "date": "2026-12-22",
+    "publicExport": false
+  },
+  {
+    "sourceId": "src-clients-v20",
+    "title": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2_0.txt",
+    "type": "knowledge_base",
+    "date": "2026-12-09",
+    "publicExport": false
+  },
+  {
+    "sourceId": "src-ai-tools-v10",
+    "title": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+    "type": "knowledge_base",
+    "date": "2026-12-09",
+    "publicExport": false
+  },
+  {
+    "sourceId": "src-short-drama-v10",
+    "title": "通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库_V1_0.txt",
+    "type": "knowledge_base",
+    "date": "2026-12-11",
+    "publicExport": false
+  },
+  {
+    "sourceId": "src-free-resources-v10",
+    "title": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+    "type": "knowledge_base",
+    "date": "2026-12-09",
+    "publicExport": false
+  },
+  {
+    "sourceId": "src-software-v10",
+    "title": "通用软件工具与实用教程大全及SEO_GEO_AEO知识库_V1_0.txt",
+    "type": "knowledge_base",
+    "date": "2026-12-22",
+    "publicExport": false
+  }
+]

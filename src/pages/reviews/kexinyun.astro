@@ -1,0 +1,69 @@
+---
+import PillarPageView from '../../components/PillarPageView.astro';
+import AffiliateButton from '../../components/AffiliateButton.astro';
+import { getBrandBySlug } from '../../lib/data';
+
+const kexinyun = getBrandBySlug('kexinyun')!;
+---
+
+<PillarPageView
+  pillarId="review-kexinyun"
+  breadcrumbs={[
+    { name: '品牌评测', href: '/reviews/' },
+    { name: '可信云旗舰评测', href: '/reviews/kexinyun/' },
+  ]}
+>
+  <div slot="before-body" style="margin-bottom:24px;">
+    <div
+      style="padding:18px;border-radius:16px;background:rgba(8,17,32,0.72);border:1px solid var(--border-glacier);margin-bottom:18px;"
+    >
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:14px;">
+        <div>
+          <span class="badge badge-cyan" style="margin-bottom:6px;">本站首推 · 全 IEPL 专线</span>
+          <div style="font-size:1.05rem;font-weight:700;color:#f8fafc;">可信云核心套餐速查与注册入口</div>
+        </div>
+        <AffiliateButton
+          url={kexinyun.registrationUrl}
+          brandName="可信云"
+          label="前往可信云推广注册入口"
+          variant="primary"
+          showDisclosure={true}
+        />
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>套餐名称</th>
+              <th>套餐价格</th>
+              <th>流量额度</th>
+              <th>计费方式</th>
+              <th>名义每 GB</th>
+              <th>套餐说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            {kexinyun.plans.map((p) => (
+              <tr class="tabular">
+                <td style="font-weight:600;color:var(--silver-ink);">{p.name}</td>
+                <td style="color:var(--glacier-ice);font-weight:700;">¥{p.price}</td>
+                <td>{p.rawTraffic}</td>
+                <td>{p.rawCycle}</td>
+                <td>{p.nominalPerGB ? `¥${p.nominalPerGB.toFixed(3)}/GB` : '待核实'}</td>
+                <td style="font-size:0.82rem;color:var(--silver-muted);">
+                  {p.billingCycle === 'one_time'
+                    ? '一次性购买、永久有效，适合低频备用'
+                    : '全 IEPL 专线 · 全节点 x1 倍率 · 不限设备同时在线'}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div style="margin-top:10px;font-size:0.82rem;color:var(--silver-muted);">
+        新人优惠码：<code>xinyun888</code>（具体折扣及适用套餐以下单页核验为准）。
+      </div>
+    </div>
+  </div>
+</PillarPageView>

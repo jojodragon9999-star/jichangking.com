@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { getCommercialOrderedBrands } from '../../lib/data';
+
+const compareBrands = getCommercialOrderedBrands().map((b) => ({
+  brandId: b.brandId,
+  brandName: b.brandName,
+  canonicalUrl: b.canonicalUrl,
+  lowestMonthlyPrice: b.lowestMonthlyPrice,
+  lowestYearlyPrice: b.lowestYearlyPrice,
+  hasOneTimePlan: b.hasOneTimePlan,
+  planCount: b.plans.length,
+  routeType: b.routeType,
+  protocol: b.protocol,
+  multiplier: b.multiplier,
+  clientSupport: b.clientSupport,
+  deviceLimit: b.deviceLimit,
+  regionsRaw: b.regionsRaw,
+  refundPolicy: b.refundPolicy,
+  couponCode: b.coupon?.code || '无/待核',
+  evidence: '品牌公开资料整理',
+}));
+---
+
+<BaseLayout
+  title="多品牌机场参数横向比较器｜任选4家同屏对比34家品牌资料"
+  description="自由选择最多4家机场品牌，同屏并列对比起步价格、套餐数量、不限时包、线路资料、倍率、客户端模式、设备限制、节点地区与退款证据状态。"
+  canonicalPath="/tools/brand-compare/"
+  breadcrumbs={[
+    { name: '消费工具', href: '/tools/' },
+    { name: '品牌横向比较器', href: '/tools/brand-compare/' },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/tools/">消费工具</a><span>/</span><span>多品牌横向比较器</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-verified" style="margin-bottom:8px;">TOOL 05 · 34 家全库并列对照</span>
+        <h1 style="margin:0 0 8px;font-size:clamp(1.5rem,2.6vw,2.1rem);color:#f8fafc;">
+          机场品牌参数横向比较器（最多 4 家同屏）
+        </h1>
+        <p style="margin:0;color:var(--silver-body);">
+          自由选择任意 2 至 4 家品牌逐项对比核心参数与风险缺口。比较结果严格读取统一结构化数据库，完整展示线路、倍率、客户端形态与退款条款。
+        </p>
+      </header>
+
+      <section class="glass-card" style="margin-bottom:22px;">
+        <div class="grid-4" style="gap:12px;">
+          {[0, 1, 2, 3].map((slotIdx) => (
+            <div class="field-group">
+              <label class="field-label" for={`bcSlot${slotIdx}`}>对比槽位 #{slotIdx + 1}</label>
+              <select id={`bcSlot${slotIdx}`} class="field-select bc-select">
+                {slotIdx >= 2 && <option value="">（留空不选）</option>}
+                {compareBrands.map((b, i) => (
+                  <option value={b.brandId} selected={i === slotIdx}>
+                    {b.brandName}
+                  </option>
+                ))}
+              </select>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section class="glass-card" style="margin-bottom:24px;">
+        <div class="table-wrap">
+          <table class="data-table" id="bcTable">
+            <thead id="bcHead"></thead>
+            <tbody id="bcBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <InternalLinksPanel currentUrl="/tools/brand-compare/" />
+    </div>
+  </section>
+
+  <script is:inline define:vars={{ compareBrands }}>
+    const selects = Array.from(document.querySelectorAll('.bc-select'));
+    const thead = document.getElementById('bcHead');
+    const tbody = document.getElementById('bcBody');
+    const byId = Object.fromEntries(compareBrands.map((b) => [b.brandId, b]));
+
+    const ROWS = [
+      { label: '已收录套餐档数', get: (b) => `${b.planCount} 档` },
+      { label: '已知月付起步价', get: (b) => (b.lowestMonthlyPrice ? `¥${b.lowestMonthlyPrice}/月起` : '待核实') },
+      { label: '已知年付小包', get: (b) => (b.lowestYearlyPrice ? `¥${b.lowestYearlyPrice}/年` : '无/待核实') },
+      { label: '一次性不限时包', get: (b) => (b.hasOneTimePlan ? '提供（见详情）' : '资料未见') },
+      { label: '线路类型资料', get: (b) => b.routeType },
+      { label: '传输协议资料', get: (b) => b.protocol },
+      { label: '节点流量倍率', get: (b) => b.multiplier },
+      { label: '客户端支持条件', get: (b) => b.clientSupport },
+      { label: '设备并发限制', get: (b) => b.deviceLimit },
+      { label: '节点地区覆盖', get: (b) => b.regionsRaw },
+      { label: '退款政策资料', get: (b) => b.refundPolicy },
+      { label: '资料记载优惠码', get: (b) => b.couponCode },
+      { label: '证据与实测状态', get: (b) => b.evidence },
+      { label: '完整研究档案', get: (b) => `<a href="${b.canonicalUrl}">查看 ${b.brandName} 完整档案 →</a>`, isHtml: true },
+    ];
+
+    function renderCompare() {
+      const selected = selects.map((s) => byId[s.value]).filter(Boolean);
+      thead.innerHTML =
+        '<tr><th style="width:160px;">对比维度</th>' +
+        selected.map((b) => `<th style="font-size:0.95rem;color:#f8fafc;">${b.brandName}</th>`).join('') +
+        '</tr>';
+
+      tbody.innerHTML = ROWS.map(
+        (row) =>
+          `<tr><th style="background:rgba(15,28,49,0.55);color:var(--glacier-ice);">${row.label}</th>` +
+          selected
+            .map((b) => `<td class="tabular">${row.isHtml ? row.get(b) : String(row.get(b)).replace(/</g, '&lt;')}</td>`)
+            .join('') +
+          '</tr>'
+      ).join('');
+    }
+
+    selects.forEach((s) => s.addEventListener('change', renderCompare));
+    renderCompare();
+  </script>
+</BaseLayout>

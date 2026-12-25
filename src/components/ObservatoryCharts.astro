@@ -1,0 +1,273 @@
+---
+import { brands, plans } from '../lib/data';
+
+export interface Props {
+  chart: 'pricing-bar' | 'route-distribution' | 'client-mode' | 'evidence-coverage' | 'network-concept';
+  title?: string;
+}
+
+const { chart, title } = Astro.props;
+
+// 1. Real comparable monthly 100-200GB plans sorted by nominal per GB (excluding pending_verification)
+const monthlyBenchmarks = plans
+  .filter(
+    (p) =>
+      p.billingCycle === 'monthly' &&
+      p.price !== null &&
+      p.trafficGB !== null &&
+      p.trafficGB >= 100 &&
+      p.trafficGB <= 220 &&
+      p.nominalPerGB !== null &&
+      p.priceStatus !== 'pending_verification'
+  )
+  .reduce((acc: typeof plans, p) => {
+    if (!acc.some((x) => x.brandId === p.brandId)) acc.push(p);
+    return acc;
+  }, [])
+  .sort((a, b) => (a.nominalPerGB ?? 99) - (b.nominalPerGB ?? 99))
+  .slice(0, 14);
+
+const maxPerGB = Math.max(...monthlyBenchmarks.map((p) => p.nominalPerGB ?? 0.25), 0.25);
+
+// 2. Route type declaration counts across all 34 brands
+const routeCounts = [
+  { label: '标注 IEPL 专线（含 BGP+IEPL）', count: brands.filter((b) => /IEPL/i.test(b.routeType)).length, color: '#38bdf8' },
+  { label: '标注 IPLC 专线（含隧道结合）', count: brands.filter((b) => /IPLC/i.test(b.routeType) && !/IEPL/i.test(b.routeType)).length, color: '#60a5fa' },
+  { label: '标注 BGP / 中转优化 / 专线级出口', count: brands.filter((b) => !/IEPL|IPLC/i.test(b.routeType) && /BGP|中转|专线/.test(b.routeType)).length, color: '#34d399' },
+  { label: '原始资料未明确线路类型', count: brands.filter((b) => /未明确|待核实/.test(b.routeType)).length, color: '#94a3b8' },
+];
+
+// 3. Client mode distribution across 34 brands
+const clientModeCounts = [
+  { label: '专属/自带客户端（下载登录即用）', count: brands.filter((b) => b.clientMode === 'proprietary_only').length, color: '#fbbf24' },
+  { label: '自研客户端 + 第三方客户端支持', count: brands.filter((b) => b.clientMode === 'hybrid_unverified').length, color: '#38bdf8' },
+  { label: '资料未明确客户端形态', count: brands.filter((b) => b.clientMode === 'unknown').length, color: '#94a3b8' },
+];
+
+// 4. Evidence coverage across 34 brands (strictly counting disclosed fields, NOT a quality score)
+const evidenceMetrics = [
+  { label: '含明确套餐价格表', count: brands.filter((b) => b.plans.some((p) => p.priceStatus !== 'pending_verification')).length, total: brands.length, color: '#38bdf8' },
+  { label: '有明确线路类型描述', count: brands.filter((b) => !/未明确|待核实/.test(b.routeType)).length, total: brands.length, color: '#7dd3fc' },
+  { label: '有明确传输协议标注', count: brands.filter((b) => !/未明确|待核实/.test(b.protocol)).length, total: brands.length, color: '#fbbf24' },
+  { label: '有明确退款政策说明', count: brands.filter((b) => !/未明确|待核实/.test(b.refundPolicy)).length, total: brands.length, color: '#f87171' },
+  { label: '本站独立多时段测速实测', count: 0, total: brands.length, color: '#94a3b8' },
+];
+---
+
+{chart === 'pricing-bar' && (
+  <figure class="chart-frame" style="margin:0;">
+    <div class="chart-header">
+      <div>
+        <div class="badge badge-cyan" style="margin-bottom:6px;">图表 05 · 套餐名义单位成本对照</div>
+        <p style="margin:0;font-size:1.12rem;font-weight:700;color:var(--silver-ink);">
+          {title || '主流月付档位（100–220GB/月）每 GB 名义成本横向对比'}
+        </p>
+      </div>
+      <span class="badge badge-conditional">来源：品牌资料 · 排除待复核价格</span>
+    </div>
+
+    <div style="overflow-x:auto;">
+      <svg viewBox="0 0 760 445" role="img" aria-label="主流月付套餐每GB名义成本条形图" style="min-width:540px;width:100%;height:auto;display:block;">
+        {monthlyBenchmarks.map((p, idx) => {
+          const y = 16 + idx * 30;
+          const barW = Math.max(12, Math.round(((p.nominalPerGB ?? 0) / maxPerGB) * 390));
+          const isKexin = p.brandId === 'kexinyun';
+          return (
+            <g transform={`translate(0, ${y})`}>
+              <text x="150" y="16" text-anchor="end" fill={isKexin ? '#7dd3fc' : '#e2e8f0'} font-size="12" font-weight={isKexin ? '700' : '500'}>
+                {p.brandName} · {p.trafficGB}GB
+              </text>
+              <rect x="162" y="4" width="395" height="16" rx="4" fill="rgba(148,163,184,0.08)" />
+              <rect
+                x="162"
+                y="4"
+                width={barW}
+                height="16"
+                rx="4"
+                fill={isKexin ? '#38bdf8' : '#60a5fa'}
+                fill-opacity={isKexin ? '0.95' : '0.72'}
+              />
+              <text x={170 + barW} y="16" fill="#f1f5f9" font-size="11.5" font-family="ui-monospace,monospace">
+                ¥{p.nominalPerGB?.toFixed(3)}/GB（¥{p.price}/月）
+              </text>
+            </g>
+          );
+        })}
+        <line x1="162" y1="8" x2="162" y2="435" stroke="rgba(148,163,184,0.35)" stroke-width="1" />
+      </svg>
+    </div>
+
+    <figcaption class="chart-footer">
+      <span>计算公式：月付实际金额 ÷ 月度名义流量（零基线条形图；不含倍率折损与实际网络波动差异；可信云基础版按 ¥25/150GB 计算）。</span>
+      <span class="chart-watermark">整理/制图：机场king · jichangking.com</span>
+    </figcaption>
+  </figure>
+)}
+
+{chart === 'route-distribution' && (
+  <figure class="chart-frame" style="margin:0;">
+    <div class="chart-header">
+      <div>
+        <div class="badge badge-cyan" style="margin-bottom:6px;">图表 04 · 线路类型声明分布</div>
+        <p style="margin:0;font-size:1.12rem;font-weight:700;color:var(--silver-ink);">
+          {title || '34 家已收录品牌原始资料线路类型声明统计'}
+        </p>
+      </div>
+      <span class="badge badge-untested">来源：品牌公开资料整理（非拓扑实测）</span>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px;">
+      {routeCounts.map((item) => {
+        const pct = Math.round((item.count / brands.length) * 100);
+        return (
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:0.88rem;margin-bottom:6px;">
+              <span style="color:var(--silver-ink);font-weight:600;">{item.label}</span>
+              <span class="tabular" style="color:var(--glacier-ice);">{item.count} 家（{pct}%）</span>
+            </div>
+            <div style="height:12px;border-radius:999px;background:rgba(148,163,184,0.12);overflow:hidden;">
+              <div style={`height:100%;width:${pct}%;background:${item.color};border-radius:999px;`} />
+            </div>
+          </div>
+        );
+      })}
+    </div>
+    <figcaption class="chart-footer">
+      <span>样本：全站 34 家已审计品牌档案。标注 IEPL/IPLC 仅代表品牌资料描述，不代表已核验物理跨境电路或 SLA 承诺。</span>
+      <span class="chart-watermark">整理/制图：机场king · jichangking.com</span>
+    </figcaption>
+  </figure>
+)}
+
+{chart === 'client-mode' && (
+  <figure class="chart-frame" style="margin:0;">
+    <div class="chart-header">
+      <div>
+        <div class="badge badge-cyan" style="margin-bottom:6px;">图表 07 · 客户端接入形态分布</div>
+        <p style="margin:0;font-size:1.12rem;font-weight:700;color:var(--silver-ink);">
+          {title || '34 家品牌客户端策略分布：专属客户端 vs 通用订阅'}
+        </p>
+      </div>
+      <span class="badge badge-conditional">关键采购约束</span>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px;">
+      {clientModeCounts.map((item) => {
+        const pct = Math.round((item.count / brands.length) * 100);
+        return (
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:0.88rem;margin-bottom:6px;">
+              <span style="color:var(--silver-ink);font-weight:600;">{item.label}</span>
+              <span class="tabular" style="color:var(--glacier-ice);">{item.count} 家（{pct}%）</span>
+            </div>
+            <div style="height:12px;border-radius:999px;background:rgba(148,163,184,0.12);overflow:hidden;">
+              <div style={`height:100%;width:${pct}%;background:${item.color};border-radius:999px;`} />
+            </div>
+          </div>
+        );
+      })}
+    </div>
+    <figcaption class="chart-footer">
+      <span>注意：使用 Clash Verge Rev、Shadowrocket、OpenClash 软路由的用户在购买前必须核实目标套餐是否提供第三方通用订阅。</span>
+      <span class="chart-watermark">整理/制图：机场king · jichangking.com</span>
+    </figcaption>
+  </figure>
+)}
+
+{chart === 'evidence-coverage' && (
+  <figure class="chart-frame" style="margin:0;">
+    <div class="chart-header">
+      <div>
+        <div class="badge badge-cyan" style="margin-bottom:6px;">图表 12 · 事实证据完整度报告</div>
+        <p style="margin:0;font-size:1.12rem;font-weight:700;color:var(--silver-ink);">
+          {title || '34 家品牌数据库关键字段覆盖率与证据缺口审计'}
+        </p>
+      </div>
+      <span class="badge badge-untested">仅表示资料完整度 · 非品牌评分</span>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px;">
+      {evidenceMetrics.map((m) => {
+        const pct = Math.round((m.count / m.total) * 100);
+        return (
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:0.88rem;margin-bottom:6px;">
+              <span style="color:var(--silver-ink);font-weight:600;">{m.label}</span>
+              <span class="tabular" style="color:var(--silver-muted);">{m.count} / {m.total}（{pct}%）</span>
+            </div>
+            <div style="height:12px;border-radius:999px;background:rgba(148,163,184,0.12);overflow:hidden;">
+              <div style={`height:100%;width:${pct}%;background:${m.color};border-radius:999px;`} />
+            </div>
+          </div>
+        );
+      })}
+    </div>
+    <figcaption class="chart-footer">
+      <span>覆盖率高仅说明公开资料更完整，不代表速度更快、更稳定或更安全；实测计数为 0 时绝不伪造性能分数。</span>
+      <span class="chart-watermark">整理/制图：机场king · jichangking.com</span>
+    </figcaption>
+  </figure>
+)}
+
+{chart === 'network-concept' && (
+  <figure class="chart-frame" style="margin:0;">
+    <div class="chart-header">
+      <div>
+        <div class="badge badge-cyan" style="margin-bottom:6px;">图表 03 · 通用技术原理示意（非单品牌拓扑）</div>
+        <p style="margin:0;font-size:1.12rem;font-weight:700;color:var(--silver-ink);">
+          {title || '跨境代理网络五段路径与直连 / 中转 / 专线原理差异'}
+        </p>
+      </div>
+      <span class="badge badge-untested">属性：illustration（原理示意）</span>
+    </div>
+    <div style="overflow-x:auto;">
+      <svg viewBox="0 0 820 210" role="img" aria-label="代理网络直连中转与专线原理示意图" style="min-width:600px;width:100%;height:auto;display:block;">
+        <!-- Nodes -->
+        <g transform="translate(16,74)">
+          <rect width="122" height="62" rx="12" fill="#13243e" stroke="#7dd3fc" stroke-width="1.3" />
+          <text x="61" y="27" text-anchor="middle" fill="#f1f5f9" font-size="12" font-weight="700">1. 用户终端</text>
+          <text x="61" y="46" text-anchor="middle" fill="#94a3b8" font-size="10">GUI + 内核协议</text>
+        </g>
+
+        <g transform="translate(186,74)">
+          <rect width="122" height="62" rx="12" fill="#13243e" stroke="#38bdf8" stroke-width="1.3" />
+          <text x="61" y="27" text-anchor="middle" fill="#f1f5f9" font-size="12" font-weight="700">2. 本地宽带入口</text>
+          <text x="61" y="46" text-anchor="middle" fill="#94a3b8" font-size="10">ISP / BGP 接入</text>
+        </g>
+
+        <g transform="translate(356,30)">
+          <rect width="146" height="58" rx="12" fill="rgba(56,189,248,0.16)" stroke="#38bdf8" stroke-width="1.6" />
+          <text x="73" y="25" text-anchor="middle" fill="#e0f2fe" font-size="11.5" font-weight="700">3A. 专线跨境段</text>
+          <text x="73" y="43" text-anchor="middle" fill="#7dd3fc" font-size="9.5">IEPL / IPLC 内网通道</text>
+        </g>
+
+        <g transform="translate(356,120)">
+          <rect width="146" height="58" rx="12" fill="rgba(148,163,184,0.1)" stroke="#94a3b8" stroke-dasharray="4 4" stroke-width="1.2" />
+          <text x="73" y="25" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="700">3B. 公网直连/中转</text>
+          <text x="73" y="43" text-anchor="middle" fill="#94a3b8" font-size="9.5">受公网高峰拥塞影响</text>
+        </g>
+
+        <g transform="translate(546,74)">
+          <rect width="116" height="62" rx="12" fill="#13243e" stroke="#34d399" stroke-width="1.3" />
+          <text x="58" y="27" text-anchor="middle" fill="#f1f5f9" font-size="12" font-weight="700">4. 境外落地机</text>
+          <text x="58" y="46" text-anchor="middle" fill="#94a3b8" font-size="10">出口 IP / 地区</text>
+        </g>
+
+        <g transform="translate(696,74)">
+          <rect width="108" height="62" rx="12" fill="#13243e" stroke="#7dd3fc" stroke-width="1.3" />
+          <text x="54" y="27" text-anchor="middle" fill="#f1f5f9" font-size="12" font-weight="700">5. 目标服务</text>
+          <text x="54" y="46" text-anchor="middle" fill="#94a3b8" font-size="10">AI / 流媒体 / Web</text>
+        </g>
+
+        <!-- Arrows -->
+        <line x1="138" y1="105" x2="186" y2="105" stroke="#7dd3fc" stroke-width="1.6" />
+        <path d="M308,95 Q332,60 356,59" fill="none" stroke="#38bdf8" stroke-width="2" />
+        <path d="M308,115 Q332,148 356,149" fill="none" stroke="#94a3b8" stroke-dasharray="5 4" stroke-width="1.5" />
+        <path d="M502,59 Q524,60 546,95" fill="none" stroke="#38bdf8" stroke-width="2" />
+        <path d="M502,149 Q524,148 546,115" fill="none" stroke="#94a3b8" stroke-dasharray="5 4" stroke-width="1.5" />
+        <line x1="662" y1="105" x2="696" y2="105" stroke="#34d399" stroke-width="1.6" />
+      </svg>
+    </div>
+    <figcaption class="chart-footer">
+      <span>图例：实线示意专线架构原理，虚线示意公网传输路径；本图不代表任何特定品牌的真实物理机房或供应商链路。</span>
+      <span class="chart-watermark">整理/制图：机场king · jichangking.com</span>
+    </figcaption>
+  </figure>
+)}

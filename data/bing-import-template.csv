@@ -1,0 +1,2 @@
+Query,Impressions,Clicks,CTR,Avg. Click Position
+# 示例表头：请从 Bing Webmaster Tools 导出 Search Performance CSV 后运行 node scripts/search-growth-engine.mjs --bing data/bing.csv

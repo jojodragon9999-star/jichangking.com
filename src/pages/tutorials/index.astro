@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+
+const tutorials = [
+  {
+    slug: 'clash',
+    title: 'Clash Verge Rev 与 Mihomo 完整配置与 TUN 避坑教程',
+    summary: '梳理从官方仓库核验安装包、导入 Clash YAML 订阅、系统代理与 TUN 模式切换，到分流规则与开机自启排障的全流程。',
+    tag: '桌面端核心',
+  },
+  {
+    slug: 'shadowrocket',
+    title: 'Shadowrocket（小火箭）订阅导入与规则配置指南',
+    summary: '讲解 iOS/iPadOS 下核验 App Store 官方应用、标准节点与订阅更新、本地分流策略及常见握手超时排查方法。',
+    tag: 'iOS 核心',
+  },
+  {
+    slug: 'v2rayn',
+    title: 'v2rayN 多核心（Xray / sing-box）选择与 Windows 配置教程',
+    summary: '帮助 Windows 用户辨别发布页多版本压缩包、正确切换 Xray 与 sing-box 内核，并排查同一节点换核后无法连接的常见原因。',
+    tag: '多核心桌面',
+  },
+  {
+    slug: 'subscription',
+    title: '机场订阅链接格式全解：Clash YAML、sing-box JSON 与 Base64 URI',
+    summary: '理解不同订阅格式之间的结构差异、专属客户端与第三方客户端的配置特点，以及安全保管订阅地址防泄露的规范。',
+    tag: '基础原理',
+  },
+  {
+    slug: 'troubleshooting',
+    title: '代理连接故障诊断手册：节点超时、订阅失败、DNS 污染与系统代理残留',
+    summary: '建立 6 步可复现故障排查流程：本地网络 → 系统时间 → 订阅刷新 → DNS 分流 → 系统代理/TUN 冲突 → 节点晚高峰拥塞定位。',
+    tag: '排障手册',
+  },
+];
+---
+
+<BaseLayout
+  title="代理客户端实操与故障排查教程中心｜Clash、小火箭、v2rayN与订阅指南"
+  description="机场king教程中心：提供Clash Verge Rev、Shadowrocket、v2rayN安装核验、订阅格式解析、系统代理与TUN模式切换以及连接超时故障排查系统教程。"
+  canonicalPath="/tutorials/"
+  breadcrumbs={[{ name: '教程中心', href: '/tutorials/' }]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><span>教程中心</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">TUTORIALS & TROUBLESHOOTING</span>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.6rem,2.8vw,2.2rem);color:#f8fafc;">
+          客户端配置、订阅管理与网络故障排查教程
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:74ch;">
+          坚持「区分软件与服务、保留系统安全、先做可复现检查」三原则，帮助你从零完成配置并快速定位连接故障。
+        </p>
+      </header>
+
+      <div class="grid-2">
+        {tutorials.map((t) => (
+          <a href={`/tutorials/${t.slug}/`} class="glass-card" style="display:block;">
+            <span class="badge badge-cyan" style="margin-bottom:10px;">{t.tag}</span>
+            <h2 style="margin:0 0 8px;font-size:1.15rem;color:var(--silver-ink);">{t.title}</h2>
+            <p style="margin:0;font-size:0.9rem;color:var(--silver-muted);">{t.summary}</p>
+          </a>
+        ))}
+      </div>
+
+      <InternalLinksPanel currentUrl="/tutorials/" />
+    </div>
+  </section>
+</BaseLayout>

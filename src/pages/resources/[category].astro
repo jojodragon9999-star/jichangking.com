@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { freeResources } from '../../lib/data';
+
+export function getStaticPaths() {
+  const map = new Map<string, { slug: string; name: string }>();
+  for (const r of freeResources) {
+    if (!map.has(r.categorySlug)) map.set(r.categorySlug, { slug: r.categorySlug, name: r.category });
+  }
+  return Array.from(map.values()).map((c) => ({
+    params: { category: c.slug },
+    props: { category: c },
+  }));
+}
+
+const { category } = Astro.props;
+const items = freeResources.filter((r) => r.categorySlug === category.slug);
+---
+
+<BaseLayout
+  title={`${category.name}｜免费资源与合法工具入口`}
+  description={`浏览机场king免费资源库「${category.name}」分类下全部 ${items.length} 份合法工具档案、官方入口、免费类型与使用限制。`}
+  canonicalPath={`/resources/${category.slug}/`}
+  breadcrumbs={[
+    { name: '免费资源库', href: '/resources/' },
+    { name: category.name, href: `/resources/${category.slug}/` },
+  ]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/resources/">免费资源库</a><span>/</span><span>{category.name}</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:8px;">FREE RESOURCES · {items.length} ITEMS</span>
+        <h1 style="margin:0 0 8px;font-size:clamp(1.5rem,2.6vw,2.1rem);color:#f8fafc;">{category.name}</h1>
+        <p style="margin:0;color:var(--silver-body);">逐项核对官方入口、免费授权边界与使用条件，按实际任务选用合法工具。</p>
+      </header>
+
+      <div class="grid-2">
+        {items.map((r) => (
+          <article id={r.resourceId} class="glass-card" style="display:flex;flex-direction:column;gap:10px;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+              <div>
+                <h2 style="margin:0;font-size:1.1rem;color:var(--silver-ink);">{r.name}</h2>
+                <div style="font-size:0.78rem;color:var(--silver-muted);">提供方：{r.provider} · 平台：{r.platforms}</div>
+              </div>
+              <span class="badge badge-verified">{r.freeType}</span>
+            </div>
+            <p style="margin:0;font-size:0.9rem;color:var(--silver-body);">{r.summary}</p>
+            <p style="margin:0;font-size:0.82rem;color:var(--silver-muted);"><strong>使用条件与限制：</strong>{r.limitations}</p>
+            <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:8px;">
+              <span style="font-size:0.75rem;color:var(--silver-muted);">{r.statusNote}</span>
+              {r.officialUrl && (
+                <a href={r.officialUrl} target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">访问官方入口 ↗</a>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <InternalLinksPanel currentUrl={`/resources/${category.slug}/`} />
+    </div>
+  </section>
+</BaseLayout>

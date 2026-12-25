@@ -1,0 +1,1162 @@
+[
+  {
+    "code": "SD-001",
+    "name": "ChatGPT",
+    "entityNote": "sd-chatgpt（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剧本策划与故事开发",
+    "productType": "通用AI助手",
+    "officialUrl": "https://chatgpt.com/",
+    "statusNote": "入口；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "ChatGPT在AI短剧生产中的研究方向为故事构思、人物小传和对白编辑。这不是对其实际成片质量的承诺。",
+    "limitations": "模型输出需要事实与原创性复核，不能直接视为版权清晰的剧本。",
+    "keywords": [
+      "ChatGPT官网",
+      "ChatGPT短剧制作",
+      "ChatGPT使用教程",
+      "ChatGPT收费规则",
+      "ChatGPT免费额度",
+      "ChatGPT商用授权",
+      "ChatGPT替代工具",
+      "ChatGPT常见问题",
+      "AI剧本生成",
+      "短剧剧情大纲",
+      "短剧对白",
+      "短剧分集剧本"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-002",
+    "name": "Claude",
+    "entityNote": "sd-claude（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剧本策划与故事开发",
+    "productType": "通用AI助手",
+    "officialUrl": "https://claude.ai/",
+    "statusNote": "候选；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Claude在AI短剧生产中的研究方向为长篇故事结构及剧本修订。这不是对其实际成片质量的承诺。",
+    "limitations": "本次入口未能读取；长文限制与账户资格待核实。",
+    "keywords": [
+      "Claude官网",
+      "Claude短剧制作",
+      "Claude使用教程",
+      "Claude收费规则",
+      "Claude免费额度",
+      "Claude商用授权",
+      "Claude替代工具",
+      "Claude常见问题",
+      "Claude写剧本",
+      "短剧人物设定",
+      "长篇剧本修改",
+      "剧情一致性"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-003",
+    "name": "Gemini",
+    "entityNote": "sd-gemini（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剧本策划与故事开发",
+    "productType": "通用AI助手",
+    "officialUrl": "https://gemini.google.com/",
+    "statusNote": "入口；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Gemini在AI短剧生产中的研究方向为多模态素材分析与剧本构思。这不是对其实际成片质量的承诺。",
+    "limitations": "入口要求登录；附件能力依账户及版本，不等于Flow会员权益。",
+    "keywords": [
+      "Gemini官网",
+      "Gemini短剧制作",
+      "Gemini使用教程",
+      "Gemini收费规则",
+      "Gemini免费额度",
+      "Gemini商用授权",
+      "Gemini替代工具",
+      "Gemini常见问题",
+      "Gemini写剧本",
+      "AI分镜描述",
+      "短剧素材分析",
+      "剧本视觉参考"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-004",
+    "name": "DeepSeek",
+    "entityNote": "sd-deepseek（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剧本策划与故事开发",
+    "productType": "通用AI助手",
+    "officialUrl": "https://www.deepseek.com/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "DeepSeek在AI短剧生产中的研究方向为中文叙事逻辑与对白修订。这不是对其实际成片质量的承诺。",
+    "limitations": "网页应用与API费用、模型限制分开核对；输出须人工编辑。",
+    "keywords": [
+      "DeepSeek官网",
+      "DeepSeek短剧制作",
+      "DeepSeek使用教程",
+      "DeepSeek收费规则",
+      "DeepSeek免费额度",
+      "DeepSeek商用授权",
+      "DeepSeek替代工具",
+      "DeepSeek常见问题",
+      "DeepSeek写短剧",
+      "中文AI剧本",
+      "短剧剧情反转",
+      "短剧对白润色"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-005",
+    "name": "Kimi",
+    "entityNote": "sd-kimi（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剧本策划与故事开发",
+    "productType": "通用AI助手",
+    "officialUrl": "https://www.kimi.com/",
+    "statusNote": "入口；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Kimi在AI短剧生产中的研究方向为长文本资料整理与故事连续性检查。这不是对其实际成片质量的承诺。",
+    "limitations": "具体上下文、文件上传及收费条件待核验，不上传未授权小说。",
+    "keywords": [
+      "Kimi官网",
+      "Kimi短剧制作",
+      "Kimi使用教程",
+      "Kimi收费规则",
+      "Kimi免费额度",
+      "Kimi商用授权",
+      "Kimi替代工具",
+      "Kimi常见问题",
+      "Kimi小说改编",
+      "AI故事时间线",
+      "长文本剧本",
+      "分集剧情整理"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-006",
+    "name": "豆包",
+    "entityNote": "sd-doubao（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剧本策划与故事开发",
+    "productType": "通用AI助手",
+    "officialUrl": "https://www.doubao.com/chat/",
+    "statusNote": "入口；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "豆包在AI短剧生产中的研究方向为中文短剧创意与文案辅助。这不是对其实际成片质量的承诺。",
+    "limitations": "入口动态加载；不假定包含即梦短剧工作室的权益。",
+    "keywords": [
+      "豆包官网",
+      "豆包短剧制作",
+      "豆包使用教程",
+      "豆包收费规则",
+      "豆包免费额度",
+      "豆包商用授权",
+      "豆包替代工具",
+      "豆包常见问题",
+      "豆包写短剧",
+      "AI漫剧剧本",
+      "中文短剧文案",
+      "短剧分场"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-007",
+    "name": "Midjourney",
+    "entityNote": "sd-midjourney（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "角色设计与分镜图像",
+    "productType": "生成式图像及视频产品",
+    "officialUrl": "https://www.midjourney.com/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Midjourney在AI短剧生产中的研究方向为角色设定、概念美术与场景参考。这不是对其实际成片质量的承诺。",
+    "limitations": "参考能力随版本变化，不能保证跨镜头一致；商用和可见性按计划核对。",
+    "keywords": [
+      "Midjourney官网",
+      "Midjourney短剧制作",
+      "Midjourney使用教程",
+      "Midjourney收费规则",
+      "Midjourney免费额度",
+      "Midjourney商用授权",
+      "Midjourney替代工具",
+      "Midjourney常见问题",
+      "Midjourney角色设计",
+      "AI短剧定妆照",
+      "角色参考图",
+      "电影概念设计"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-008",
+    "name": "ChatGPT Image",
+    "entityNote": "sd-chatgpt-image（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "角色设计与分镜图像",
+    "productType": "图像生成与编辑能力",
+    "officialUrl": "https://chatgpt.com/",
+    "statusNote": "候选；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "ChatGPT Image在AI短剧生产中的研究方向为角色草图、道具和构图迭代。这不是对其实际成片质量的承诺。",
+    "limitations": "具体图像模型、额度、入口及权益需要复核；不等于独立视频模型。",
+    "keywords": [
+      "ChatGPT Image官网",
+      "ChatGPT Image短剧制作",
+      "ChatGPT Image使用教程",
+      "ChatGPT Image收费规则",
+      "ChatGPT Image免费额度",
+      "ChatGPT Image商用授权",
+      "ChatGPT Image替代工具",
+      "ChatGPT Image常见问题",
+      "ChatGPT生成角色图",
+      "AI分镜图",
+      "角色定妆图",
+      "AI场景图"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-009",
+    "name": "Adobe Firefly",
+    "entityNote": "sd-firefly（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "角色设计与分镜图像",
+    "productType": "生成式创作平台",
+    "officialUrl": "https://www.adobe.com/products/firefly.html",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Adobe Firefly在AI短剧生产中的研究方向为生成及编辑场景资产、图像和视听素材。这不是对其实际成片质量的承诺。",
+    "limitations": "Adobe模型与合作模型条款不同；不可把全部输出当成无条件可商用。",
+    "keywords": [
+      "Adobe Firefly官网",
+      "Adobe Firefly短剧制作",
+      "Adobe Firefly使用教程",
+      "Adobe Firefly收费规则",
+      "Adobe Firefly免费额度",
+      "Adobe Firefly商用授权",
+      "Adobe Firefly替代工具",
+      "Adobe Firefly常见问题",
+      "Firefly短剧素材",
+      "AI背景图",
+      "生成式填充",
+      "AI素材商用"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-010",
+    "name": "Canva",
+    "entityNote": "sd-canva（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "角色设计与分镜图像",
+    "productType": "视觉设计与编辑平台",
+    "officialUrl": "https://www.canva.com/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Canva在AI短剧生产中的研究方向为封面、片头、角色卡及社交素材。这不是对其实际成片质量的承诺。",
+    "limitations": "模板、字体、音乐及生成内容许可分别检查。",
+    "keywords": [
+      "Canva官网",
+      "Canva短剧制作",
+      "Canva使用教程",
+      "Canva收费规则",
+      "Canva免费额度",
+      "Canva商用授权",
+      "Canva替代工具",
+      "Canva常见问题",
+      "Canva短剧封面",
+      "AI短剧海报",
+      "竖屏封面设计",
+      "剧集标题模板"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-011",
+    "name": "FLUX",
+    "entityNote": "sd-flux（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "角色设计与分镜图像",
+    "productType": "生成模型系列",
+    "officialUrl": "https://bfl.ai/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "FLUX在AI短剧生产中的研究方向为角色参考、场景及图像工作流。这不是对其实际成片质量的承诺。",
+    "limitations": "不同权重、托管服务、模型版本及许可不能混用；本地算力成本单列。",
+    "keywords": [
+      "FLUX官网",
+      "FLUX短剧制作",
+      "FLUX使用教程",
+      "FLUX收费规则",
+      "FLUX免费额度",
+      "FLUX商用授权",
+      "FLUX替代工具",
+      "FLUX常见问题",
+      "FLUX角色一致性",
+      "AI漫剧出图",
+      "角色参考图生成",
+      "FLUX商用许可"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-012",
+    "name": "ComfyUI",
+    "entityNote": "sd-comfyui（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "角色设计与分镜图像",
+    "productType": "节点式生成工作流工具",
+    "officialUrl": "https://comfy.org/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "ComfyUI在AI短剧生产中的研究方向为可重复的图像与视频资产生产流程。这不是对其实际成片质量的承诺。",
+    "limitations": "节点、模型和扩展需逐个核查来源与许可；硬件要求依工作流变化。",
+    "keywords": [
+      "ComfyUI官网",
+      "ComfyUI短剧制作",
+      "ComfyUI使用教程",
+      "ComfyUI收费规则",
+      "ComfyUI免费额度",
+      "ComfyUI商用授权",
+      "ComfyUI替代工具",
+      "ComfyUI常见问题",
+      "ComfyUI短剧工作流",
+      "AI漫剧工作流",
+      "节点式分镜",
+      "本地AI出图"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-013",
+    "name": "可灵AI Kling",
+    "entityNote": "sd-kling（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "视频生成模型与创作平台",
+    "productType": "视频生成平台",
+    "officialUrl": "https://klingai.com/",
+    "statusNote": "候选；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "可灵AI Kling在AI短剧生产中的研究方向为角色动作、剧情镜头及图生视频研究。这不是对其实际成片质量的承诺。",
+    "limitations": "官网本次受访问限制；具体主体参考、时长、音频、运镜功能待官方确认。",
+    "keywords": [
+      "可灵AI Kling官网",
+      "可灵AI Kling短剧制作",
+      "可灵AI Kling使用教程",
+      "可灵AI Kling收费规则",
+      "可灵AI Kling免费额度",
+      "可灵AI Kling商用授权",
+      "可灵AI Kling替代工具",
+      "可灵AI Kling常见问题",
+      "可灵AI短剧",
+      "可灵图生视频",
+      "可灵角色一致性",
+      "可灵视频运镜"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-014",
+    "name": "Seedance",
+    "entityNote": "sd-seedance（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "视频生成模型与创作平台",
+    "productType": "视频生成模型系列",
+    "officialUrl": "https://seed.bytedance.com/zh/seedance2_5/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Seedance在AI短剧生产中的研究方向为多模态参考及连续叙事镜头。这不是对其实际成片质量的承诺。",
+    "limitations": "官方模型页不代表任意即梦、API或第三方入口都开放相同规格。",
+    "keywords": [
+      "Seedance官网",
+      "Seedance短剧制作",
+      "Seedance使用教程",
+      "Seedance收费规则",
+      "Seedance免费额度",
+      "Seedance商用授权",
+      "Seedance替代工具",
+      "Seedance常见问题",
+      "Seedance短剧",
+      "Seedance图生视频",
+      "Seedance多模态参考",
+      "Seedance视频模型"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-015",
+    "name": "Vidu",
+    "entityNote": "sd-vidu（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "视频生成模型与创作平台",
+    "productType": "视频生成平台及API",
+    "officialUrl": "https://platform.vidu.com/docs/reference-to-video",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Vidu在AI短剧生产中的研究方向为参考生视频、多主体剧情镜头。这不是对其实际成片质量的承诺。",
+    "limitations": "参考素材数量、时长、分辨率和计费以具体模型为准，不能保证一致性。",
+    "keywords": [
+      "Vidu官网",
+      "Vidu短剧制作",
+      "Vidu使用教程",
+      "Vidu收费规则",
+      "Vidu免费额度",
+      "Vidu商用授权",
+      "Vidu替代工具",
+      "Vidu常见问题",
+      "Vidu参考生视频",
+      "Vidu多主体一致性",
+      "Vidu API",
+      "Vidu短剧制作条件"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-016",
+    "name": "海螺AI Hailuo",
+    "entityNote": "sd-hailuo（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "视频生成模型与创作平台",
+    "productType": "视频生成平台",
+    "officialUrl": "https://hailuoai.video/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "海螺AI Hailuo在AI短剧生产中的研究方向为动作镜头及参考素材生成。这不是对其实际成片质量的承诺。",
+    "limitations": "具体H3等模型参数与额度须核查；品牌演示不等于本站测评。",
+    "keywords": [
+      "海螺AI Hailuo官网",
+      "海螺AI Hailuo短剧制作",
+      "海螺AI Hailuo使用教程",
+      "海螺AI Hailuo收费规则",
+      "海螺AI Hailuo免费额度",
+      "海螺AI Hailuo商用授权",
+      "海螺AI Hailuo替代工具",
+      "海螺AI Hailuo常见问题",
+      "海螺AI短剧",
+      "海螺图生视频",
+      "MiniMax视频",
+      "AI动作镜头"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-017",
+    "name": "PixVerse",
+    "entityNote": "sd-pixverse（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "视频生成模型与创作平台",
+    "productType": "视频生成及创作平台",
+    "officialUrl": "https://pixverse.ai/en",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "PixVerse在AI短剧生产中的研究方向为动态镜头、视觉效果与短视频素材。这不是对其实际成片质量的承诺。",
+    "limitations": "赠送额度、模板授权和导出限制可能调整；不用模板效果代替真实评测。",
+    "keywords": [
+      "PixVerse官网",
+      "PixVerse短剧制作",
+      "PixVerse使用教程",
+      "PixVerse收费规则",
+      "PixVerse免费额度",
+      "PixVerse商用授权",
+      "PixVerse替代工具",
+      "PixVerse常见问题",
+      "PixVerse短剧",
+      "PixVerse图生视频",
+      "AI短视频特效",
+      "PixVerse积分"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-018",
+    "name": "通义万相 Wan",
+    "entityNote": "sd-wan（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "视频生成模型与创作平台",
+    "productType": "视频生成模型及服务系列",
+    "officialUrl": "https://wan.video/",
+    "statusNote": "入口；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "通义万相 Wan在AI短剧生产中的研究方向为图生视频、文生视频及模型部署研究。这不是对其实际成片质量的承诺。",
+    "limitations": "本次入口无可读正文；各代开源权重、API及在线权益分别核验。",
+    "keywords": [
+      "通义万相 Wan官网",
+      "通义万相 Wan短剧制作",
+      "通义万相 Wan使用教程",
+      "通义万相 Wan收费规则",
+      "通义万相 Wan免费额度",
+      "通义万相 Wan商用授权",
+      "通义万相 Wan替代工具",
+      "通义万相 Wan常见问题",
+      "通义万相短剧",
+      "Wan视频生成",
+      "Wan图生视频",
+      "万相API"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-019",
+    "name": "Runway",
+    "entityNote": "sd-runway（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "视频生成模型与创作平台",
+    "productType": "生成式创作平台及API",
+    "officialUrl": "https://runway.com/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Runway在AI短剧生产中的研究方向为镜头生成、编辑及专业素材迭代。这不是对其实际成片质量的承诺。",
+    "limitations": "平台自研与合作模型分别核对，API价格不等于订阅价格。",
+    "keywords": [
+      "Runway官网",
+      "Runway短剧制作",
+      "Runway使用教程",
+      "Runway收费规则",
+      "Runway免费额度",
+      "Runway商用授权",
+      "Runway替代工具",
+      "Runway常见问题",
+      "Runway短剧",
+      "Runway图生视频",
+      "AI电影镜头",
+      "Runway生成成本"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-020",
+    "name": "Google Flow / Veo",
+    "entityNote": "sd-google-flow（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "视频生成模型与创作平台",
+    "productType": "AI创作工作室；Veo为关联模型实体",
+    "officialUrl": "https://labs.google/fx/tools/flow",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Google Flow / Veo在AI短剧生产中的研究方向为视听素材、生成式镜头及创意画布。这不是对其实际成片质量的承诺。",
+    "limitations": "Flow、Veo、Gemini及Google AI计划不同；资格、功能及额度需按入口确认。",
+    "keywords": [
+      "Google Flow / Veo官网",
+      "Google Flow / Veo短剧制作",
+      "Google Flow / Veo使用教程",
+      "Google Flow / Veo收费规则",
+      "Google Flow / Veo免费额度",
+      "Google Flow / Veo商用授权",
+      "Google Flow / Veo替代工具",
+      "Google Flow / Veo常见问题",
+      "Google Flow短剧",
+      "Veo视频生成",
+      "AI电影制作",
+      "Flow镜头一致性"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-021",
+    "name": "Luma Dream Machine",
+    "entityNote": "sd-luma（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "视频生成模型与创作平台",
+    "productType": "生成式创作平台",
+    "officialUrl": "https://lumalabs.ai/app",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Luma Dream Machine在AI短剧生产中的研究方向为镜头构思、生成和素材迭代。这不是对其实际成片质量的承诺。",
+    "limitations": "旧Dream Machine入口已重定向；具体现行产品、模型和权益须核查。",
+    "keywords": [
+      "Luma Dream Machine官网",
+      "Luma Dream Machine短剧制作",
+      "Luma Dream Machine使用教程",
+      "Luma Dream Machine收费规则",
+      "Luma Dream Machine免费额度",
+      "Luma Dream Machine商用授权",
+      "Luma Dream Machine替代工具",
+      "Luma Dream Machine常见问题",
+      "Luma短剧",
+      "Dream Machine视频",
+      "AI镜头构思",
+      "Luma视频生成"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-022",
+    "name": "Pika",
+    "entityNote": "sd-pika（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "视频生成模型与创作平台",
+    "productType": "多媒体生成平台",
+    "officialUrl": "https://pika.art/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Pika在AI短剧生产中的研究方向为特效镜头、短视频及创意试验。这不是对其实际成片质量的承诺。",
+    "limitations": "平台含多模型及应用，不能把所有能力归给同一Pika模型。",
+    "keywords": [
+      "Pika官网",
+      "Pika短剧制作",
+      "Pika使用教程",
+      "Pika收费规则",
+      "Pika免费额度",
+      "Pika商用授权",
+      "Pika替代工具",
+      "Pika常见问题",
+      "Pika短剧",
+      "Pika视频特效",
+      "AI视频延伸",
+      "AI转场镜头"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-023",
+    "name": "即梦AI 短剧工作室",
+    "entityNote": "sd-jimeng（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "一站式创作与短剧工作室",
+    "productType": "一站式创作平台内的短剧工作室",
+    "officialUrl": "https://jimeng.jianying.com/ai-tool/home",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "即梦AI 短剧工作室在AI短剧生产中的研究方向为剧本、资产、分镜与视频创作流程研究。这不是对其实际成片质量的承诺。",
+    "limitations": "官网列出短剧工作室，不等于所有账户开放或无需人工；与Seedance模型分开登记。",
+    "keywords": [
+      "即梦AI 短剧工作室官网",
+      "即梦AI 短剧工作室短剧制作",
+      "即梦AI 短剧工作室使用教程",
+      "即梦AI 短剧工作室收费规则",
+      "即梦AI 短剧工作室免费额度",
+      "即梦AI 短剧工作室商用授权",
+      "即梦AI 短剧工作室替代工具",
+      "即梦AI 短剧工作室常见问题",
+      "即梦AI短剧",
+      "即梦短剧工作室",
+      "即梦AI漫剧",
+      "即梦分镜制作"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-024",
+    "name": "LTX Studio",
+    "entityNote": "sd-ltx-studio（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "一站式创作与短剧工作室",
+    "productType": "影视创作工作室",
+    "officialUrl": "https://ltx.io/studio",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "LTX Studio在AI短剧生产中的研究方向为影视项目规划、镜头及生成编辑。这不是对其实际成片质量的承诺。",
+    "limitations": "旧域名重定向至ltx.io；具体协作、分镜及导出功能以当前计划为准。",
+    "keywords": [
+      "LTX Studio官网",
+      "LTX Studio短剧制作",
+      "LTX Studio使用教程",
+      "LTX Studio收费规则",
+      "LTX Studio免费额度",
+      "LTX Studio商用授权",
+      "LTX Studio替代工具",
+      "LTX Studio常见问题",
+      "LTX Studio短剧",
+      "AI故事板",
+      "AI影视工作流",
+      "AI分镜软件"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-025",
+    "name": "Higgsfield",
+    "entityNote": "sd-higgsfield（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "一站式创作与短剧工作室",
+    "productType": "AI多媒体创作套件",
+    "officialUrl": "https://higgsfield.ai/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Higgsfield在AI短剧生产中的研究方向为镜头视觉研究、多模型创意生产。这不是对其实际成片质量的承诺。",
+    "limitations": "平台与底层模型分开，不能把平台演示当作模型性能排名。",
+    "keywords": [
+      "Higgsfield官网",
+      "Higgsfield短剧制作",
+      "Higgsfield使用教程",
+      "Higgsfield收费规则",
+      "Higgsfield免费额度",
+      "Higgsfield商用授权",
+      "Higgsfield替代工具",
+      "Higgsfield常见问题",
+      "Higgsfield短剧",
+      "AI运镜工具",
+      "多模型视频平台",
+      "AI电影镜头设计"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-026",
+    "name": "invideo AI",
+    "entityNote": "sd-invideo（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "一站式创作与短剧工作室",
+    "productType": "AI视频创作与编辑平台",
+    "officialUrl": "https://invideo.io/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "invideo AI在AI短剧生产中的研究方向为脚本成片、旁白和宣传短片。这不是对其实际成片质量的承诺。",
+    "limitations": "自动素材组合与逐镜头角色连续叙事不同；素材授权及配额需核查。",
+    "keywords": [
+      "invideo AI官网",
+      "invideo AI短剧制作",
+      "invideo AI使用教程",
+      "invideo AI收费规则",
+      "invideo AI免费额度",
+      "invideo AI商用授权",
+      "invideo AI替代工具",
+      "invideo AI常见问题",
+      "invideo AI短剧",
+      "脚本生成视频",
+      "AI短剧预告片",
+      "AI自动成片"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-027",
+    "name": "Synthesia",
+    "entityNote": "sd-synthesia（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "一站式创作与短剧工作室",
+    "productType": "数字人视频平台",
+    "officialUrl": "https://www.synthesia.io/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Synthesia在AI短剧生产中的研究方向为口播、解说及字幕配音类内容。这不是对其实际成片质量的承诺。",
+    "limitations": "数字人解说不等于多角色电影短剧；头像及声音授权必须明确。",
+    "keywords": [
+      "Synthesia官网",
+      "Synthesia短剧制作",
+      "Synthesia使用教程",
+      "Synthesia收费规则",
+      "Synthesia免费额度",
+      "Synthesia商用授权",
+      "Synthesia替代工具",
+      "Synthesia常见问题",
+      "Synthesia数字人",
+      "AI短剧解说",
+      "AI口播视频",
+      "数字人配音"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-028",
+    "name": "ElevenLabs",
+    "entityNote": "sd-elevenlabs（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "配音、音乐与音频制作",
+    "productType": "语音及音频生成平台",
+    "officialUrl": "https://elevenlabs.io/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "ElevenLabs在AI短剧生产中的研究方向为角色对白、旁白和多语言语音。这不是对其实际成片质量的承诺。",
+    "limitations": "声音克隆必须取得授权，商业权益与计费依计划和用途核对。",
+    "keywords": [
+      "ElevenLabs官网",
+      "ElevenLabs短剧制作",
+      "ElevenLabs使用教程",
+      "ElevenLabs收费规则",
+      "ElevenLabs免费额度",
+      "ElevenLabs商用授权",
+      "ElevenLabs替代工具",
+      "ElevenLabs常见问题",
+      "ElevenLabs短剧配音",
+      "AI角色配音",
+      "AI旁白",
+      "AI多语言配音"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-029",
+    "name": "MiniMax Audio",
+    "entityNote": "sd-minimax-audio（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "配音、音乐与音频制作",
+    "productType": "语音生成服务",
+    "officialUrl": "https://www.minimax.io/",
+    "statusNote": "候选；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "MiniMax Audio在AI短剧生产中的研究方向为中文对白与旁白研究。这不是对其实际成片质量的承诺。",
+    "limitations": "本次未查阅具体音频产品文档；价格、语言和音色能力待核实。",
+    "keywords": [
+      "MiniMax Audio官网",
+      "MiniMax Audio短剧制作",
+      "MiniMax Audio使用教程",
+      "MiniMax Audio收费规则",
+      "MiniMax Audio免费额度",
+      "MiniMax Audio商用授权",
+      "MiniMax Audio替代工具",
+      "MiniMax Audio常见问题",
+      "MiniMax配音",
+      "海螺语音",
+      "中文AI配音",
+      "短剧TTS"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-030",
+    "name": "Suno",
+    "entityNote": "sd-suno（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "配音、音乐与音频制作",
+    "productType": "AI音乐生成平台",
+    "officialUrl": "https://suno.com/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Suno在AI短剧生产中的研究方向为原创配乐草案及主题曲。这不是对其实际成片质量的承诺。",
+    "limitations": "生成日期、套餐、商用许可与音乐版权分别核对，不模仿特定作品。",
+    "keywords": [
+      "Suno官网",
+      "Suno短剧制作",
+      "Suno使用教程",
+      "Suno收费规则",
+      "Suno免费额度",
+      "Suno商用授权",
+      "Suno替代工具",
+      "Suno常见问题",
+      "Suno短剧配乐",
+      "AI背景音乐",
+      "AI主题曲",
+      "短剧音乐授权"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-031",
+    "name": "Udio",
+    "entityNote": "sd-udio（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "配音、音乐与音频制作",
+    "productType": "AI音乐生成平台",
+    "officialUrl": "https://www.udio.com/",
+    "statusNote": "入口；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Udio在AI短剧生产中的研究方向为剧情音乐及氛围素材研究。这不是对其实际成片质量的承诺。",
+    "limitations": "本次入口无可读正文，当前下载、授权和使用条件须核验。",
+    "keywords": [
+      "Udio官网",
+      "Udio短剧制作",
+      "Udio使用教程",
+      "Udio收费规则",
+      "Udio免费额度",
+      "Udio商用授权",
+      "Udio替代工具",
+      "Udio常见问题",
+      "Udio短剧配乐",
+      "AI音乐生成",
+      "AI影视配乐",
+      "音乐商用许可"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-032",
+    "name": "Audacity",
+    "entityNote": "sd-audacity（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "配音、音乐与音频制作",
+    "productType": "开源录音与音频编辑软件",
+    "officialUrl": "https://www.audacityteam.org/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Audacity在AI短剧生产中的研究方向为对白降噪、音量调整与音效剪辑。这不是对其实际成片质量的承诺。",
+    "limitations": "开源软件许可不自动授权输入音乐或声音；降噪可能损伤人声。",
+    "keywords": [
+      "Audacity官网",
+      "Audacity短剧制作",
+      "Audacity使用教程",
+      "Audacity收费规则",
+      "Audacity免费额度",
+      "Audacity商用授权",
+      "Audacity替代工具",
+      "Audacity常见问题",
+      "Audacity短剧配音剪辑",
+      "人声降噪",
+      "音频响度",
+      "短剧音效"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-033",
+    "name": "HeyGen",
+    "entityNote": "sd-heygen（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "配音、音乐与音频制作",
+    "productType": "数字人与视频创作平台",
+    "officialUrl": "https://www.heygen.com/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "HeyGen在AI短剧生产中的研究方向为口播角色、宣传及多语言内容研究。这不是对其实际成片质量的承诺。",
+    "limitations": "不冒用真人肖像或声音；口型、翻译和地区权益须实际测试。",
+    "keywords": [
+      "HeyGen官网",
+      "HeyGen短剧制作",
+      "HeyGen使用教程",
+      "HeyGen收费规则",
+      "HeyGen免费额度",
+      "HeyGen商用授权",
+      "HeyGen替代工具",
+      "HeyGen常见问题",
+      "HeyGen短剧口播",
+      "AI数字人",
+      "AI口型同步",
+      "AI视频翻译"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-034",
+    "name": "Adobe Podcast",
+    "entityNote": "sd-adobe-podcast（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "配音、音乐与音频制作",
+    "productType": "音频处理平台",
+    "officialUrl": "https://podcast.adobe.com/",
+    "statusNote": "候选；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Adobe Podcast在AI短剧生产中的研究方向为对白清理及语音增强研究。这不是对其实际成片质量的承诺。",
+    "limitations": "本次未读取官方功能页；限制、上传隐私及额度待核验。",
+    "keywords": [
+      "Adobe Podcast官网",
+      "Adobe Podcast短剧制作",
+      "Adobe Podcast使用教程",
+      "Adobe Podcast收费规则",
+      "Adobe Podcast免费额度",
+      "Adobe Podcast商用授权",
+      "Adobe Podcast替代工具",
+      "Adobe Podcast常见问题",
+      "Adobe Podcast短剧",
+      "AI人声增强",
+      "对白降噪",
+      "短剧录音修复"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-035",
+    "name": "剪映",
+    "entityNote": "sd-jianying（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剪辑、字幕与画质交付",
+    "productType": "视频生成与剪辑软件",
+    "officialUrl": "https://www.jianying.com/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "剪映在AI短剧生产中的研究方向为时间线剪辑、字幕、片头片尾及交付。这不是对其实际成片质量的承诺。",
+    "limitations": "会员权益、字体和音乐许可需核查；与CapCut地区版本分别记录。",
+    "keywords": [
+      "剪映官网",
+      "剪映短剧制作",
+      "剪映使用教程",
+      "剪映收费规则",
+      "剪映免费额度",
+      "剪映商用授权",
+      "剪映替代工具",
+      "剪映常见问题",
+      "剪映AI短剧",
+      "剪映短剧剪辑",
+      "AI漫剧字幕",
+      "竖屏短剧导出"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-036",
+    "name": "CapCut",
+    "entityNote": "sd-capcut（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剪辑、字幕与画质交付",
+    "productType": "视频剪辑及AI创作平台",
+    "officialUrl": "https://www.capcut.com/",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "CapCut在AI短剧生产中的研究方向为竖屏剪辑、自动字幕与社交视频。这不是对其实际成片质量的承诺。",
+    "limitations": "地区、设备、会员及素材版权不等同于剪映；自动字幕须人工核对。",
+    "keywords": [
+      "CapCut官网",
+      "CapCut短剧制作",
+      "CapCut使用教程",
+      "CapCut收费规则",
+      "CapCut免费额度",
+      "CapCut商用授权",
+      "CapCut替代工具",
+      "CapCut常见问题",
+      "CapCut短剧",
+      "AI自动字幕",
+      "短剧竖屏剪辑",
+      "CapCut视频导出"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-037",
+    "name": "Adobe Premiere",
+    "entityNote": "sd-premiere（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剪辑、字幕与画质交付",
+    "productType": "专业视频剪辑软件",
+    "officialUrl": "https://www.adobe.com/products/premiere.html",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Adobe Premiere在AI短剧生产中的研究方向为多轨剪辑、镜头组织及交付。这不是对其实际成片质量的承诺。",
+    "limitations": "订阅、插件及素材许可分开；具体AI功能以版本及入口为准。",
+    "keywords": [
+      "Adobe Premiere官网",
+      "Adobe Premiere短剧制作",
+      "Adobe Premiere使用教程",
+      "Adobe Premiere收费规则",
+      "Adobe Premiere免费额度",
+      "Adobe Premiere商用授权",
+      "Adobe Premiere替代工具",
+      "Adobe Premiere常见问题",
+      "Premiere短剧剪辑",
+      "专业短剧后期",
+      "多轨视频剪辑",
+      "AI短剧调色"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-038",
+    "name": "DaVinci Resolve",
+    "entityNote": "sd-davinci-resolve（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剪辑、字幕与画质交付",
+    "productType": "专业后期软件",
+    "officialUrl": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "DaVinci Resolve在AI短剧生产中的研究方向为剪辑、调色、合成和音频后期。这不是对其实际成片质量的承诺。",
+    "limitations": "免费版与Studio版、硬件及编解码能力存在差别。",
+    "keywords": [
+      "DaVinci Resolve官网",
+      "DaVinci Resolve短剧制作",
+      "DaVinci Resolve使用教程",
+      "DaVinci Resolve收费规则",
+      "DaVinci Resolve免费额度",
+      "DaVinci Resolve商用授权",
+      "DaVinci Resolve替代工具",
+      "DaVinci Resolve常见问题",
+      "达芬奇短剧调色",
+      "DaVinci Resolve剪辑",
+      "AI视频后期",
+      "短剧音频混音"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-039",
+    "name": "Whisper",
+    "entityNote": "sd-whisper（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剪辑、字幕与画质交付",
+    "productType": "语音识别模型及开源项目",
+    "officialUrl": "https://github.com/openai/whisper",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Whisper在AI短剧生产中的研究方向为对白转录及字幕草稿。这不是对其实际成片质量的承诺。",
+    "limitations": "语音识别非配音工具；模型部署、语言表现和标点需测试。",
+    "keywords": [
+      "Whisper官网",
+      "Whisper短剧制作",
+      "Whisper使用教程",
+      "Whisper收费规则",
+      "Whisper免费额度",
+      "Whisper商用授权",
+      "Whisper替代工具",
+      "Whisper常见问题",
+      "Whisper短剧字幕",
+      "AI语音转文字",
+      "字幕时间轴",
+      "自动转录校对"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "code": "SD-040",
+    "name": "Topaz Video",
+    "entityNote": "sd-topaz-video（如现有AI库已存在同实体，复用其主ID，此ID作垂直档案映射）",
+    "category": "剪辑、字幕与画质交付",
+    "productType": "视频画质增强软件",
+    "officialUrl": "https://www.topazlabs.com/topaz-video",
+    "statusNote": "正文；整理日期：2026-12-11；实际使用测试：未执行；当前具体费用、版本及授权：待核验。",
+    "shortDramaRole": "Topaz Video在AI短剧生产中的研究方向为放大、降噪及画质修复研究。这不是对其实际成片质量的承诺。",
+    "limitations": "增强不能恢复不存在的事实细节；硬件、功能及许可依当前版本。",
+    "keywords": [
+      "Topaz Video官网",
+      "Topaz Video短剧制作",
+      "Topaz Video使用教程",
+      "Topaz Video收费规则",
+      "Topaz Video免费额度",
+      "Topaz Video商用授权",
+      "Topaz Video替代工具",
+      "Topaz Video常见问题",
+      "Topaz Video短剧",
+      "AI视频超分辨率",
+      "AI视频补帧",
+      "短剧画质修复"
+    ],
+    "sourceIds": [
+      "src-short-drama-v10"
+    ],
+    "checkedAt": "2026-12-11"
+  }
+]

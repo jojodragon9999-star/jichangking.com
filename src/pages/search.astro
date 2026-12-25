@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="全站中文搜索｜Pagefind 静态全文检索"
+  description="使用 Pagefind 中文分词静态搜索引擎，毫秒级检索机场king（jichangking.com）34家机场品牌、10篇万字支柱、28款客户端、45款AI工具、免费资源与软件教程。"
+  canonicalPath="/search/"
+  breadcrumbs={[{ name: '全站搜索', href: '/search/' }]}
+  noindexOverride={true}
+  pagefindIgnore={true}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><span>全站中文全文检索</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">PAGEFIND ZH FULL-TEXT SEARCH</span>
+        <h1 style="margin:0 0 8px;font-size:clamp(1.55rem,2.7vw,2.15rem);color:#f8fafc;">
+          全站中文全文搜索
+        </h1>
+        <p style="margin:0;color:var(--silver-body);">
+          支持直接检索品牌名（如「可信云」「极连云」）、技术词（如「IEPL」「VLESS」「Hysteria 2」）、客户端（如「Clash Verge Rev」「Shadowrocket」）或故障关键词。
+        </p>
+      </header>
+
+      <div class="glass-card" style="min-height:300px;">
+        <div id="pagefind-search"></div>
+        <div id="pagefind-fallback" style="display:none;padding:18px;color:var(--silver-muted);font-size:0.9rem;">
+          本地开发预览（astro dev）模式下未加载静态索引；执行 <code>npm run build</code> 后将自动生成完整的 Pagefind 中文全文索引（位于 <code>dist/pagefind/</code>）。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+  <style is:global>
+    :root {
+      --pagefind-ui-scale: 0.95;
+      --pagefind-ui-primary: #38bdf8;
+      --pagefind-ui-text: #f1f5f9;
+      --pagefind-ui-background: #0b172a;
+      --pagefind-ui-border: rgba(148, 163, 184, 0.28);
+      --pagefind-ui-tag: #172a47;
+      --pagefind-ui-border-radius: 12px;
+    }
+    .pagefind-ui__result-link {
+      color: #7dd3fc !important;
+    }
+    .pagefind-ui__result-excerpt {
+      color: #cbd5e1 !important;
+    }
+    .pagefind-ui__result-excerpt mark {
+      background: rgba(56, 189, 248, 0.28);
+      color: #f8fafc;
+      padding: 0 3px;
+      border-radius: 4px;
+    }
+  </style>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', () => {
+      const s = document.createElement('script');
+      s.src = '/pagefind/pagefind-ui.js';
+      s.onload = () => {
+        if (window.PagefindUI) {
+          new window.PagefindUI({
+            element: '#pagefind-search',
+            showSubResults: true,
+            showImages: false,
+            translations: {
+              placeholder: '输入关键词，如：可信云、IEPL、不限时、Clash、ChatGPT...',
+              clear_search: '清除',
+              load_more: '加载更多结果',
+              search_label: '站内搜索',
+              zero_results: '未找到与“[SEARCH_TERM]”匹配的页面，建议缩短关键词重试。',
+              many_results: '共找到 [COUNT] 篇与“[SEARCH_TERM]”相关的页面',
+              one_result: '共找到 1 篇与“[SEARCH_TERM]”相关的页面',
+            },
+          });
+          const q = new URLSearchParams(window.location.search).get('q');
+          if (q) {
+            const input = document.querySelector('#pagefind-search input');
+            if (input) {
+              input.value = q;
+              input.dispatchEvent(new Event('input', { bubbles: true }));
+            }
+          }
+        }
+      };
+      s.onerror = () => {
+        document.getElementById('pagefind-fallback').style.display = 'block';
+      };
+      document.head.appendChild(s);
+    });
+  </script>
+</BaseLayout>

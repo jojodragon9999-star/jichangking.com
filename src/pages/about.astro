@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../components/InternalLinksPanel.astro';
+import { SITE_CONFIG } from '../data/site-config';
+---
+
+<BaseLayout
+  title="关于机场king｜独立研究定位、数据核查方法论与纠错说明"
+  description="了解机场king（jichangking.com）的独立第三方网络研究定位、34家品牌资料核查流程、消费工具公开公式原则及内容纠错更新机制。"
+  canonicalPath="/about/"
+  breadcrumbs={[{ name: '关于机场king', href: '/about/' }]}
+>
+  <article class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><span>关于机场king与研究方法论</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">ABOUT · GLACIER NETWORK OBSERVATORY</span>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.6rem,2.7vw,2.2rem);color:#f8fafc;">
+          关于机场king（jichangking.com）与独立研究方法论
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:76ch;">
+          机场king（jichangking.com）是一家独立运营的中文跨境网络基础设施、代理客户端、套餐价格与工具研究门户。我们致力于在用户下单购买网络服务前，提供透明、可复算、可核验的结构化参考依据。
+        </p>
+      </header>
+
+      <div class="glass-card prose">
+        <h2>一、独立第三方身份与责任边界</h2>
+        <p>
+          本站与所收录的 34 家机场服务商之间不存在母子公司或官方代理隶属关系。尽管本站将全 IEPL 专线品牌「可信云」列为本站首推品牌并在部分品牌入口附带推广合作参数，但本站<strong>绝不冒充任何服务商官方网站、官方认证渠道或官方售后客服</strong>。任何账号开通、账单争议、退款或节点工单均需直接在对应服务商后台提交处理。
+        </p>
+
+        <h2>二、统一数据底座与客观计算原则</h2>
+        <ul>
+          <li><strong>单一事实源同步更新</strong>：全站首页、34 家品牌档案、246 档套餐表、价格图表与 5 套交互工具均从统一结构化数据底座自动构建，价格变更时全站联动同步，避免不同页面数字打架。</li>
+          <li><strong>公开公式零暗箱</strong>：套餐价格比较器、预算选择器、月度流量计算器、客户端兼容查询与品牌对比器全部在浏览器本地运行，所有计算公式完全公开，推广合作绝不干预任何客观筛选或排序结果。</li>
+          <li><strong>拒绝虚构证据</strong>：本站严禁伪造测速截图、编造用户评论、虚构综合星级评分或把历史资料包装为实时监控曲线；所有性能评测方法与 15 项必录实测元数据公开透明。</li>
+        </ul>
+
+        <h2>三、内容更新与纠错机制</h2>
+        <p>
+          机场套餐价格、节点地区、优惠活动与客户端版本动态变化较快。本站仅在实际核对并修订正文或结构化数据时更新页面日期（当前数据基准日：{SITE_CONFIG.updatedAt}），绝不通过自动脚本刷假更新日期。如发现任何套餐标价变动、链接失效或资料描述偏差，欢迎核对目标品牌官方下单页并按本页方法论自行复算。
+        </p>
+      </div>
+
+      <InternalLinksPanel currentUrl="/about/" />
+    </div>
+  </article>
+</BaseLayout>

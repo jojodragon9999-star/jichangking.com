@@ -1,0 +1,24 @@
+---
+import PillarPageView from '../../components/PillarPageView.astro';
+import { aiTools, shortDramaItems } from '../../lib/data';
+---
+
+<PillarPageView
+  pillarId="ai-airport-guide"
+  breadcrumbs={[{ name: 'AI 机场与 AI 工具指南', href: '/ai/' }]}
+>
+  <div slot="before-body" style="margin-bottom:24px;">
+    <div class="grid-2" style="gap:14px;">
+      <a href="/ai/tools/" style="padding:16px;border-radius:14px;background:rgba(8,17,32,0.72);border:1px solid var(--border-glacier);display:block;">
+        <span class="badge badge-cyan" style="margin-bottom:6px;">{aiTools.length} 款实体</span>
+        <strong style="display:block;color:var(--silver-ink);font-size:1rem;">进入 AI 工具全景资料库 →</strong>
+        <span style="font-size:0.84rem;color:var(--silver-muted);">对话、编程、办公、搜索、图像、视频、音频与本地部署 8 大类官方入口与限制。</span>
+      </a>
+      <a href="/ai/short-drama/" style="padding:16px;border-radius:14px;background:rgba(8,17,32,0.72);border:1px solid var(--border-glass);display:block;">
+        <span class="badge badge-cyan" style="margin-bottom:6px;">{shortDramaItems.length} 份垂直档案</span>
+        <strong style="display:block;color:var(--silver-ink);font-size:1rem;">进入 AI 短剧与漫剧制作专题 →</strong>
+        <span style="font-size:0.84rem;color:var(--silver-muted);">9 步制作链、6 大环节工具映射、版权核对与实体去重规范。</span>
+      </a>
+    </div>
+  </div>
+</PillarPageView>

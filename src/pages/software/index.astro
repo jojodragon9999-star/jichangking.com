@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { softwareTasks } from '../../lib/data';
+
+const catMap = new Map<string, { slug: string; name: string; count: number }>();
+for (const t of softwareTasks) {
+  if (!catMap.has(t.categorySlug)) {
+    catMap.set(t.categorySlug, { slug: t.categorySlug, name: t.category, count: 0 });
+  }
+  catMap.get(t.categorySlug)!.count++;
+}
+const categories = Array.from(catMap.values());
+---
+
+<BaseLayout
+  title="软件工具与实用教程大全｜10大领域50项任务实操与验收指南"
+  description="按真实任务组织的软件实用教程库：覆盖Windows、macOS、开源软件、AI工具、开发、办公、浏览器、网络客户端、建站工具与NAS共50项可复核任务。"
+  canonicalPath="/software/"
+  breadcrumbs={[{ name: '软件实用教程', href: '/software/' }]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><span>软件工具与实用教程</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">SOFTWARE TASKS · {softwareTasks.length} GUIDES</span>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.6rem,2.7vw,2.2rem);color:#f8fafc;">
+          软件工具与实用教程任务库（10 大领域 · {softwareTasks.length} 项）
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:76ch;">
+          每项教程均按「直接答案 → 关键操作流程 → 原创无敏感样本验收 → 常见问题解答」结构组织，聚焦真实效率与故障解决，绝不在普通软件教程中强行导购。
+        </p>
+      </header>
+
+      <div class="grid-4" style="margin-bottom:24px;">
+        {categories.map((c) => (
+          <a href={`/software/${c.slug}/`} class="glass-card" style="display:block;padding:18px;">
+            <span class="badge badge-cyan tabular" style="margin-bottom:8px;">{c.count} 项任务</span>
+            <h2 style="margin:0 0 4px;font-size:1rem;color:var(--silver-ink);">{c.name}</h2>
+            <span style="font-size:0.8rem;color:var(--glacier-ice);">进入该领域实操任务 →</span>
+          </a>
+        ))}
+      </div>
+
+      <InternalLinksPanel currentUrl="/software/" />
+    </div>
+  </section>
+</BaseLayout>

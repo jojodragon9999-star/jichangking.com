@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ObservatoryCharts from '../../components/ObservatoryCharts.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { brands, plans } from '../../lib/data';
+---
+
+<BaseLayout
+  title="原创网络性能研究中心｜测试方法论、价格成本与证据完整度报告"
+  description="机场king（jichangking.com）原创网络性能研究中心：公开15项实测元数据规范、34家品牌证据完整度审计、246档套餐成本分布与线路架构统计，绝不伪造测速数据。"
+  canonicalPath="/research/"
+  breadcrumbs={[{ name: '原创网络研究中心', href: '/research/' }]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><span>原创网络性能研究中心</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:28px;">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <span class="badge badge-cyan">GLACIER NETWORK OBSERVATORY · RESEARCH CENTER</span>
+          <span class="badge badge-conditional">实测数据状态：待接入真实多时段样本（0 虚构曲线）</span>
+        </div>
+        <h1 style="margin:0 0 12px;font-size:clamp(1.6rem,2.8vw,2.25rem);color:#f8fafc;">
+          原创网络性能与消费成本研究中心
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:78ch;">
+          本站拒绝用来源不明的“跑分截图”或“全绿流媒体解锁表”制造虚假专业感。在尚未完成授权实测前，研究中心优先公开可核验的研究方法论、34 家品牌与 246 档套餐的结构化成本分布、客户端接入限制与证据缺口台账。
+        </p>
+      </header>
+
+      <!-- 4 Core Research Modules -->
+      <div class="grid-4" style="margin-bottom:28px;">
+        <a href="/research/performance/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:8px;">S+ 万字支柱</span>
+          <h2 style="margin:0 0 6px;font-size:1.05rem;color:var(--silver-ink);">网络性能评估体系</h2>
+          <p style="margin:0;font-size:0.84rem;color:var(--silver-muted);">延迟、抖动、丢包、吞吐量与晚高峰 15 项必录测试元数据。</p>
+        </a>
+        <a href="/research/stability/" class="glass-card" style="display:block;">
+          <span class="badge badge-cyan" style="margin-bottom:8px;">S+ 万字支柱</span>
+          <h2 style="margin:0 0 6px;font-size:1.05rem;color:var(--silver-ink);">稳定机场判断模型</h2>
+          <p style="margin:0;font-size:0.84rem;color:var(--silver-muted);">架构冗余、客户端锁定风险、无退款预警与双机场容灾方案。</p>
+        </a>
+        <a href="/research/traffic-cost/" class="glass-card" style="display:block;">
+          <span class="badge badge-verified" style="margin-bottom:8px;">实数研究</span>
+          <h2 style="margin:0 0 6px;font-size:1.05rem;color:var(--silver-ink);">套餐流量成本研究</h2>
+          <p style="margin:0;font-size:0.84rem;color:var(--silver-muted);">基于 {plans.length} 档真实套餐的月付/年付/一次性每 GB 成本分布。</p>
+        </a>
+        <a href="/research/route-analysis/" class="glass-card" style="display:block;">
+          <span class="badge badge-verified" style="margin-bottom:8px;">架构统计</span>
+          <h2 style="margin:0 0 6px;font-size:1.05rem;color:var(--silver-ink);">线路与客户端架构</h2>
+          <p style="margin:0;font-size:0.84rem;color:var(--silver-muted);">{brands.length} 家品牌 IEPL/IPLC/BGP 声明与专属客户端占比分析。</p>
+        </a>
+      </div>
+
+      <!-- Real Data Visualizations -->
+      <div class="grid-2" style="margin-bottom:24px;">
+        <ObservatoryCharts chart="evidence-coverage" />
+        <ObservatoryCharts chart="client-mode" />
+      </div>
+
+      <div style="margin-bottom:24px;">
+        <ObservatoryCharts chart="pricing-bar" />
+      </div>
+
+      <!-- Evidence Policy & 15-Field Measurement Protocol -->
+      <section id="evidence-policy" class="glass-card" style="margin-bottom:24px;">
+        <h2 style="margin:0 0 12px;font-size:1.22rem;color:var(--silver-ink);">本站实测准入协议与 15 项必录元数据规范</h2>
+        <p style="margin:0 0 14px;color:var(--silver-body);font-size:0.94rem;">
+          任何性能数据只有完整披露以下 15 项采集条件并保留脱敏原始证据后，方可在机场king研究中心的「实测报告」栏位上线；缺项或单次截图一律仅作历史参考：
+        </p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>元数据维度</th>
+                <th>必录字段</th>
+                <th>反造假与可比性要求</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="font-weight:600;color:var(--silver-ink);">时间与时段</td>
+                <td>测试日期、起止时间、时区（UTC+8）、是否晚高峰（20:00–23:30）</td>
+                <td>非晚高峰历史结果严禁改标晚高峰；单次采样不代表长期稳定</td>
+              </tr>
+              <tr>
+                <td style="font-weight:600;color:var(--silver-ink);">接入网络环境</td>
+                <td>接入城市、本地宽带运营商（电信/联通/移动）、有线/Wi-Fi、设备与系统</td>
+                <td>跨运营商与无线损耗差异巨大，不同环境不可直接横向排名</td>
+              </tr>
+              <tr>
+                <td style="font-weight:600;color:var(--silver-ink);">软件与协议栈</td>
+                <td>客户端名称与版本、内核（Mihomo/Xray/sing-box）、传输协议、系统代理/TUN</td>
+                <td>记录加密开销与传输方式，确保故障与速度差异可复现</td>
+              </tr>
+              <tr>
+                <td style="font-weight:600;color:var(--silver-ink);">测试目标与样本</td>
+                <td>品牌、具体套餐档位、节点标识、目标服务器、样本量、测量工具与原始证据 ID</td>
+                <td>延迟明确 HTTP RTT 与 ICMP RTT；速率统一换算 1 MB/s = 8 Mbps</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <InternalLinksPanel currentUrl="/research/" />
+    </div>
+  </section>
+</BaseLayout>

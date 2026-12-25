@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../components/InternalLinksPanel.astro';
+import { SITE_CONFIG } from '../data/site-config';
+---
+
+<BaseLayout
+  title="隐私政策、商业推广披露与免责声明｜机场king"
+  description="查阅机场king（jichangking.com）的纯静态站隐私保护原则、本地决策工具零上传说明、商业推广链接披露规范与免责声明。"
+  canonicalPath="/privacy/"
+  breadcrumbs={[{ name: '隐私与披露声明', href: '/privacy/' }]}
+>
+  <article class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><span>隐私政策与商业披露声明</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">PRIVACY & AFFILIATE DISCLOSURE</span>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.6rem,2.7vw,2.2rem);color:#f8fafc;">
+          隐私政策、商业推广披露与免责声明
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:76ch;">
+          本页说明机场king（jichangking.com）在数据收集、本地消费工具运行、站内搜索以及第三方商业推广链接方面的透明准则。
+        </p>
+      </header>
+
+      <div class="glass-card prose">
+        <h2>一、纯静态架构与本地工具零数据上传</h2>
+        <p>
+          机场king 采用纯静态 HTML 站点架构部署，不设用户注册登录系统，不收集个人账号密码、个人订阅链接、支付凭据或真实网络日志。本站提供的 5 套消费决策工具（套餐价格比较器、预算选择器、月度流量计算器、客户端兼容查询与品牌对比器）以及 Pagefind 中文全文检索均在您的浏览器本地执行，您输入的预算、流量与检索关键词不会上传至本站服务器。
+        </p>
+
+        <h2>二、商业推广链接透明披露</h2>
+        <p>
+          本站部分指向机场服务商的注册链接带有联盟推广追踪参数，并统一配置 <code>target="_blank"</code> 与 <code>rel="nofollow sponsored noopener noreferrer"</code> 属性。若您通过此类链接在第三方平台完成注册或消费，本站可能获得一定比例的推广分成，用于维持域名与服务器运维，但这不会增加您的实际支付金额，也不会改变本站客观计算工具的数学结果。
+        </p>
+
+        <h2>三、外链与信息时效免责声明</h2>
+        <p>
+          本站收录的品牌套餐、优惠码、客户端官方仓库、AI 工具与免费资源均以核查基准日（{SITE_CONFIG.updatedAt}）的公开资料为准。第三方服务商随时可能调整定价、流量周期、节点政策、地区资格或服务条款，请务必在付款或下载安装前于官方渠道核验最新规则，并严格遵守所在地法律法规及目标平台使用条款。
+        </p>
+      </div>
+
+      <InternalLinksPanel currentUrl="/privacy/" />
+    </div>
+  </article>
+</BaseLayout>

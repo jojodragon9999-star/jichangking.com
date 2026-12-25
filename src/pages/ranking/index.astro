@@ -1,0 +1,82 @@
+---
+import PillarPageView from '../../components/PillarPageView.astro';
+import { getCommercialOrderedBrands, getObjectiveMonthlyLeaderboard, getObjectiveYearlyLeaderboard } from '../../lib/data';
+
+const commercialTop5 = getCommercialOrderedBrands().slice(0, 5);
+const objectiveMonthly = getObjectiveMonthlyLeaderboard().slice(0, 12);
+const objectiveYearly = getObjectiveYearlyLeaderboard().slice(0, 10);
+---
+
+<PillarPageView
+  pillarId="ranking-compare"
+  breadcrumbs={[{ name: '机场排行榜与比较', href: '/ranking/' }]}
+>
+  <div slot="before-body" style="margin-bottom:26px;">
+    <div style="display:grid;gap:18px;">
+      <div style="padding:18px;border-radius:14px;background:rgba(8,17,32,0.72);border:1px solid var(--border-glacier);">
+        <div style="font-size:0.86rem;font-weight:700;color:var(--status-conditional);margin-bottom:10px;">
+          轨道 A｜本站首推（可信云）与重点推荐品牌速览
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>推荐定位</th>
+                <th>品牌</th>
+                <th>线路资料</th>
+                <th>月付起步</th>
+                <th>年付小包</th>
+                <th>档案入口</th>
+              </tr>
+            </thead>
+            <tbody>
+              {commercialTop5.map((b) => (
+                <tr class="tabular">
+                  <td>{b.isPrimaryFeatured ? '本站首推' : '重点推荐'}</td>
+                  <td style="font-weight:700;color:var(--silver-ink);">{b.brandName}</td>
+                  <td>{b.routeType}</td>
+                  <td>{b.lowestMonthlyPrice ? `¥${b.lowestMonthlyPrice}/月` : '见详情'}</td>
+                  <td>{b.lowestYearlyPrice ? `¥${b.lowestYearlyPrice}/年` : '无/待核'}</td>
+                  <td><a href={b.canonicalUrl}>查看档案 →</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div style="padding:18px;border-radius:14px;background:rgba(8,17,32,0.72);border:1px solid var(--border-glass);">
+        <div style="font-size:0.86rem;font-weight:700;color:var(--glacier-cyan);margin-bottom:10px;">
+          轨道 B｜客观字段排序：月付档位每 GB 名义单价最低 Top 12（自动排除待复核价格）
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>品牌</th>
+                <th>套餐名称</th>
+                <th>月付价</th>
+                <th>月流量</th>
+                <th>名义每 GB</th>
+              </tr>
+            </thead>
+            <tbody>
+              {objectiveMonthly.map((p) => (
+                <tr class="tabular">
+                  <td style="font-weight:600;color:var(--silver-ink);">{p.brandName}</td>
+                  <td>{p.name}</td>
+                  <td>¥{p.price}</td>
+                  <td>{p.trafficGB} GB</td>
+                  <td style="color:var(--status-verified);font-weight:700;">¥{p.nominalPerGB?.toFixed(3)}/GB</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div style="margin-top:10px;font-size:0.8rem;color:var(--silver-muted);">
+          同步收录 {objectiveYearly.length}+ 档已确认年付小包（最低年付 ¥{objectiveYearly[0]?.price}/年），点击 <a href="/tools/brand-compare/">品牌比较器</a> 可自定义任意 4 家品牌横向对照。
+        </div>
+      </div>
+    </div>
+  </div>
+</PillarPageView>

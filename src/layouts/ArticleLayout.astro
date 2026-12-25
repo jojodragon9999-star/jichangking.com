@@ -1,0 +1,198 @@
+---
+import BaseLayout, { type BreadcrumbItem } from './BaseLayout.astro';
+import InternalLinksPanel from '../components/InternalLinksPanel.astro';
+import { SITE_CONFIG } from '../data/site-config';
+
+export interface Heading {
+  depth: number;
+  slug: string;
+  text: string;
+}
+
+export interface FAQItem {
+  q: string;
+  a: string;
+}
+
+export interface Props {
+  title: string;
+  h1: string;
+  description: string;
+  canonicalPath: string;
+  tier?: 'S+' | 'S' | 'A' | 'B' | 'C';
+  categoryLabel: string;
+  answerFirst: string;
+  evidenceNote?: string;
+  updatedAt?: string;
+  headings?: Heading[];
+  faqs?: FAQItem[];
+  breadcrumbs: BreadcrumbItem[];
+  wordCount?: number;
+}
+
+const {
+  title,
+  h1,
+  description,
+  canonicalPath,
+  tier = 'S+',
+  categoryLabel,
+  answerFirst,
+  evidenceNote = '数据依据本轮原始品牌资料与官方公开文档核查整理；尚未执行独立节点测速，不冒充实测结论。',
+  updatedAt = SITE_CONFIG.updatedAt,
+  headings = [],
+  faqs = [],
+  breadcrumbs,
+  wordCount,
+} = Astro.props;
+
+const articleSchema: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: h1,
+  description,
+  inLanguage: 'zh-CN',
+  datePublished: '2026-12-25',
+  dateModified: updatedAt,
+  author: {
+    '@type': 'Organization',
+    name: `${SITE_CONFIG.brandName}研究编辑部`,
+    url: SITE_CONFIG.siteUrl,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE_CONFIG.brandName,
+    url: SITE_CONFIG.siteUrl,
+  },
+  mainEntityOfPage: `${SITE_CONFIG.siteUrl}${canonicalPath}`,
+};
+
+const faqSchema =
+  faqs.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.a,
+          },
+        })),
+      }
+    : null;
+
+const schemas = faqSchema ? [articleSchema, faqSchema] : [articleSchema];
+const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={canonicalPath}
+  ogType="article"
+  breadcrumbs={breadcrumbs}
+  jsonLd={schemas}
+>
+  <article class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a>
+        {breadcrumbs.map((b, i) => (
+          <>
+            <span aria-hidden="true">/</span>
+            {i === breadcrumbs.length - 1 ? <span>{b.name}</span> : <a href={b.href}>{b.name}</a>}
+          </>
+        ))}
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:28px;">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
+          <span class="badge badge-cyan">{categoryLabel}</span>
+          <span class="badge badge-verified">内容等级：{tier}</span>
+          <span class="badge badge-untested">资料口径：原始资料核查 · 实测状态标注</span>
+          {wordCount && <span class="badge badge-cyan tabular">有效中文约 {wordCount.toLocaleString()} 字</span>}
+          <span class="badge badge-untested tabular">更新日期：{updatedAt}</span>
+        </div>
+        <h1 style="margin:0 0 14px;font-size:clamp(1.6rem,2.9vw,2.35rem);line-height:1.26;color:#f8fafc;">
+          {h1}
+        </h1>
+        <div
+          style="padding:16px 18px;border-radius:14px;background:rgba(8,17,32,0.68);border:1px solid rgba(56,189,248,0.28);"
+        >
+          <div style="font-size:0.78rem;font-weight:700;color:var(--glacier-cyan);letter-spacing:0.06em;margin-bottom:6px;">
+            ANSWER-FIRST 核心结论速览
+          </div>
+          <p style="margin:0;color:var(--silver-ink);font-size:0.96rem;line-height:1.75;">
+            {answerFirst}
+          </p>
+        </div>
+        <p style="margin:14px 0 0;font-size:0.82rem;color:var(--silver-muted);">
+          <strong>证据与边界说明：</strong>{evidenceNote}
+        </p>
+      </header>
+
+      <div class="article-layout">
+        <div>
+          <div class="glass-card prose">
+            <slot />
+          </div>
+
+          {faqs.length > 0 && (
+            <section style="margin-top:28px;">
+              <h2 class="section-title" style="margin-bottom:16px;font-size:1.38rem;">常见问题与核验解答（FAQ）</h2>
+              <div class="faq-list">
+                {faqs.map((item) => (
+                  <details class="faq-item">
+                    <summary>{item.q}</summary>
+                    <div class="faq-answer">{item.a}</div>
+                  </details>
+                ))}
+              </div>
+            </section>
+          )}
+
+          <InternalLinksPanel currentUrl={canonicalPath} />
+
+          <div class="disclosure-box" style="margin-top:24px;">
+            <strong>商业与独立性披露：</strong>
+            {SITE_CONFIG.disclaimerShort} 本文引用的所有品牌套餐与优惠码均注明资料来源与核查日期，未核验的价格与优惠不视为实时有效保证。
+          </div>
+        </div>
+
+        <aside class="article-sidebar">
+          {tocHeadings.length > 0 && (
+            <div class="glass-card" style="padding:18px;">
+              <div style="font-size:0.84rem;font-weight:700;color:var(--glacier-ice);letter-spacing:0.04em;">
+                本文研究目录
+              </div>
+              <ul class="toc-list">
+                {tocHeadings.map((h) => (
+                  <li class={h.depth === 3 ? 'toc-depth-3' : ''}>
+                    <a href={`#${h.slug}`}>{h.text}</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          <div class="glass-card" style="padding:18px;">
+            <div style="font-size:0.82rem;font-weight:700;color:var(--glacier-cyan);margin-bottom:8px;">
+              核心消费决策工具
+            </div>
+            <p style="font-size:0.84rem;color:var(--silver-muted);margin:0 0 12px;">
+              使用透明公开公式核算每 GB 名义成本、筛选预算套餐与核对客户端兼容。
+            </p>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <a href="/tools/price-calculator/" class="btn btn-secondary btn-sm">套餐价格比较器</a>
+              <a href="/tools/budget-selector/" class="btn btn-ghost btn-sm">预算与套餐选择器</a>
+              <a href="/tools/brand-compare/" class="btn btn-ghost btn-sm">34家品牌横向对比</a>
+              <a href="/reviews/kexinyun/" class="btn btn-primary btn-sm">阅读可信云万字深评</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

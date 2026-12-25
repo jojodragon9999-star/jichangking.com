@@ -1,0 +1,16 @@
+---
+import PillarPageView from '../../components/PillarPageView.astro';
+import ObservatoryCharts from '../../components/ObservatoryCharts.astro';
+---
+
+<PillarPageView
+  pillarId="research-performance"
+  breadcrumbs={[
+    { name: '原创研究中心', href: '/research/' },
+    { name: '网络性能评估体系', href: '/research/performance/' },
+  ]}
+>
+  <div slot="before-body" style="margin-bottom:24px;">
+    <ObservatoryCharts chart="evidence-coverage" title="当前 34 家品牌实测证据缺口与公开字段覆盖审计" />
+  </div>
+</PillarPageView>

@@ -1,0 +1,158 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+
+export function getStaticPaths() {
+  const TOPICS = [
+    {
+      slug: 'clash',
+      title: 'Clash Verge Rev 与 Mihomo 配置教程：安装核验、订阅导入与 TUN 模式详解',
+      desc: '详细讲解 Windows/macOS/Linux 下 Clash Verge Rev 的官方获取、Clash YAML 订阅导入、系统代理与 TUN 虚拟网卡区别以及排障步骤。',
+      answerFirst: 'Clash Verge Rev 是基于 Mihomo（原 Clash.Meta）内核的跨平台开源图形客户端。正确使用它必须先确认你的机场套餐提供 Clash YAML 通用订阅链接，并理解「系统代理」与「TUN 模式」的适用边界。',
+      sections: [
+        {
+          h2: '一、安装前核验：别把旧 Clash for Windows 当作 Clash Verge Rev',
+          body: '下载前务必核对官方 GitHub 仓库地址（github.com/clash-verge-rev/clash-verge-rev），根据本机架构选择 x64、arm64 或 Universal 安装包。避免通过第三方百度网盘或来历不明的「汉化修改版」下载，防止配置与流量被劫持。',
+        },
+        {
+          h2: '二、导入 Clash YAML 订阅与更新策略',
+          body: '在「订阅（Profiles）」界面粘贴机场后台提供的 Clash 专用订阅链接并点击导入。若所选品牌主打专属客户端（下载登录即用），请直接安装其官方客户端或向后台确认第三方客户端配置方式，切勿使用第三方不明转换网站泄露私人订阅地址。',
+        },
+        {
+          h2: '三、系统代理（System Proxy）与 TUN 虚拟网卡模式的区别',
+          body: '系统代理仅向操作系统声明 HTTP/SOCKS5 代理地址，浏览器与常规应用会遵循它，但命令行工具（Git/npm/curl）、部分桌面软件与游戏默认忽略系统代理。TUN 模式通过创建虚拟网卡在网络层接管流量，覆盖面更广但需要管理员服务权限，且开启时应避免与其他 VPN 软件同时启用引发路由冲突。',
+        },
+        {
+          h2: '四、常见连接异常与日志留证',
+          body: '若导入订阅报错，先检查本地系统时间误差、TLS 证书与订阅是否过期；若节点延迟正常但网页打不开，进入「连接（Connections）」和「日志（Logs）」查看是否触发了 DNS 解析失败或规则误匹配，切勿盲目在社区贴出包含真实密码与订阅 URL 的完整日志。',
+        },
+      ],
+    },
+    {
+      slug: 'shadowrocket',
+      title: 'Shadowrocket（小火箭）使用与核验指南：官方下载边界、订阅导入与分流',
+      desc: '梳理 iOS/iPadOS 平台 Shadowrocket 的官方 App Store 核验要点、订阅导入步骤、全局与配置分流区别及隐私安全注意事项。',
+      answerFirst: 'Shadowrocket 是一款面向 iOS/iPadOS 的第三方付费网络代理客户端软件（不包含任何节点流量）。下载前必须核对官方 App Store 开发者条目，严禁使用来历不明的共享 Apple ID 或非官方签名包。',
+      sections: [
+        {
+          h2: '一、官方渠道与服务边界核验',
+          body: '购买 Shadowrocket 仅获得客户端软件本身的使用权，不包含任何机场服务；同样，购买机场套餐也不必然赠送 Shadowrocket 授权。安装前核实应用商店开发者名称、支持最低 iOS 版本与地区上架规则，绝不在设备主 iCloud 登录陌生共享账号以防设备被锁定。',
+        },
+        {
+          h2: '二、订阅导入与自动更新设置',
+          body: '点击右上角「+」，类型选择「Subscribe」，粘贴机场提供的通用订阅 URL 并勾选「自动后台更新」。导入后先进行连通性测试，留意订阅返回的剩余流量与到期时间提示。',
+        },
+        {
+          h2: '三、全局路由模式的四项选择',
+          body: '在首页「全局路由」中：配置（Config）按分流规则自动区分国内外流量，适合日常使用；代理（Proxy）强制所有流量经节点转发；直连（Direct）暂停代理；场景（Scene）可按 Wi-Fi/蜂窝网络自动切换。日常推荐保持「配置」模式以节省节点流量并降低国内应用延迟。',
+        },
+      ],
+    },
+    {
+      slug: 'v2rayn',
+      title: 'v2rayN 配置教程：多核心选择（Xray / sing-box）、压缩包辨别与节点管理',
+      desc: '针对 Windows/macOS/Linux 用户讲解 v2rayN 官方发布页文件区分、Xray 与 sing-box 内核切换及常见端口占用排障。',
+      answerFirst: 'v2rayN 是支持多代理内核（Xray-core、sing-box、Mihomo 等）的开源图形界面。Windows 新手最容易在 Release 页面下错不含核心的精简包，或因核心版本不匹配导致 VLESS-Reality/Hysteria 2 节点无法连通。',
+      sections: [
+        {
+          h2: '一、如何区分 GitHub Release 的多个安装包',
+          body: '官方仓库（github.com/2dust/v2rayN）常提供 WithCore（已内置常用核心）与基础包、Desktop（含运行时）与自包含版本。Windows 常规用户建议先核对 x64/arm64 架构，再优先选择对应架构且附带常用核心的正式发行资产，避免首次启动提示缺少核心二进制文件。',
+        },
+        {
+          h2: '二、为什么同一节点换核心后无法连接？',
+          body: '不同核心（Xray 与 sing-box）对特定传输参数、Reality 指纹或 Hysteria 2/TUIC 的支持边界存在差异。若订阅同时包含多种协议节点，需在 v2rayN 设置中为对应协议绑定兼容内核并保持核心版本同步更新。',
+        },
+        {
+          h2: '三、系统代理与退出清理',
+          body: '退出 v2rayN 时应确保底部「系统代理」已切回「清除系统代理」，否则强制结束进程可能导致浏览器残留本地代理端口设置，引发国内网页全部无法打开。',
+        },
+      ],
+    },
+    {
+      slug: 'subscription',
+      title: '机场订阅格式与安全管理指南：Clash YAML、sing-box JSON 与 URI 区别',
+      desc: '彻底讲清主流代理订阅格式的技术区别、转换风险、机场专属客户端为什么不给订阅，以及订阅地址隐私防泄露规范。',
+      answerFirst: '订阅链接本质上是一个带用户认证令牌的远程配置文件地址。Clash YAML 侧重规则集与策略组，sing-box JSON 面向现代统一内核，Base64 URI 仅传递节点列表。切记订阅链接等同于你的流量密码，绝不可公开截图或发送给陌生人。',
+      sections: [
+        {
+          h2: '一、三种主流订阅格式的核心差异',
+          body: 'Clash YAML（适配 Clash Verge Rev、Mihomo、Stash、OpenClash）不仅含节点参数，还内置分流规则与策略组；sing-box JSON（适配 sing-box、Hiddify、Karing、HomeProxy）结构严谨且支持最新协议栈；Base64 节点列表（适配 v2rayN、v2rayNG、Shadowrocket）仅下发节点 URI，分流规则需在客户端内单独配置。',
+        },
+        {
+          h2: '二、专属客户端与第三方通用客户端的选择权衡',
+          body: '从本站审计的 34 家机场资料来看，不少品牌主打专属客户端，下载登录后即可直接切换节点，大幅降低新手配置门槛并减少订阅泄露风险；而偏好自定义分流规则或软路由的用户，则在选购前优先核实目标品牌是否支持 Clash、Shadowrocket 等第三方客户端。',
+        },
+        {
+          h2: '三、订阅链接防泄露安全守则',
+          body: '禁止将包含个人 token 的订阅 URL 粘贴到不明在线订阅转换网站；在社区求助或提交排障日志前，务必先脱敏替换域名与密钥；若怀疑订阅泄露导致流量异常消耗，立即前往机场后台重置订阅地址。',
+        },
+      ],
+    },
+    {
+      slug: 'troubleshooting',
+      title: '代理连接故障诊断手册：节点超时、订阅失败、DNS 与系统代理排查 6 步法',
+      desc: '按从本地到远端的科学分层排查思路，逐项定位订阅拉取失败、节点全红超时、能连节点但打不开网页与系统代理残留故障。',
+      answerFirst: '遇到「连不上网」时切忌盲目重装系统或立刻换买新机场。90% 的非服务端故障集中在 6 个可快速验证的本地环节：本地网络基线、系统时钟同步、订阅有效性、代理端口/系统代理残留、DNS 分流与晚高峰节点拥塞。',
+      sections: [
+        {
+          h2: '步骤 1–2：验证本地裸网与系统时钟误差',
+          body: '先关闭代理确认本地宽带能正常访问国内常规站点。其次核对本机日期与时间是否开启网络自动校准——VMess 等协议与 TLS 证书校验对时间高度敏感，超过 60–90 秒误差即可导致全部节点握手失败。',
+        },
+        {
+          h2: '步骤 3–4：核查订阅状态与系统代理/TUN 冲突',
+          body: '登录机场用户面板确认套餐未过期、月流量未耗尽且订阅地址未被重置。检查电脑是否同时运行了两个代理客户端、浏览器代理插件（如 SwitchyOmega）或企业 VPN，一次仅保留一个流量接管入口。',
+        },
+        {
+          h2: '步骤 5–6：区分 DNS 解析故障与晚高峰节点拥塞',
+          body: '如果浏览器报错 ERR_NAME_NOT_RESOLVED，通常是 DNS 配置异常或 TUN Fake-IP 冲突；如果报错连接超时且仅发生在每晚 20:00–23:30，尝试切换同品牌不同地区/入口节点并用 Cloudflare Speed Test 记录延迟和丢包，必要时附带脱敏日志联系服务商工单。',
+        },
+      ],
+    },
+  ];
+  return TOPICS.map((t) => ({ params: { topic: t.slug }, props: { topic: t } }));
+}
+
+const { topic } = Astro.props;
+---
+
+<BaseLayout
+  title={topic.title}
+  description={topic.desc}
+  canonicalPath={`/tutorials/${topic.slug}/`}
+  ogType="article"
+  breadcrumbs={[
+    { name: '教程中心', href: '/tutorials/' },
+    { name: topic.title.split('：')[0], href: `/tutorials/${topic.slug}/` },
+  ]}
+>
+  <article class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><a href="/tutorials/">教程中心</a><span>/</span><span>{topic.slug}</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <span class="badge badge-cyan" style="margin-bottom:10px;">PRACTICAL TUTORIAL</span>
+        <h1 style="margin:0 0 12px;font-size:clamp(1.5rem,2.7vw,2.15rem);color:#f8fafc;">{topic.title}</h1>
+        <div style="padding:14px 16px;border-radius:12px;background:rgba(8,17,32,0.68);border:1px solid rgba(56,189,248,0.28);color:var(--silver-ink);font-size:0.95rem;">
+          <strong>核心解答：</strong>{topic.answerFirst}
+        </div>
+      </header>
+
+      <div class="glass-card prose">
+        {topic.sections.map((s) => (
+          <>
+            <h2>{s.h2}</h2>
+            <p>{s.body}</p>
+          </>
+        ))}
+        <h2>下一步联动检查</h2>
+        <p>
+          完成软件端核对后，建议前往 <a href="/tools/client-compatibility/">客户端兼容查询工具</a> 确认协议与订阅格式匹配，或在 <a href="/brands/">34家品牌数据库</a> 核查目标机场是否支持通用第三方订阅。
+        </p>
+      </div>
+
+      <InternalLinksPanel currentUrl={`/tutorials/${topic.slug}/`} />
+    </div>
+  </article>
+</BaseLayout>

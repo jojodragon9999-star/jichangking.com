@@ -1,0 +1,322 @@
+---
+import '../styles/glacier.css';
+import { SITE_CONFIG, MAIN_NAV } from '../data/site-config';
+
+export interface BreadcrumbItem {
+  name: string;
+  href: string;
+}
+
+export interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  ogType?: 'website' | 'article';
+  breadcrumbs?: BreadcrumbItem[];
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  noindexOverride?: boolean;
+  pagefindIgnore?: boolean;
+}
+
+const {
+  title,
+  description,
+  canonicalPath = Astro.url.pathname,
+  ogType = 'website',
+  breadcrumbs = [],
+  jsonLd,
+  noindexOverride = false,
+  pagefindIgnore = false,
+} = Astro.props;
+
+const normalizedPath = canonicalPath.endsWith('/') || canonicalPath.endsWith('.html')
+  ? canonicalPath
+  : `${canonicalPath}/`;
+const canonicalUrl = `${SITE_CONFIG.siteUrl}${normalizedPath === '//' ? '/' : normalizedPath}`;
+const isIndexable = SITE_CONFIG.indexable && !noindexOverride;
+const robotsContent = isIndexable ? 'index, follow, max-image-preview:large' : 'noindex, nofollow';
+
+const fullTitle = title.includes(SITE_CONFIG.brandName)
+  ? title
+  : `${title}｜${SITE_CONFIG.brandName} ${SITE_CONFIG.domain}`;
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: `${SITE_CONFIG.brandName}｜${SITE_CONFIG.brandTagline}`,
+  alternateName: SITE_CONFIG.domain,
+  url: SITE_CONFIG.siteUrl,
+  inLanguage: 'zh-CN',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: `${SITE_CONFIG.siteUrl}/search/?q={search_term_string}`,
+    'query-input': 'required name=search_term_string',
+  },
+};
+
+const breadcrumbSchema =
+  breadcrumbs.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.siteUrl}/` },
+          ...breadcrumbs.map((b, idx) => ({
+            '@type': 'ListItem',
+            position: idx + 2,
+            name: b.name,
+            item: `${SITE_CONFIG.siteUrl}${b.href}`,
+          })),
+        ],
+      }
+    : null;
+
+const extraSchemas = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
+const allSchemas = [websiteSchema, ...(breadcrumbSchema ? [breadcrumbSchema] : []), ...extraSchemas];
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robotsContent} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:site_name" content={`${SITE_CONFIG.brandName} (${SITE_CONFIG.domain})`} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:image" content={`${SITE_CONFIG.siteUrl}/images/og-jichangking.jpg`} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="机场king（jichangking.com）Glacier Network Observatory 独立网络研究门户" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`${SITE_CONFIG.siteUrl}/images/og-jichangking.jpg`} />
+
+    {allSchemas.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
+  </head>
+  <body>
+    {!SITE_CONFIG.indexable && (
+      <div class="governance-ribbon" role="status">
+        <div class="container governance-ribbon-inner">
+          <span>
+            <strong>预发布审计模式（indexable: false）</strong> · 当前输出 <code>noindex, nofollow</code> 防误收录；人工审核通过后设置 <code>PUBLIC_INDEXABLE=true</code> 构建即可公开索引。
+          </span>
+          <a href="/research/#evidence-policy" style="color:#7dd3fc;">查看核验与发布门槛 →</a>
+        </div>
+      </div>
+    )}
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand-mark" aria-label="机场king首页">
+          <span class="brand-mark-icon" aria-hidden="true" style="width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#0d2749 0%,#08172d 100%);border:1px solid rgba(125,211,252,0.42);box-shadow:0 6px 20px -6px rgba(56,189,248,0.45),inset 0 1px 0 rgba(224,242,254,0.22);">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
+              <defs>
+                <linearGradient id="jkCrownGrad" x1="6" y1="8" x2="34" y2="32" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#e0f2fe" />
+                  <stop offset="48%" stop-color="#38bdf8" />
+                  <stop offset="100%" stop-color="#0284c7" />
+                </linearGradient>
+                <linearGradient id="jkArcGrad" x1="8" y1="30" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+                  <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.95" />
+                  <stop offset="100%" stop-color="#34d399" stop-opacity="0.65" />
+                </linearGradient>
+              </defs>
+              <!-- Glacier Crown + K Node Emblem -->
+              <path
+                d="M7.5 24.5L10.5 13.5L16.5 18.5L20 9.5L23.5 18.5L29.5 13.5L32.5 24.5H7.5Z"
+                fill="url(#jkCrownGrad)"
+                fill-opacity="0.24"
+                stroke="url(#jkCrownGrad)"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+              <!-- Apex & Side Network Nodes -->
+              <circle cx="20" cy="9.5" r="2.3" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1" />
+              <circle cx="10.5" cy="13.5" r="1.7" fill="#7dd3fc" />
+              <circle cx="29.5" cy="13.5" r="1.7" fill="#7dd3fc" />
+              <!-- Core Crown Node & Streamline Flight Arc -->
+              <circle cx="20" cy="20.5" r="1.8" fill="#38bdf8" />
+              <path d="M9 28.5C15.5 32 24.5 32 31 28.5" stroke="url(#jkArcGrad)" stroke-width="1.9" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-mark-text">
+            <span class="brand-mark-title" style="font-size:1.1rem;letter-spacing:0.01em;">机场<span style="color:var(--glacier-cyan);">king</span></span>
+            <span class="brand-mark-sub">GLACIER OBSERVATORY · jichangking.com</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="主导航">
+          {MAIN_NAV.map((item) => (
+            <div class="nav-group">
+              <a
+                href={item.href}
+                class:list={[
+                  'nav-link',
+                  normalizedPath === item.href ||
+                    (item.href !== '/' && normalizedPath.startsWith(item.href))
+                    ? 'active'
+                    : '',
+                ]}
+              >
+                {item.label}
+                {item.children && (
+                  <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" />
+                  </svg>
+                )}
+              </a>
+              {item.children && (
+                <div class="nav-dropdown">
+                  {item.children.map((sub) => (
+                    <a href={sub.href}>
+                      <span class="nav-dropdown-title">{sub.label}</span>
+                      {sub.desc && <span class="nav-dropdown-desc">{sub.desc}</span>}
+                    </a>
+                  ))}
+                </div>
+              )}
+            </div>
+          ))}
+        </nav>
+
+        <div class="header-actions">
+          <a href="/search/" class="btn-search" aria-label="站内中文全文搜索">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <span>全文搜索</span>
+          </a>
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            id="mobileMenuBtn"
+            aria-label="展开移动菜单"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileDrawer" class="mobile-drawer" aria-label="移动端导航">
+        {MAIN_NAV.map((item) => (
+          <div class="mobile-nav-section">
+            <a href={item.href} class="mobile-nav-parent">{item.label}</a>
+            {item.children && (
+              <div class="mobile-nav-children">
+                {item.children.map((sub) => (
+                  <a href={sub.href}>{sub.label}</a>
+                ))}
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    </header>
+
+    <main data-pagefind-body={pagefindIgnore ? undefined : ''}>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="brand-mark" style="margin-bottom:12px;">
+              <span class="brand-mark-title" style="font-size:1.1rem;">机场<span style="color:var(--glacier-cyan);">king</span> · jichangking.com</span>
+            </div>
+            <p style="font-size:0.84rem;color:var(--silver-muted);margin:0 0 12px;line-height:1.7;">
+              {SITE_CONFIG.disclaimerShort}
+            </p>
+            <span class="badge badge-cyan">Site DNA: Glacier Network Observatory</span>
+          </div>
+
+          <div class="footer-col">
+            <p class="footer-heading">机场推荐与品牌库</p>
+            <ul>
+              <li><a href="/recommend/">2027 机场推荐指南</a></li>
+              <li><a href="/ranking/">机场排行榜与比较</a></li>
+              <li><a href="/reviews/kexinyun/">可信云旗舰深度评测</a></li>
+              <li><a href="/brands/">34家品牌资料数据库</a></li>
+              <li><a href="/pricing/">套餐价格与性价比</a></li>
+              <li><a href="/coupons/">优惠码核验汇总</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <p class="footer-heading">原创研究与线路百科</p>
+            <ul>
+              <li><a href="/research/">网络性能研究中心</a></li>
+              <li><a href="/research/performance/">性能测试与评估方法</a></li>
+              <li><a href="/research/stability/">稳定机场判断模型</a></li>
+              <li><a href="/research/traffic-cost/">套餐单位成本分析</a></li>
+              <li><a href="/network/iepl/">IEPL / IPLC 专线百科</a></li>
+              <li><a href="/network/protocols/">传输协议与原生IP</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <p class="footer-heading">客户端与消费工具</p>
+            <ul>
+              <li><a href="/clients/">28款代理客户端总览</a></li>
+              <li><a href="/tutorials/">订阅与故障排查教程</a></li>
+              <li><a href="/tools/price-calculator/">套餐价格比较器</a></li>
+              <li><a href="/tools/budget-selector/">机场预算选择器</a></li>
+              <li><a href="/tools/traffic-calculator/">月度流量计算器</a></li>
+              <li><a href="/tools/brand-compare/">品牌参数比较器</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <p class="footer-heading">AI、资源与站点声明</p>
+            <ul>
+              <li><a href="/ai/">AI 机场与 AI 工具指南</a></li>
+              <li><a href="/ai/tools/">45款 AI 工具资料库</a></li>
+              <li><a href="/ai/short-drama/">AI 短剧与漫剧制作</a></li>
+              <li><a href="/resources/">48份免费资源分享</a></li>
+              <li><a href="/software/">50项软件实用教程</a></li>
+              <li><a href="/about/">关于机场king与方法论</a></li>
+              <li><a href="/privacy/">隐私政策与商业披露</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 机场king（jichangking.com）· 独立网络服务研究与数据门户 · 绝不冒充服务商官方</span>
+          <span>数据核查基准日：{SITE_CONFIG.updatedAt} · 静态构建引擎：Astro + Pagefind</span>
+        </div>
+      </div>
+    </footer>
+
+    <script is:inline>
+      const btn = document.getElementById('mobileMenuBtn');
+      const drawer = document.getElementById('mobileDrawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', () => {
+          const isOpen = drawer.classList.toggle('open');
+          btn.setAttribute('aria-expanded', String(isOpen));
+        });
+      }
+    </script>
+  </body>
+</html>

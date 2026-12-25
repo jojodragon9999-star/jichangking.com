@@ -1,0 +1,57 @@
+---
+import PillarPageView from '../../components/PillarPageView.astro';
+import { clients } from '../../lib/data';
+
+const platforms = [
+  { slug: 'windows', label: 'Windows 客户端', count: clients.filter((c) => c.platforms.includes('Windows')).length },
+  { slug: 'macos', label: 'macOS 客户端', count: clients.filter((c) => c.platforms.includes('macOS')).length },
+  { slug: 'ios', label: 'iOS / iPadOS', count: clients.filter((c) => c.platforms.includes('iOS')).length },
+  { slug: 'android', label: 'Android 客户端', count: clients.filter((c) => c.platforms.includes('Android')).length },
+  { slug: 'linux', label: 'Linux 客户端', count: clients.filter((c) => c.platforms.includes('Linux')).length },
+  { slug: 'openwrt', label: 'OpenWrt 软路由', count: clients.filter((c) => c.platforms.includes('OpenWrt')).length },
+];
+---
+
+<PillarPageView
+  pillarId="clients-compatibility"
+  breadcrumbs={[{ name: '28款代理客户端总库', href: '/clients/' }]}
+>
+  <div slot="before-body" style="margin-bottom:26px;">
+    <div class="grid-3" style="gap:12px;margin-bottom:18px;">
+      {platforms.map((p) => (
+        <a
+          href={`/clients/${p.slug}/`}
+          style="display:flex;justify-content:space-between;align-items:center;padding:13px 16px;border-radius:12px;background:rgba(8,17,32,0.72);border:1px solid var(--border-glass);"
+        >
+          <strong style="color:var(--silver-ink);font-size:0.94rem;">{p.label}</strong>
+          <span class="badge badge-cyan tabular">{p.count} 款档案</span>
+        </a>
+      ))}
+    </div>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>客户端软件</th>
+            <th>支持平台</th>
+            <th>内核 / 研究方向</th>
+            <th>支持格式（资料）</th>
+            <th>档案入口</th>
+          </tr>
+        </thead>
+        <tbody>
+          {clients.map((c) => (
+            <tr>
+              <td style="font-weight:700;color:var(--silver-ink);">{c.name}</td>
+              <td style="font-size:0.84rem;">{c.platforms.join(' / ')}</td>
+              <td style="font-size:0.84rem;color:var(--silver-muted);">{c.researchFocus}</td>
+              <td style="font-size:0.82rem;">{c.configFormats.join('、')}</td>
+              <td><a href={c.canonicalUrl}>查看档案 →</a></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</PillarPageView>

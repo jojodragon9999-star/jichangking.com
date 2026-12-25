@@ -1,0 +1,200 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BrandMonogram from '../../components/BrandMonogram.astro';
+import AffiliateButton from '../../components/AffiliateButton.astro';
+import InternalLinksPanel from '../../components/InternalLinksPanel.astro';
+import { getCommercialOrderedBrands, formatClientModeLabel, plans } from '../../lib/data';
+
+const allBrands = getCommercialOrderedBrands();
+const ieplCount = allBrands.filter((b) => /IEPL/i.test(b.routeType)).length;
+const iplcCount = allBrands.filter((b) => /IPLC/i.test(b.routeType)).length;
+const oneTimeCount = allBrands.filter((b) => b.hasOneTimePlan).length;
+---
+
+<BaseLayout
+  title="34家机场品牌资料数据库｜套餐价格、线路、客户端与证据核验"
+  description="机场king（jichangking.com）完整收录34家机场品牌档案与246档套餐快照，首推全IEPL专线可信云，支持按价格周期、线路类型、客户端模式与不限时流量包筛选。"
+  canonicalPath="/brands/"
+  breadcrumbs={[{ name: '34家品牌数据库', href: '/brands/' }]}
+>
+  <section class="section-tight">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><span>/</span><span>34家品牌数据库</span>
+      </nav>
+
+      <header class="glass-card glass-card-featured" style="margin-bottom:24px;">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <span class="badge badge-cyan">BRAND DATABASE · 34 AUDITED PROFILES</span>
+          <span class="badge badge-verified">共 {plans.length} 档套餐快照</span>
+        </div>
+        <h1 style="margin:0 0 10px;font-size:clamp(1.6rem,2.8vw,2.25rem);color:#f8fafc;">
+          机场品牌资料与套餐数据库（全量 34 家）
+        </h1>
+        <p style="margin:0;color:var(--silver-body);max-width:74ch;">
+          本站首推可信云，并收录暮光加速、微风网络、飞猫云、大佬云等全部 34 家品牌档案；你可随时切换按「最低月付价」「最低年付价」或「套餐数量」客观重排，筛选结果完全遵循公开数据规则。
+        </p>
+      </header>
+
+      <!-- Interactive Filter Bar -->
+      <div class="glass-card" style="margin-bottom:24px;padding:18px;">
+        <div class="grid-4" style="gap:12px;">
+          <div class="field-group">
+            <label class="field-label" for="brandSearch">搜索品牌 / 地区 / 协议</label>
+            <input id="brandSearch" class="field-input" type="search" placeholder="如：可信云、IEPL、VLESS、香港..." />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="routeFilter">线路资料筛选</label>
+            <select id="routeFilter" class="field-select">
+              <option value="all">全部线路（34家）</option>
+              <option value="iepl">标注 IEPL（{ieplCount}家）</option>
+              <option value="iplc">标注 IPLC（{iplcCount}家）</option>
+              <option value="bgp">标注 BGP / 中转</option>
+              <option value="unknown">线路待核实</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="featureFilter">套餐与客户端条件</label>
+            <select id="featureFilter" class="field-select">
+              <option value="all">全部条件</option>
+              <option value="onetime">提供一次性不限时包（{oneTimeCount}家）</option>
+              <option value="proprietary">标注专属客户端</option>
+              <option value="coupon">有资料记载优惠码</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="sortSelect">排序规则（透明切换）</label>
+            <select id="sortSelect" class="field-select">
+              <option value="commercial">默认：本站首推（可信云）+ 重点推荐</option>
+              <option value="monthly_asc">客观：已知月付起步价从低到高</option>
+              <option value="yearly_asc">客观：已知年付小包从低到高</option>
+              <option value="plans_desc">客观：已收录套餐档数从多到少</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:0.84rem;color:var(--silver-muted);">
+          <span id="filterSummary">当前显示：全部 34 家已建档机场品牌</span>
+          <button id="resetBrandFilters" type="button" class="btn btn-ghost btn-sm">重置筛选</button>
+        </div>
+      </div>
+
+      <!-- Static HTML Brand Cards Grid -->
+      <div id="brandGrid" class="grid-3">
+        {allBrands.map((b, idx) => (
+          <article
+            class:list={['glass-card', 'brand-card', b.isPrimaryFeatured ? 'glass-card-featured' : '']}
+            data-index={idx}
+            data-name={`${b.brandName} ${b.englishName || ''} ${b.routeType} ${b.protocol} ${b.regionsRaw}`.toLowerCase()}
+            data-route={/IEPL/i.test(b.routeType) ? 'iepl' : /IPLC/i.test(b.routeType) ? 'iplc' : /BGP|中转/.test(b.routeType) ? 'bgp' : 'unknown'}
+            data-onetime={b.hasOneTimePlan ? '1' : '0'}
+            data-proprietary={b.clientMode === 'proprietary_only' ? '1' : '0'}
+            data-coupon={b.coupon?.code ? '1' : '0'}
+            data-monthly={b.lowestMonthlyPrice ?? 99999}
+            data-yearly={b.lowestYearlyPrice ?? 99999}
+            data-plans={b.plans.length}
+            style="display:flex;flex-direction:column;gap:12px;"
+          >
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <BrandMonogram name={b.brandName} accentColor={b.accentColor} size={42} />
+                <div>
+                  <h2 style="margin:0;font-size:1.06rem;color:var(--silver-ink);">
+                    <a href={b.canonicalUrl} style="color:inherit;">{b.brandName}</a>
+                  </h2>
+                  <div style="font-size:0.76rem;color:var(--silver-muted);">
+                    {b.isPrimaryFeatured ? '本站首推 · 全 IEPL' : b.commercialRank ? `重点推荐 · ${b.plans.length} 档套餐` : `收录档案 · ${b.plans.length} 档套餐`}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="font-size:0.85rem;color:var(--silver-body);display:grid;gap:5px;">
+              <div><strong>线路资料：</strong>{b.routeType}</div>
+              <div><strong>协议 / 倍率：</strong>{b.protocol.split('（')[0]} · {b.multiplier.split('（')[0]}</div>
+              <div class="tabular">
+                <strong>起步参考：</strong>
+                {b.lowestYearlyPrice ? `年付 ¥${b.lowestYearlyPrice}` : '年付待核'}
+                {' / '}
+                {b.lowestMonthlyPrice ? `月付 ¥${b.lowestMonthlyPrice}起` : '月付待核'}
+              </div>
+              <div><strong>客户端：</strong>{formatClientModeLabel(b.clientMode)}</div>
+              <div><strong>地区覆盖：</strong>{b.regionTags.length ? b.regionTags.slice(0, 5).join('、') : '待核实'}</div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:6px;">
+              {b.hasOneTimePlan && <span class="badge badge-cyan" style="font-size:0.7rem;">含不限时包</span>}
+              {b.coupon?.code && <span class="badge badge-conditional" style="font-size:0.7rem;">优惠码：{b.coupon.code}</span>}
+              {/不接受退款|不支持退款/.test(b.refundPolicy) && <span class="badge badge-risk" style="font-size:0.7rem;">不支持退款</span>}
+            </div>
+
+            <div style="margin-top:auto;display:flex;gap:8px;padding-top:6px;">
+              <a href={b.canonicalUrl} class="btn btn-secondary btn-sm" style="flex:1;">完整档案与套餐</a>
+              <AffiliateButton url={b.registrationUrl} brandName={b.brandName} label="推广入口" variant="ghost" size="sm" />
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <div id="emptyState" class="glass-card" style="display:none;text-align:center;padding:36px;margin-top:20px;">
+        <p style="margin:0 0 12px;color:var(--silver-ink);font-weight:600;">未找到符合当前筛选条件的品牌档案</p>
+        <p style="margin:0;font-size:0.88rem;color:var(--silver-muted);">请尝试放宽关键词、线路或客户端筛选条件。</p>
+      </div>
+
+      <InternalLinksPanel currentUrl="/brands/" />
+    </div>
+  </section>
+
+  <script is:inline>
+    const searchEl = document.getElementById('brandSearch');
+    const routeEl = document.getElementById('routeFilter');
+    const featureEl = document.getElementById('featureFilter');
+    const sortEl = document.getElementById('sortSelect');
+    const resetEl = document.getElementById('resetBrandFilters');
+    const grid = document.getElementById('brandGrid');
+    const summaryEl = document.getElementById('filterSummary');
+    const emptyEl = document.getElementById('emptyState');
+
+    const cards = Array.from(grid.querySelectorAll('.brand-card'));
+
+    function applyFilters() {
+      const q = (searchEl.value || '').trim().toLowerCase();
+      const route = routeEl.value;
+      const feat = featureEl.value;
+      const sort = sortEl.value;
+
+      const sorted = [...cards].sort((a, b) => {
+        if (sort === 'monthly_asc') return Number(a.dataset.monthly) - Number(b.dataset.monthly);
+        if (sort === 'yearly_asc') return Number(a.dataset.yearly) - Number(b.dataset.yearly);
+        if (sort === 'plans_desc') return Number(b.dataset.plans) - Number(a.dataset.plans);
+        return Number(a.dataset.index) - Number(b.dataset.index);
+      });
+
+      let visibleCount = 0;
+      for (const card of sorted) {
+        const matchQ = !q || card.dataset.name.includes(q);
+        const matchRoute = route === 'all' || card.dataset.route === route;
+        const matchFeat =
+          feat === 'all' ||
+          (feat === 'onetime' && card.dataset.onetime === '1') ||
+          (feat === 'proprietary' && card.dataset.proprietary === '1') ||
+          (feat === 'coupon' && card.dataset.coupon === '1');
+        const show = matchQ && matchRoute && matchFeat;
+        card.style.display = show ? 'flex' : 'none';
+        if (show) visibleCount++;
+        grid.appendChild(card);
+      }
+
+      summaryEl.textContent = `当前显示：${visibleCount} / ${cards.length} 家品牌档案`;
+      emptyEl.style.display = visibleCount === 0 ? 'block' : 'none';
+    }
+
+    [searchEl, routeEl, featureEl, sortEl].forEach((el) => el.addEventListener('input', applyFilters));
+    resetEl.addEventListener('click', () => {
+      searchEl.value = '';
+      routeEl.value = 'all';
+      featureEl.value = 'all';
+      sortEl.value = 'commercial';
+      applyFilters();
+    });
+  </script>
+</BaseLayout>
